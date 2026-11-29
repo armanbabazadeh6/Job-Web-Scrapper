@@ -213,17 +213,6 @@
     "source": "JSearch",
     "url": "https://www.thebriefed.co/job/software-engineer-new-grad-query-engines-at-palantir-palantir-239e2996"
   },
-  "0bfaa265cd98a906": {
-    "company": "Thoughtworks",
-    "first_seen": "2026-10-29",
-    "location": "Chicago, IL",
-    "posted_at": "2026-10-29T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Software Developer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/Z2?s=A"
-  },
   "0e1176cdff65f419": {
     "company": "Johns Hopkins Applied Physics Laboratory",
     "first_seen": "2026-11-12",
@@ -335,17 +324,6 @@
     "verify_reason": "Explicitly considers new graduates for full-stack entry-level role.",
     "years_required": 0
   },
-  "13978b4f83c924cd": {
-    "company": "Brunswick",
-    "first_seen": "2026-08-30",
-    "location": "Champaign, IL",
-    "posted_at": null,
-    "posting_type": "internship",
-    "role": "Software Engineering Intern",
-    "role_category": "swe",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Champaign-IL/Software-Engineering-Intern_JR-051449"
-  },
   "13df9635d95223e2": {
     "company": "Gitlab",
     "first_seen": "2026-11-03",
@@ -398,17 +376,6 @@
     "verify_reason": "Requires prior security engineering and enterprise sales experience.",
     "years_required": 0
   },
-  "161a5c55a771840a": {
-    "company": "Booz Allen",
-    "first_seen": "2026-08-30",
-    "location": "Atlanta, GA",
-    "posted_at": null,
-    "posting_type": "internship",
-    "role": "University - 2027 Summer Games Software Developer Intern - Atlanta - GA",
-    "role_category": "swe",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Atlanta-GA/University---2027-Summer-Games-Software-Developer-Intern---Atlanta--GA_R0248138"
-  },
   "16806e58304b9698": {
     "company": "Shield AI",
     "first_seen": "2026-11-24",
@@ -445,17 +412,6 @@
     "verified": true,
     "verify_reason": "Requires immediate availability; candidate available starting January 2027.",
     "years_required": 0
-  },
-  "1901157ebc3a3ef2": {
-    "company": "northwoodspace",
-    "first_seen": "2026-08-30",
-    "location": "Los Angeles, CA",
-    "posted_at": null,
-    "posting_type": "internship",
-    "role": "Embedded Software Engineering Intern - 2027 Summer Internship",
-    "role_category": "swe",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://jobs.ashbyhq.com/northwoodspace/d0cca9dd-ea90-4c3b-94b4-17761932d11c"
   },
   "193a09597b9fb58d": {
     "company": "Drive Capital",
@@ -549,17 +505,6 @@
     "verified": true,
     "verify_reason": "No experience required; implementation consultant role.",
     "years_required": 0
-  },
-  "1d7d4f005bb19cbc": {
-    "company": "Hewlett Packard Enterprise",
-    "first_seen": "2026-08-30",
-    "location": "Spring, TX +9",
-    "posted_at": null,
-    "posting_type": "internship",
-    "role": "Software Engineer Intern",
-    "role_category": "swe",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Spring-Texas-United-States-of-America/Software-Engineer-Intern_1213625"
   },
   "201de5db3786e33b": {
     "company": "Samsara",
@@ -677,17 +622,6 @@
     "verified": true,
     "verify_reason": "Requires prior field engineering or enterprise software experience.",
     "years_required": 0
-  },
-  "25577229884ae793": {
-    "company": "Booz Allen",
-    "first_seen": "2026-08-30",
-    "location": "Rome, NY",
-    "posted_at": null,
-    "posting_type": "internship",
-    "role": "University - 2027 Summer Games Software Developer Intern",
-    "role_category": "swe",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Rome-NY/University--2027-Summer-Games-Software-Developer-Intern_R0248141"
   },
   "25929b74ac563640": {
     "company": "Epic Systems Corporation (Wisconsin)",
@@ -849,17 +783,6 @@
     "verified": true,
     "verify_reason": "Requires active TS/SCI clearance with polygraph and immediate availability.",
     "years_required": 0
-  },
-  "2b03d6ce728e6285": {
-    "company": "Penn Mutual",
-    "first_seen": "2026-08-30",
-    "location": "Remote - USA",
-    "posted_at": null,
-    "posting_type": "fall_coop",
-    "role": "Software Engineer Co-op",
-    "role_category": "swe",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://pennmutual.wd1.myworkdayjobs.com/en-US/_penn-careers/job/Remote---United-States/Software-Engineer-Co-op_R-100664"
   },
   "2bad303bba09b4bf": {
     "company": "Xperteez Technology",
@@ -1065,17 +988,6 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1iq?s=A"
   },
-  "3b017e394326db7b": {
-    "company": "Walt Disney",
-    "first_seen": "2026-08-30",
-    "location": "Orlando, FL",
-    "posted_at": null,
-    "posting_type": "internship",
-    "role": "Software Engineering Intern - Spring 2027",
-    "role_category": "swe",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://disney.wd5.myworkdayjobs.com/en-US/disneycareerdc/job/Orlando-FL-USA/Software-Engineering-Intern--Spring-2027_10158599-1"
-  },
   "3b4f95973252c833": {
     "company": "TikTok",
     "first_seen": "2026-11-01",
@@ -1086,17 +998,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/16u?s=A"
-  },
-  "3b855491a0c47fe4": {
-    "company": "Walt Disney",
-    "first_seen": "2026-08-30",
-    "location": "Orlando, FL",
-    "posted_at": null,
-    "posting_type": "internship",
-    "role": "Software Engineering Intern - Spring 2027",
-    "role_category": "swe",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://disney.wd5.myworkdayjobs.com/en-US/disneycareer/job/Orlando-FL-USA/Software-Engineering-Intern--Spring-2027_10158599"
   },
   "3b90a7142473ce89": {
     "company": "TikTok",
@@ -1381,21 +1282,6 @@
     "verify_reason": "Requires 2+ years production experience; candidate graduates Dec 2026.",
     "years_required": 2
   },
-  "517171eb5c8a5fc3": {
-    "company": "Airbnb",
-    "first_seen": "2026-10-29",
-    "fit_score": 2,
-    "location": "Remote, USA ",
-    "posted_at": "2026-10-28T16:41:33-04:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Payments",
-    "role_category": "swe",
-    "source": "Greenhouse:airbnb",
-    "url": "https://careers.airbnb.com/positions/8332157?gh_jid=8332157",
-    "verified": true,
-    "verify_reason": "Requires 2+ years experience; timing mismatch for 2027 grad.",
-    "years_required": 2
-  },
   "52da92db6dfc241d": {
     "company": "Airbnb",
     "first_seen": "2026-11-20",
@@ -1532,17 +1418,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/15C?s=A"
-  },
-  "5f7680592dc11a85": {
-    "company": "Booz Allen",
-    "first_seen": "2026-08-30",
-    "location": "Charleston, SC",
-    "posted_at": null,
-    "posting_type": "internship",
-    "role": "University - 2027 Summer Games Software Developer Intern",
-    "role_category": "swe",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Charleston-SC/University---2027-Summer-Games-Software-Developer-Intern_R0248134"
   },
   "609f5681d62040be": {
     "company": "Airbnb",
@@ -1739,28 +1614,6 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/16c?s=A"
   },
-  "6e9c2328f5bdf020": {
-    "company": "Northrop Grumman",
-    "first_seen": "2026-10-29",
-    "location": "Aurora, CO",
-    "posted_at": "2026-10-29T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Associate Cyber Software Engineer \ud83c\uddfa\ud83c\uddf8",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/Zv?s=A"
-  },
-  "719b64a074d9e357": {
-    "company": "Game Plan Tech",
-    "first_seen": "2026-08-30",
-    "location": "Reston, VA",
-    "posted_at": null,
-    "posting_type": "internship",
-    "role": "Software Engineering Intern",
-    "role_category": "swe",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://jobs.gusto.com/postings/game-plan-tech-llc-software-engineering-intern-bc91da14-6a89-4532-9ee0-367e0f51f3ea"
-  },
   "7200aa25f26ec584": {
     "company": "ByteDance",
     "first_seen": "2026-11-01",
@@ -1828,17 +1681,6 @@
     "verified": true,
     "verify_reason": "Requires 2+ years of professional software engineering experience.",
     "years_required": 2
-  },
-  "749b6abd9361ac0b": {
-    "company": "Brunswick",
-    "first_seen": "2026-08-30",
-    "location": "Menomonee Falls, WI",
-    "posted_at": null,
-    "posting_type": "internship",
-    "role": "Software Engineer Intern",
-    "role_category": "swe",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Menomonee-Falls-WI/Software-Engineer-Intern_JR-051426-1"
   },
   "74c463c9251bba8c": {
     "company": "Ramp",
@@ -1978,17 +1820,6 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/15R?s=A"
   },
-  "8199ab7e297ca006": {
-    "company": "Booz Allen",
-    "first_seen": "2026-08-30",
-    "location": "San Diego, CA",
-    "posted_at": null,
-    "posting_type": "internship",
-    "role": "AI Software Developer Intern",
-    "role_category": "swe",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/San-Diego-CA/AI-Software-Developer-Intern_R0248115"
-  },
   "81fc60a9f881ba91": {
     "company": "Cursor",
     "first_seen": "2026-11-10",
@@ -2015,6 +1846,17 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/15W?s=A"
   },
+  "85329f6b9d35ddbf": {
+    "company": "General Motors",
+    "first_seen": "2026-11-29",
+    "location": "4 locationsMountain View, CAAustin, TXMilford, MIWarren, MI",
+    "posted_at": "2026-11-30T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "Software Engineer - Early Career \ud83d\udec2",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": ""
+  },
   "8563905fe786e46c": {
     "company": "Reddit",
     "first_seen": "2026-11-02",
@@ -2040,21 +1882,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1rp?s=A"
-  },
-  "858170850e67cf9f": {
-    "company": "Openai",
-    "first_seen": "2026-10-29",
-    "fit_score": 1,
-    "location": "San Francisco",
-    "posted_at": "2026-10-29T01:58:58.904000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, IP Infrastructure",
-    "role_category": "swe",
-    "source": "Ashby:openai",
-    "url": "https://jobs.ashbyhq.com/openai/33acf0e2-5c11-46d7-9dc9-417f5537139b",
-    "verified": true,
-    "verify_reason": "Candidate unavailable until January 2027; wrong start timing.",
-    "years_required": 0
   },
   "85bf515134f8abad": {
     "company": "Cursor",
@@ -2104,17 +1931,6 @@
     "role_category": "platform",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/16x?s=A"
-  },
-  "88d4f57250f55a72": {
-    "company": "Motorola Solutions",
-    "first_seen": "2026-08-30",
-    "location": "Schaumburg, IL +1",
-    "posted_at": null,
-    "posting_type": "fall_coop",
-    "role": "Mission Critical Networks Software Engineer - 2027 Co-op",
-    "role_category": "swe",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Mission-Critical-Networks-Software-Engineer---2027-Co-op_R67782"
   },
   "890a0025869cbfad": {
     "company": "NVIDIA",
@@ -2186,16 +2002,16 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1wf?s=A"
   },
-  "8b45727a1cd31ccf": {
-    "company": "Booz Allen",
-    "first_seen": "2026-08-30",
-    "location": "Colorado Springs, CO",
-    "posted_at": null,
-    "posting_type": "internship",
-    "role": "University - 2027 Summer Games Software Developer Intern",
+  "8b33ea3a1d06c78c": {
+    "company": "Affirm",
+    "first_seen": "2026-11-29",
+    "location": "San Francisco, CA",
+    "posted_at": "2026-11-30T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad: Software Engineer",
     "role_category": "swe",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Colorado-Springs-CO/University--2027-Summer-Games-Software-Developer-Intern_R0248130"
+    "source": "vanshb03 New-Grad 2026",
+    "url": ""
   },
   "8c53971f0cf18a09": {
     "company": "NVIDIA",
@@ -2251,22 +2067,6 @@
     "source": "Greenhouse:nuro",
     "url": "https://nuro.ai/careersitem?gh_jid=8360415"
   },
-  "8e92f19e4aeddd39": {
-    "company": "Stripe",
-    "first_seen": "2026-10-29",
-    "fit_score": 2,
-    "location": "Seattle, WA",
-    "posted_at": "2026-10-28T19:38:42-04:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer - Full stack",
-    "role_category": "swe",
-    "salary": "$156,800.00 - $235,200.00/yr",
-    "source": "Greenhouse:stripe",
-    "url": "https://stripe.com/jobs/search?gh_jid=8332676",
-    "verified": true,
-    "verify_reason": "Requires 2 years experience; timing mismatch for 2027 grad.",
-    "years_required": 2
-  },
   "8eb786f5c20e9da5": {
     "company": "Purestorage",
     "first_seen": "2026-11-19",
@@ -2292,17 +2092,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/15b?s=A"
-  },
-  "949e099f217a747a": {
-    "company": "Penn Mutual",
-    "first_seen": "2026-08-30",
-    "location": "Remote - USA",
-    "posted_at": null,
-    "posting_type": "fall_coop",
-    "role": "Software Engineer Co-op",
-    "role_category": "swe",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://pennmutual.wd1.myworkdayjobs.com/en-US/_penn-careers/job/Remote---United-States/Software-Engineer-Co-op_R-100662"
   },
   "9520e85608dbacf8": {
     "company": "Salesforce",
@@ -2482,17 +2271,6 @@
     "verify_reason": "Entry-level CS position, but immediate hiring mismatches January 2027 availability.",
     "years_required": 0
   },
-  "9b2d231a8177a4b5": {
-    "company": "northwoodspace",
-    "first_seen": "2026-08-30",
-    "location": "Los Angeles, CA",
-    "posted_at": null,
-    "posting_type": "internship",
-    "role": "Software Engineering Intern - 2027 Summer Internship",
-    "role_category": "swe",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://jobs.ashbyhq.com/northwoodspace/ce3d4b73-461e-4128-a6f1-f933897e8119"
-  },
   "9b3cdcaa22368dc8": {
     "company": "SpaceX",
     "first_seen": "2026-11-15",
@@ -2540,32 +2318,6 @@
     "role_category": "platform",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/14K?s=A"
-  },
-  "9e8bb2c638f4ac63": {
-    "company": "Booz Allen",
-    "first_seen": "2026-10-29",
-    "location": "11 locationsHonolulu, HIAnnapolis Junction, MDColorado Springs, COMcLean, VARome, NYPanama City, FLCharleston, SCAtlanta, GAHuntsville, ALSan Diego, CAEl Segundo, CA",
-    "posted_at": "2026-10-29T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Software Developer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/ZP?s=A"
-  },
-  "9e90246d5af4a440": {
-    "company": "Dropbox",
-    "first_seen": "2026-10-29",
-    "fit_score": 1,
-    "location": "Remote - Mexico",
-    "posted_at": "2026-10-29T08:40:17-04:00",
-    "posting_type": "verified_entry",
-    "role": "Backend Product Software Engineer",
-    "role_category": "swe",
-    "source": "Greenhouse:dropbox",
-    "url": "https://jobs.dropbox.com/listing/7172701?gh_jid=7172701",
-    "verified": true,
-    "verify_reason": "Requires leading junior engineers and immediate availability; mismatch for Dec 2026 grad.",
-    "years_required": 0
   },
   "9f2f52e7289e2335": {
     "company": "Decagon",
@@ -2718,17 +2470,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/16w?s=A"
-  },
-  "b10e7983a874c9b7": {
-    "company": "Charles Schwab",
-    "first_seen": "2026-08-30",
-    "location": "Austin, TX +5",
-    "posted_at": null,
-    "posting_type": "internship",
-    "role": "Technology 2027 Intern - Software Engineering",
-    "role_category": "swe",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://career-schwab.icims.com/jobs/126228/technology-2027-intern---software-engineering/job"
   },
   "b112f2cdb095969f": {
     "company": "Symbotic",
@@ -2916,21 +2657,6 @@
     "verify_reason": "Requires 2+ years backend experience; start date mismatches Jan 2027 availability.",
     "years_required": 2
   },
-  "b74b0868d3849415": {
-    "company": "Notion",
-    "first_seen": "2026-10-29",
-    "fit_score": 1,
-    "location": "San Francisco, California",
-    "posted_at": "2026-10-29T17:57:50.050000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Business Systems Engineer",
-    "role_category": "platform",
-    "source": "Ashby:notion",
-    "url": "https://jobs.ashbyhq.com/notion/30a5c739-185f-4a55-8a63-85974d687444",
-    "verified": true,
-    "verify_reason": "Requires prior experience and immediate start; timing mismatch for 2027.",
-    "years_required": 0
-  },
   "b7c8b26265925554": {
     "company": "Citadel",
     "first_seen": "2026-11-08",
@@ -2956,17 +2682,6 @@
     "verified": true,
     "verify_reason": "No experience required; fullstack software engineer role.",
     "years_required": 0
-  },
-  "b8c6259a20c8c247": {
-    "company": "Hewlett Packard Enterprise",
-    "first_seen": "2026-08-30",
-    "location": "Spring, TX +9",
-    "posted_at": null,
-    "posting_type": "internship",
-    "role": "Cloud Engineer Intern",
-    "role_category": "platform",
-    "source": "speedyapply New Grad Software Jobs",
-    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Spring-Texas-United-States-of-America/Cloud-Engineer-Intern_1213629"
   },
   "b9d0370390177ec4": {
     "company": "ByteDance",
@@ -3288,21 +3003,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/15u?s=A"
-  },
-  "dac6ed4204e059e2": {
-    "company": "Openai",
-    "first_seen": "2026-10-29",
-    "fit_score": 1,
-    "location": "San Francisco",
-    "posted_at": "2026-10-29T02:42:10.106000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Network Infrastructure Engineer, Global Network Infra (WAN)",
-    "role_category": "platform",
-    "source": "Ashby:openai",
-    "url": "https://jobs.ashbyhq.com/openai/9f7371c4-e306-4a45-a400-aa2843fabd85",
-    "verified": true,
-    "verify_reason": "Candidate unavailable until January 2027; wrong start timing.",
-    "years_required": 0
   },
   "dd931092daf16823": {
     "company": "Ramp",
