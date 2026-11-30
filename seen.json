@@ -224,6 +224,21 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1wC?s=A"
   },
+  "0e7bf3c5b4d23b98": {
+    "company": "Elastic",
+    "first_seen": "2026-11-30",
+    "fit_score": 3,
+    "location": "United States",
+    "posted_at": "2026-11-30T11:50:58-05:00",
+    "posting_type": "verified_entry",
+    "role": "Site Reliability Engineer - Platform Infrastructure",
+    "role_category": "platform",
+    "source": "Greenhouse:elastic",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096",
+    "verified": true,
+    "verify_reason": "No experience requirements stated, but role is not new-grad targeted.",
+    "years_required": 0
+  },
   "0f474e3b0373005b": {
     "company": "TikTok",
     "first_seen": "2026-11-01",
@@ -1486,17 +1501,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": ""
-  },
-  "6476e35e1fff940b": {
-    "company": "Wise",
-    "first_seen": "2026-10-30",
-    "location": "Austin, TX",
-    "posted_at": "2026-10-30T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Product Analyst",
-    "role_category": "product",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/10u?s=A"
   },
   "64d1ab7ea49d6416": {
     "company": "ByteDance",
@@ -3205,17 +3209,6 @@
     "verified": true,
     "verify_reason": "No minimum experience stated; hiring timeline precedes candidate's January 2027 availability.",
     "years_required": 0
-  },
-  "e9103bd72be75d03": {
-    "company": "Johns Hopkins APL",
-    "first_seen": "2026-10-30",
-    "location": "Laurel, MD",
-    "posted_at": "2026-10-30T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Software Systems Engineer",
-    "role_category": "platform",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/10j?s=A"
   },
   "eb6ca2727c1b4d70": {
     "company": "ByteDance",
