@@ -116,21 +116,6 @@
     "source": "vanshb03 New-Grad 2026",
     "url": ""
   },
-  "075e675c1f0c74db": {
-    "company": "Snowflake",
-    "first_seen": "2026-10-31",
-    "fit_score": 5,
-    "location": "Menlo Park, California",
-    "posted_at": "2026-10-31T19:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Entry-Level Software Engineer, Customer Experience",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://us.trabajo.org/job-28652-047a1b9608f780099e5c6ad29acdcede",
-    "verified": true,
-    "verify_reason": "Early-career entry-level software engineering role with no experience required.",
-    "years_required": 0
-  },
   "0763d39621f8f684": {
     "company": "ByteDance",
     "first_seen": "2026-11-01",
@@ -652,17 +637,6 @@
     "verified": true,
     "verify_reason": "Targeting new graduates with a bachelor's degree willing to relocate.",
     "years_required": 0
-  },
-  "263535d3de188f6a": {
-    "company": "NVIDIA",
-    "first_seen": "2026-10-31",
-    "location": "Santa Clara, CA",
-    "posted_at": "2026-11-01T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2025: Systems Software Engineer, GeForce NOW Low Latency Streaming Technology",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": ""
   },
   "26dcb7e13e2591d1": {
     "company": "Cursor",
@@ -1282,21 +1256,6 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/15S?s=A"
   },
-  "50908875768dffcc": {
-    "company": "Chime",
-    "first_seen": "2026-10-31",
-    "fit_score": 3,
-    "location": "San Francisco, CA, USA",
-    "posted_at": "2026-10-30T20:07:32-04:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Membership Experience",
-    "role_category": "swe",
-    "source": "Greenhouse:chime",
-    "url": "https://boards.greenhouse.io/chime/jobs/8922481002?gh_jid=8922481002",
-    "verified": true,
-    "verify_reason": "Requires 2+ years production experience; candidate graduates Dec 2026.",
-    "years_required": 2
-  },
   "52da92db6dfc241d": {
     "company": "Airbnb",
     "first_seen": "2026-11-20",
@@ -1513,21 +1472,6 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/15l?s=A"
   },
-  "654b3c6b0d9776d4": {
-    "company": "Raytheon Technologies",
-    "first_seen": "2026-10-31",
-    "fit_score": 5,
-    "location": "Remote \u2014 US",
-    "posted_at": "2026-10-31T00:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Entry-Level Software Developer - Application Support & Sustainment (Remote)",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://jobgether.com/offer/6ae536c7d6c8b081a79a7e69-entry-level-software-developer---application-support-sustainment-remote",
-    "verified": true,
-    "verify_reason": "Requires university degree and under 2 years experience; no clearance required.",
-    "years_required": 0
-  },
   "6686fc5b89e51085": {
     "company": "BeaconFire Inc.",
     "first_seen": "2026-11-28",
@@ -1738,6 +1682,17 @@
     "verify_reason": "Entry-level role accepting backend internship experience.",
     "years_required": 0
   },
+  "7760540d83fb3d14": {
+    "company": "ByteDance",
+    "first_seen": "2026-12-01",
+    "location": "San Jose, CA",
+    "posted_at": "2026-12-01T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad 2027: Software Engineer, CIS",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/1Nq?s=A"
+  },
   "79a0b36566fca5ca": {
     "company": "Cursor",
     "first_seen": "2026-11-10",
@@ -1936,17 +1891,6 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/16x?s=A"
   },
-  "890a0025869cbfad": {
-    "company": "NVIDIA",
-    "first_seen": "2026-10-31",
-    "location": "Santa Clara, CA",
-    "posted_at": "2026-11-01T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2026: Software Engineer, AI Infrastructure",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": ""
-  },
   "890ded2b6815d1ec": {
     "company": "Wanderlog (W19)",
     "first_seen": "2026-11-17",
@@ -2097,17 +2041,6 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/15b?s=A"
   },
-  "9520e85608dbacf8": {
-    "company": "Salesforce",
-    "first_seen": "2026-10-31",
-    "location": "4 locationsRemoteBellevue, WABoston, MAChicago, IL",
-    "posted_at": "2026-11-01T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "AI Forward Deployed Engineer (Early Career)",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": ""
-  },
   "955b0d5300c67267": {
     "company": "Quantiq",
     "first_seen": "2026-11-23",
@@ -2159,17 +2092,6 @@
     "verified": true,
     "verify_reason": "Requires immediate availability; candidate available starting January 2027.",
     "years_required": 0
-  },
-  "97e839e94cdee1d9": {
-    "company": "NVIDIA",
-    "first_seen": "2026-10-31",
-    "location": "Santa Clara, CARedmond, WA",
-    "posted_at": "2026-11-01T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2025: AI and ML Infra Software Engineer, GPU Clusters",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": ""
   },
   "986f0bb840232c5b": {
     "company": "Valeris",
@@ -2434,21 +2356,6 @@
     "verify_reason": "Allows early-career applicants, but candidate is unavailable until January 2027.",
     "years_required": 2
   },
-  "adeca10813bf4a22": {
-    "company": "Bitdeer Technologies Group",
-    "first_seen": "2026-10-31",
-    "fit_score": 2,
-    "location": "Austin, Texas",
-    "posted_at": "2026-10-30T23:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "SRE Monitoring Platform Software Engineer (Entry Level) at Bitdeer Technologies Group Austin, TX",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://navarrostudio.com/work/job/sre-monitoring-platform-software-engineer-entry-level-at-bitdeer-technologies-group-austin-tx-RVlTdXhIdXZtanFzcUd4L3kwZzdZSmlC",
-    "verified": true,
-    "verify_reason": "Entry-level role requires 0 years, but start timing mismatches January 2027.",
-    "years_required": 0
-  },
   "af3ed1e3d5c4a87d": {
     "company": "Openai",
     "first_seen": "2026-11-25",
@@ -2631,21 +2538,6 @@
     "verify_reason": "Requires Master's degree and 2 years of experience.",
     "years_required": 2
   },
-  "b64058f9a8dfec29": {
-    "company": "CGI Technologies and Solutions, Inc.",
-    "first_seen": "2026-10-31",
-    "fit_score": 1,
-    "location": "Belton, Texas",
-    "posted_at": "2026-10-31T00:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer -- Entry Level",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://jobs.digitalhire.com/job-listing/opening/27sfDjvRkne5i4fK8kjzHa",
-    "verified": true,
-    "verify_reason": "Application period is Fall 2024; candidate is not available until 2027.",
-    "years_required": 0
-  },
   "b669748b2b41afee": {
     "company": "Coinbase",
     "first_seen": "2026-11-09",
@@ -2805,17 +2697,6 @@
     "role_category": "swe",
     "source": "JSearch",
     "url": "https://www.linkedin.com/jobs/view/software-engineer-core-systems-new-grad-2027-at-scout-ai-4495253866"
-  },
-  "c3e76f8075d73846": {
-    "company": "Zip",
-    "first_seen": "2026-10-31",
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-01T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2026: Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": ""
   },
   "c5b4bae1929060af": {
     "clearance_required": true,
@@ -3179,21 +3060,6 @@
     "verified": true,
     "verify_reason": "Requires database experience; no minimum years of experience stated.",
     "years_required": 0
-  },
-  "e871f921998a5821": {
-    "company": "Chime",
-    "first_seen": "2026-10-31",
-    "fit_score": 2,
-    "location": "San Francisco, CA, USA",
-    "posted_at": "2026-10-30T20:06:33-04:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Jade - AI Financial Partner",
-    "role_category": "swe",
-    "source": "Greenhouse:chime",
-    "url": "https://boards.greenhouse.io/chime/jobs/8868948002?gh_jid=8868948002",
-    "verified": true,
-    "verify_reason": "Requires 2+ years of production software development experience.",
-    "years_required": 2
   },
   "e8b7044ad1887168": {
     "company": "Openai",
