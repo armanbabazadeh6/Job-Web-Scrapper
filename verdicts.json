@@ -329,6 +329,17 @@
     "verified": false,
     "years": null
   },
+  "0908494b62b885f9": {
+    "cached_at": "2026-12-02",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 5
+  },
   "09773761a65412b5": {
     "cached_at": "2026-11-23",
     "clearance_required": false,
@@ -372,17 +383,6 @@
     "seniority": null,
     "verified": false,
     "years": null
-  },
-  "0a1c94eb0aa8fdff": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 5+ years of experience across infrastructure engineering or SRE.",
-    "salary": null,
-    "seniority": "senior",
-    "verified": true,
-    "years": 5
   },
   "0a5c43f295ca0bac": {
     "cached_at": "2026-11-04",
@@ -988,17 +988,6 @@
     "seniority": "junior",
     "verified": true,
     "years": 0
-  },
-  "18cf0a1242720526": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 4
   },
   "18d7fdc43d803710": {
     "cached_at": "2026-09-11",
@@ -1726,17 +1715,6 @@
     "verified": true,
     "years": 0
   },
-  "2a0b9f95b64e54d9": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "2a123e67fca337c4": {
     "cached_at": "2026-09-18",
     "clearance_required": false,
@@ -1864,17 +1842,6 @@
     "entry_level": false,
     "fit_score": 1,
     "reason": "Requires 3+ years of experience with PostgreSQL.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
-  },
-  "2bb9441928793c7c": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 3+ years of experience building and operating cloud infrastructure.",
     "salary": null,
     "seniority": "mid",
     "verified": true,
@@ -2683,17 +2650,6 @@
     "verified": true,
     "years": 0
   },
-  "3fbdaab99a518e78": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "3fea1b26f16cdafa": {
     "cached_at": "2026-10-22",
     "clearance_required": false,
@@ -2759,17 +2715,6 @@
     "seniority": "junior",
     "verified": true,
     "years": 0
-  },
-  "40ddc9fc0239badb": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
   },
   "40ee0e69be92b4df": {
     "cached_at": "2026-10-01",
@@ -3387,6 +3332,17 @@
     "verified": true,
     "years": 2
   },
+  "50cf521df9388e4b": {
+    "cached_at": "2026-12-02",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
+  },
   "50d38ed316d6ead3": {
     "cached_at": "2026-09-09",
     "clearance_required": false,
@@ -3415,6 +3371,17 @@
     "entry_level": false,
     "fit_score": 1,
     "reason": "Requires 6+ years of experience and has wrong start timing.",
+    "salary": null,
+    "seniority": "senior",
+    "verified": true,
+    "years": 6
+  },
+  "5129438e8462eaf6": {
+    "cached_at": "2026-12-02",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Explicitly requires 6+ years of product management experience.",
     "salary": null,
     "seniority": "senior",
     "verified": true,
@@ -3662,6 +3629,17 @@
     "verified": true,
     "years": 2
   },
+  "577474420064a67a": {
+    "cached_at": "2026-12-02",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 2,
+    "reason": "Requires deep systems programming experience in Rust and distributed systems.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 3
+  },
   "5788281d01d5d748": {
     "cached_at": "2026-09-15",
     "clearance_required": false,
@@ -3794,17 +3772,6 @@
     "verified": true,
     "years": 0
   },
-  "5be98d0c08a0b5b6": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Immediate hire role; candidate is not available until January 2027.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 0
-  },
   "5c279605c828665c": {
     "cached_at": "2026-11-07",
     "clearance_required": false,
@@ -3892,17 +3859,6 @@
     "seniority": null,
     "verified": false,
     "years": 5
-  },
-  "5d246923614b7d23": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
   },
   "5d796503d0990604": {
     "cached_at": "2026-11-03",
@@ -4038,17 +3994,6 @@
   },
   "61fee014e55bf9cf": {
     "cached_at": "2026-10-31",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
-  "62039db58ed7a3d4": {
-    "cached_at": "2026-09-02",
     "clearance_required": false,
     "entry_level": false,
     "fit_score": null,
@@ -4330,6 +4275,17 @@
     "reason": "Entry-level role for 2027 grads requiring security clearance eligibility.",
     "salary": null,
     "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
+  "674936c1bbb74894": {
+    "cached_at": "2026-12-02",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "L3 platform engineering role suitable for new graduates.",
+    "salary": null,
+    "seniority": "junior",
     "verified": true,
     "years": 0
   },
@@ -4707,6 +4663,17 @@
     "verified": true,
     "years": 0
   },
+  "71970350238aca68": {
+    "cached_at": "2026-12-02",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 3,
+    "reason": "Product manager role looking for shipped products and technical reasoning.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 3
+  },
   "71a41da0ae8f87ae": {
     "cached_at": "2026-10-14",
     "clearance_required": false,
@@ -4750,17 +4717,6 @@
     "seniority": "mid",
     "verified": true,
     "years": 0
-  },
-  "72dd4b5c50e2f14d": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
   },
   "7356b89073aa12ab": {
     "cached_at": "2026-11-25",
@@ -5312,17 +5268,6 @@
     "verified": true,
     "years": 3
   },
-  "819247ab07c85441": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "81fc60a9f881ba91": {
     "cached_at": "2026-11-10",
     "clearance_required": false,
@@ -5344,17 +5289,6 @@
     "seniority": null,
     "verified": false,
     "years": null
-  },
-  "8237becfafaf1800": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires at least 3 years of experience with a Master's.",
-    "salary": "$235,090-$285,600",
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
   },
   "8267905b8bc4d8ea": {
     "cached_at": "2026-11-12",
@@ -6005,28 +5939,6 @@
     "verified": true,
     "years": 0
   },
-  "8f406134e810ebc3": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 3 years of experience, not suitable for a new graduate.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
-  },
-  "8f8c53bdb38d8997": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "8f90be305ad16237": {
     "cached_at": "2026-09-18",
     "clearance_required": false,
@@ -6302,30 +6214,8 @@
     "verified": false,
     "years": null
   },
-  "942b7f6e9bd69b1c": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 4
-  },
   "94462e45103347fd": {
     "cached_at": "2026-11-12",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
-  "945f488ccd63f5df": {
-    "cached_at": "2026-09-02",
     "clearance_required": false,
     "entry_level": false,
     "fit_score": null,
@@ -6676,17 +6566,6 @@
     "verified": true,
     "years": 0
   },
-  "9b740b65e888e0a7": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 4
-  },
   "9b8dd2a4567eb701": {
     "cached_at": "2026-11-16",
     "clearance_required": false,
@@ -6773,17 +6652,6 @@
     "salary": null,
     "seniority": null,
     "verified": false,
-    "years": 4
-  },
-  "9dc03b4d14cc3dec": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 4+ years of professional backend software engineering experience.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
     "years": 4
   },
   "9dcefdde9dd1c799": {
@@ -7556,17 +7424,6 @@
     "verified": true,
     "years": 0
   },
-  "af8a0a9a114f0776": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Immediate hire role; candidate is not available until January 2027.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 0
-  },
   "afb3ef30d193d4ec": {
     "cached_at": "2026-10-15",
     "clearance_required": false,
@@ -7588,17 +7445,6 @@
     "seniority": "junior",
     "verified": true,
     "years": 1
-  },
-  "afdba7cf6374838f": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 2,
-    "reason": "Requires 2 years of investment banking or consulting experience.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 2
   },
   "b01cfe33046f69f2": {
     "cached_at": "2026-09-14",
@@ -7841,17 +7687,6 @@
     "seniority": "mid",
     "verified": true,
     "years": 0
-  },
-  "b55c17fb3caa51d9": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
   },
   "b58f0f7d0f790cb4": {
     "cached_at": "2026-10-19",
@@ -8205,17 +8040,6 @@
     "verified": false,
     "years": 8
   },
-  "bd4fa3fdc09343a0": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "bd534df26c11123d": {
     "cached_at": "2026-11-18",
     "clearance_required": false,
@@ -8303,6 +8127,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 3
+  },
+  "bfe2546cf60aede0": {
+    "cached_at": "2026-12-02",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Entry-level fullstack role accepting practical experience or a Bachelor's.",
+    "salary": "$130,000",
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
   },
   "bfea8bc25236612d": {
     "cached_at": "2026-09-21",
@@ -8612,6 +8447,17 @@
     "verified": true,
     "years": 0
   },
+  "c702edfaebb2afbe": {
+    "cached_at": "2026-12-02",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 2,
+    "reason": "Product manager role requiring enterprise finance system integrations.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 3
+  },
   "c71052b5eff6d2b5": {
     "cached_at": "2026-11-26",
     "clearance_required": false,
@@ -8644,6 +8490,17 @@
     "seniority": null,
     "verified": false,
     "years": null
+  },
+  "c735dd4c08b3b181": {
+    "cached_at": "2026-12-02",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 5
   },
   "c79cfb31b0a815d4": {
     "cached_at": "2026-11-09",
@@ -8975,17 +8832,6 @@
     "verified": true,
     "years": 0
   },
-  "d275bf736fc77316": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "d27ddb38ba3b90e3": {
     "cached_at": "2026-10-06",
     "clearance_required": true,
@@ -9172,17 +9018,6 @@
     "seniority": null,
     "verified": false,
     "years": 8
-  },
-  "d5456c42884384a6": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 2,
-    "reason": "Requires 2 years of investment banking or consulting experience.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 2
   },
   "d615a47e556b7ab2": {
     "cached_at": "2026-11-01",
@@ -9503,17 +9338,6 @@
     "verified": true,
     "years": 0
   },
-  "ddd49c2fb1efbaab": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "dde634a3a06f3bf5": {
     "cached_at": "2026-10-23",
     "clearance_required": false,
@@ -9626,6 +9450,17 @@
   },
   "e103b885afde218d": {
     "cached_at": "2026-10-24",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
+  },
+  "e127e8842f2aa999": {
+    "cached_at": "2026-12-02",
     "clearance_required": false,
     "entry_level": false,
     "fit_score": null,
@@ -9855,6 +9690,17 @@
     "verified": true,
     "years": 0
   },
+  "e591c9b5c3fab62b": {
+    "cached_at": "2026-12-02",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 8
+  },
   "e5ec30e6eb606644": {
     "cached_at": "2026-11-18",
     "clearance_required": false,
@@ -9931,6 +9777,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 5
+  },
+  "e74d2a8b8e345d00": {
+    "cached_at": "2026-12-02",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
   },
   "e77fbf5f3db359d6": {
     "cached_at": "2026-11-16",
@@ -10075,17 +9932,6 @@
     "verified": true,
     "years": 3
   },
-  "ec0b37aaba78d985": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Explicitly states it is not for new graduates or entry-level applicants.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
-  },
   "ec246608b1dfa475": {
     "cached_at": "2026-10-27",
     "clearance_required": false,
@@ -10173,17 +10019,6 @@
     "seniority": null,
     "verified": false,
     "years": null
-  },
-  "ef3b9fe94458dd6c": {
-    "cached_at": "2026-09-02",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Immediate hire role; candidate is not available until January 2027.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 0
   },
   "ef4b3782afebdc6f": {
     "cached_at": "2026-11-26",
