@@ -1066,17 +1066,6 @@
     "verified": true,
     "years": 0
   },
-  "19c20330fb18b316": {
-    "cached_at": "2026-09-03",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 5
-  },
   "19cb6a06d1c83e98": {
     "cached_at": "2026-11-24",
     "clearance_required": false,
@@ -1263,6 +1252,17 @@
     "seniority": "junior",
     "verified": true,
     "years": 2
+  },
+  "1ec2c5d96cab678e": {
+    "cached_at": "2026-12-03",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 2,
+    "reason": "Requires 3+ years of backend development experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 3
   },
   "1f0f112f161697a1": {
     "cached_at": "2026-10-29",
@@ -1506,6 +1506,17 @@
     "verified": true,
     "years": 5
   },
+  "248b1cc99ddc5e0b": {
+    "cached_at": "2026-12-03",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "No explicit experience requirement stated in posting.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
   "24c2c6dd3e5d8867": {
     "cached_at": "2026-10-13",
     "clearance_required": true,
@@ -1582,17 +1593,6 @@
     "seniority": "new_grad",
     "verified": true,
     "years": 0
-  },
-  "2700b7867afcc953": {
-    "cached_at": "2026-09-03",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Requires 12 months experience; timing mismatch with January 2027 availability.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 1
   },
   "2715a67300bcdf2b": {
     "cached_at": "2026-09-18",
@@ -2914,17 +2914,6 @@
     "verified": false,
     "years": null
   },
-  "44b30b053578c06c": {
-    "cached_at": "2026-09-03",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Candidate available Jan 2027; immediate hire role is timing mismatch.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 0
-  },
   "455e02474d7ea44b": {
     "cached_at": "2026-11-03",
     "clearance_required": false,
@@ -3750,17 +3739,6 @@
     "verified": true,
     "years": 3
   },
-  "5b6d1acd0c4901a2": {
-    "cached_at": "2026-09-03",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Requires 2+ years experience; start date mismatch (available Jan 2027).",
-    "salary": "$133k-$184k",
-    "seniority": "junior",
-    "verified": true,
-    "years": 2
-  },
   "5bba914bee306be3": {
     "cached_at": "2026-11-05",
     "clearance_required": false,
@@ -3992,6 +3970,17 @@
     "verified": false,
     "years": 5
   },
+  "61f643994d1ca628": {
+    "cached_at": "2026-12-03",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 2,
+    "reason": "Requires track record of owning consumer products and advertising.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 0
+  },
   "61fee014e55bf9cf": {
     "cached_at": "2026-10-31",
     "clearance_required": false,
@@ -4024,17 +4013,6 @@
     "seniority": null,
     "verified": false,
     "years": null
-  },
-  "62a7ace6e6d41d43": {
-    "cached_at": "2026-09-03",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Candidate available January 2027; role is for immediate hire.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 0
   },
   "62d2993b7c131d19": {
     "cached_at": "2026-11-29",
@@ -4476,6 +4454,17 @@
     "verified": false,
     "years": 4
   },
+  "6af224b449102530": {
+    "cached_at": "2026-12-03",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 5,
+    "reason": "Explicitly targets fresh graduates and entry-level software engineers.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
   "6b2dc7234e62d394": {
     "cached_at": "2026-11-17",
     "clearance_required": false,
@@ -4486,6 +4475,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 3
+  },
+  "6b9027a35eed3c2c": {
+    "cached_at": "2026-12-03",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Explicitly seeks Staff and Senior Staff frontend engineers.",
+    "salary": null,
+    "seniority": "staff",
+    "verified": true,
+    "years": 5
   },
   "6b93e79927ab4f82": {
     "cached_at": "2026-10-29",
@@ -5050,17 +5050,6 @@
   },
   "7b8ffc98d689224b": {
     "cached_at": "2026-09-05",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 5
-  },
-  "7ba7dea07787b35e": {
-    "cached_at": "2026-09-03",
     "clearance_required": false,
     "entry_level": false,
     "fit_score": null,
@@ -5972,17 +5961,6 @@
     "verified": true,
     "years": 2
   },
-  "8fd0bec3311c06fc": {
-    "cached_at": "2026-09-03",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 5
-  },
   "901cd517f86cd460": {
     "cached_at": "2026-10-14",
     "clearance_required": false,
@@ -6445,6 +6423,17 @@
     "verified": false,
     "years": null
   },
+  "99a0de6b3ebbe7e2": {
+    "cached_at": "2026-12-03",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 3,
+    "reason": "Requires 2+ years of experience; candidate graduates Dec 2026.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 2
+  },
   "99f5253bbc1044cb": {
     "cached_at": "2026-09-30",
     "clearance_required": false,
@@ -6510,17 +6499,6 @@
     "seniority": "junior",
     "verified": true,
     "years": 0
-  },
-  "9ade58e8b1220607": {
-    "cached_at": "2026-09-03",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Requires 2+ years experience; start date mismatch (available Jan 2027).",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 2
   },
   "9ae5083b348ca799": {
     "cached_at": "2026-11-18",
@@ -6643,6 +6621,17 @@
     "verified": true,
     "years": 2
   },
+  "9d95d5c72e74e558": {
+    "cached_at": "2026-12-03",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 3,
+    "reason": "Early member role on a growing team without explicit experience minimum.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
+  },
   "9daa334e6666fbcf": {
     "cached_at": "2026-12-01",
     "clearance_required": false,
@@ -6730,6 +6719,17 @@
     "seniority": null,
     "verified": false,
     "years": 5
+  },
+  "a0f8e3d78defff83": {
+    "cached_at": "2026-12-03",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Demands 3+ years of product management experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 3
   },
   "a16f10d22b6cd658": {
     "cached_at": "2026-09-26",
@@ -7302,6 +7302,17 @@
     "seniority": "new_grad",
     "verified": true,
     "years": 0
+  },
+  "accaed117c232d35": {
+    "cached_at": "2026-12-03",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 2,
+    "reason": "Requires proven track record in technical education and delivery.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 3
   },
   "ad13740df9e5499f": {
     "cached_at": "2026-10-14",
@@ -7952,28 +7963,6 @@
     "verified": true,
     "years": 0
   },
-  "bb8ffe8ff5a4f95c": {
-    "cached_at": "2026-09-03",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 5
-  },
-  "bc3692f58e5b979d": {
-    "cached_at": "2026-09-03",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 8
-  },
   "bc4e647eed69b275": {
     "cached_at": "2026-09-30",
     "clearance_required": true,
@@ -8334,6 +8323,17 @@
     "reason": "Excellent match for 2027 entry-level role and graduation timeline.",
     "salary": "$75,600-$151,200",
     "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
+  "c4b21c7fb156eef5": {
+    "cached_at": "2026-12-03",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 3,
+    "reason": "Described as an opportunity for an aspiring Sales Engineer.",
+    "salary": null,
+    "seniority": "junior",
     "verified": true,
     "years": 0
   },
@@ -9062,6 +9062,17 @@
     "seniority": null,
     "verified": false,
     "years": 5
+  },
+  "d735f4eb85926728": {
+    "cached_at": "2026-12-03",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 3,
+    "reason": "Requires 2+ years of web application and data engineering experience.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 2
   },
   "d76ddbe435e05edc": {
     "cached_at": "2026-10-06",
@@ -10361,6 +10372,17 @@
     "verified": true,
     "years": 2
   },
+  "f66c1497619f8593": {
+    "cached_at": "2026-12-03",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 7
+  },
   "f699e5ac0677b5e4": {
     "cached_at": "2026-10-20",
     "clearance_required": false,
@@ -10393,6 +10415,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 0
+  },
+  "f802fcaf47b2cfd2": {
+    "cached_at": "2026-12-03",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 2,
+    "reason": "Requires deep experience in distributed systems and performance.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 3
   },
   "f86b8782699e1e8e": {
     "cached_at": "2026-10-23",
@@ -10556,6 +10589,17 @@
     "reason": "Senior role requiring extensive experience and immediate start.",
     "salary": null,
     "seniority": "senior",
+    "verified": true,
+    "years": 0
+  },
+  "fbae08475a956b2f": {
+    "cached_at": "2026-12-03",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 3,
+    "reason": "No experience requirement stated, but requires technical object storage skills.",
+    "salary": null,
+    "seniority": "junior",
     "verified": true,
     "years": 0
   },
@@ -10778,5 +10822,16 @@
     "seniority": null,
     "verified": false,
     "years": 7
+  },
+  "ffd77552e1ad68da": {
+    "cached_at": "2026-12-03",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 2,
+    "reason": "Requires building complex distributed systems and senior scope.",
+    "salary": null,
+    "seniority": "senior",
+    "verified": true,
+    "years": 3
   }
 }

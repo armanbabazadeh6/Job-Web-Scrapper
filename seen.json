@@ -68,21 +68,6 @@
     "verify_reason": "Requires developer platform experience; no minimum years stated.",
     "years_required": 0
   },
-  "06bed5dc7d72dbeb": {
-    "company": "Elevenlabs",
-    "first_seen": "2026-11-02",
-    "fit_score": 2,
-    "location": "Remote",
-    "posted_at": "2026-11-02T12:27:06.128000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Full-Stack Engineer (Backend Leaning) - Studio",
-    "role_category": "swe",
-    "source": "Ashby:elevenlabs",
-    "url": "https://jobs.ashbyhq.com/elevenlabs/a1c86d02-e9df-4580-87e4-1333f2b83e94",
-    "verified": true,
-    "verify_reason": "Immediate hiring timeline does not match January 2027 availability.",
-    "years_required": 0
-  },
   "071c05a3b021315e": {
     "company": "Circle",
     "first_seen": "2026-11-17",
@@ -464,6 +449,21 @@
     "verify_reason": "Requires 2+ years experience; candidate available January 2027.",
     "years_required": 2
   },
+  "248b1cc99ddc5e0b": {
+    "company": "Reddit",
+    "first_seen": "2026-12-03",
+    "fit_score": 4,
+    "location": "Remote - United States",
+    "posted_at": "2026-12-02T19:45:26-05:00",
+    "posting_type": "verified_entry",
+    "role": "Full-Stack Software Engineer, Signals",
+    "role_category": "swe",
+    "source": "Greenhouse:reddit",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
+    "verified": true,
+    "verify_reason": "No explicit experience requirement stated in posting.",
+    "years_required": 0
+  },
   "24d0d501b602d739": {
     "company": "SambaNova",
     "first_seen": "2026-11-10",
@@ -532,22 +532,6 @@
     "role_category": "platform",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1qn?s=A"
-  },
-  "29d04bd5df47c783": {
-    "company": "Keysight Technologies, Inc.",
-    "first_seen": "2026-11-02",
-    "fit_score": 1,
-    "location": "Pasadena, California",
-    "posted_at": "2026-11-02T00:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Solutions Engineer (Entry Level)",
-    "role_category": "sales_eng",
-    "salary": "$97,490-$162,480",
-    "source": "JSearch",
-    "url": "https://jobs.digitalhire.com/job-listing/opening/5vDThkqq2K5y48CldiBUOt",
-    "verified": true,
-    "verify_reason": "Immediate opening; candidate is not available until January 2027.",
-    "years_required": 0
   },
   "2a349a6f395d2c75": {
     "clearance_required": true,
@@ -655,21 +639,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1EQ?s=A"
-  },
-  "32dbde12c7683206": {
-    "company": "Palantir",
-    "first_seen": "2026-11-02",
-    "fit_score": 4,
-    "location": "New York, NY",
-    "posted_at": "2026-11-02T22:20:40.973000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer - Applied AI, Defense Applications",
-    "role_category": "swe",
-    "source": "Lever:palantir",
-    "url": "https://jobs.lever.co/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
-    "verified": true,
-    "verify_reason": "No experience requirements stated in the description.",
-    "years_required": 0
   },
   "372109905577f54d": {
     "company": "Shield",
@@ -1143,6 +1112,21 @@
     "source": "Ashby:cursor",
     "url": "https://jobs.ashbyhq.com/cursor/164e27cd-289e-4bcd-8aaf-5280e75c5ed6"
   },
+  "6af224b449102530": {
+    "company": "RK Infotech LLC",
+    "first_seen": "2026-12-03",
+    "fit_score": 5,
+    "location": "Hopewell, Florida",
+    "posted_at": "2026-12-02T21:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Junior Software Engineer",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/junior-software-engineer-at-rk-infotech-llc-4496954891",
+    "verified": true,
+    "verify_reason": "Explicitly targets fresh graduates and entry-level software engineers.",
+    "years_required": 0
+  },
   "6ca196c9363491b2": {
     "company": "Secureframe",
     "first_seen": "2026-11-21",
@@ -1179,21 +1163,6 @@
     "url": "https://jobs.ashbyhq.com/cursor/39928fa7-8acc-41b9-9143-97b760774f05",
     "verified": true,
     "verify_reason": "Requires prior product engineering experience; timing gap for Jan 2027 grad.",
-    "years_required": 0
-  },
-  "728eae6da9dd717f": {
-    "company": "Elevenlabs",
-    "first_seen": "2026-11-02",
-    "fit_score": 4,
-    "location": "United States",
-    "posted_at": "2026-11-02T18:19:57.531000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Deployment Strategist - North America",
-    "role_category": "swe",
-    "source": "Ashby:elevenlabs",
-    "url": "https://jobs.ashbyhq.com/elevenlabs/8c068ebf-c79f-4f12-97ef-b4c9a4f7ae5f",
-    "verified": true,
-    "verify_reason": "No experience requirements stated in the description.",
     "years_required": 0
   },
   "7356b89073aa12ab": {
@@ -1293,21 +1262,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": ""
-  },
-  "8563905fe786e46c": {
-    "company": "Reddit",
-    "first_seen": "2026-11-02",
-    "fit_score": 4,
-    "location": "Remote - United States",
-    "posted_at": "2026-11-02T18:28:32-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Infrastructure Engineering",
-    "role_category": "swe",
-    "source": "Greenhouse:reddit",
-    "url": "https://job-boards.greenhouse.io/reddit/jobs/8337444",
-    "verified": true,
-    "verify_reason": "No experience requirements stated in the description.",
-    "years_required": 0
   },
   "856a4a04f19286fc": {
     "company": "Natoma",
@@ -1563,6 +1517,21 @@
     "verify_reason": "Requires 0-2 years experience; security clearance is only preferred.",
     "years_required": 0
   },
+  "99a0de6b3ebbe7e2": {
+    "company": "Databricks",
+    "first_seen": "2026-12-03",
+    "fit_score": 3,
+    "location": "United States",
+    "posted_at": "2026-12-02T11:07:26-05:00",
+    "posting_type": "verified_entry",
+    "role": "Deployment Strategist - AMER Enterprise",
+    "role_category": "swe",
+    "source": "Greenhouse:databricks",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8968061002",
+    "verified": true,
+    "verify_reason": "Requires 2+ years of experience; candidate graduates Dec 2026.",
+    "years_required": 2
+  },
   "9a033858bbd4261f": {
     "company": "Twilio",
     "first_seen": "2026-11-18",
@@ -1635,16 +1604,20 @@
     "verify_reason": "Entry-level software role requiring no experience, matches post-graduation availability.",
     "years_required": 0
   },
-  "9f2f52e7289e2335": {
-    "company": "Decagon",
-    "first_seen": "2026-11-02",
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-02T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Member of Technical Staff",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/19g?s=A"
+  "9d95d5c72e74e558": {
+    "company": "Brex",
+    "first_seen": "2026-12-03",
+    "fit_score": 3,
+    "location": "Seattle, Washington, United States",
+    "posted_at": "2026-12-02T11:10:53-05:00",
+    "posting_type": "verified_entry",
+    "role": "Solutions Consultant, Banking",
+    "role_category": "sales_eng",
+    "source": "Greenhouse:brex",
+    "url": "https://www.brex.com/careers/8968805002?gh_jid=8968805002",
+    "verified": true,
+    "verify_reason": "Early member role on a growing team without explicit experience minimum.",
+    "years_required": 0
   },
   "a7867a297546fb8c": {
     "company": "Cursor",
@@ -1925,17 +1898,6 @@
     "verify_reason": "No experience required; fullstack software engineer role.",
     "years_required": 0
   },
-  "bbdeaf98cd8f8cf6": {
-    "company": "Fireworks AI",
-    "first_seen": "2026-11-02",
-    "location": "San Mateo, CA",
-    "posted_at": "2026-11-02T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Member of Technical Staff",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/19h?s=A"
-  },
   "bcb3bbf21de9e234": {
     "company": "Epic Systems Corporation",
     "first_seen": "2026-11-26",
@@ -2049,6 +2011,21 @@
     "source": "JSearch",
     "url": "https://www.linkedin.com/jobs/view/software-engineer-core-systems-new-grad-2027-at-scout-ai-4495253866"
   },
+  "c4b21c7fb156eef5": {
+    "company": "Samsara",
+    "first_seen": "2026-12-03",
+    "fit_score": 3,
+    "location": "Remote - UK",
+    "posted_at": "2026-12-02T12:06:02-05:00",
+    "posting_type": "verified_entry",
+    "role": "Mid-Market Sales Engineer",
+    "role_category": "sales_eng",
+    "source": "Greenhouse:samsara",
+    "url": "https://www.samsara.com/company/careers/roles/8433469?gh_jid=8433469",
+    "verified": true,
+    "verify_reason": "Described as an opportunity for an aspiring Sales Engineer.",
+    "years_required": 0
+  },
   "c5b4bae1929060af": {
     "clearance_required": true,
     "company": "Futurepillar",
@@ -2123,6 +2100,17 @@
     "verify_reason": "Matches graduation window; program starts June 2027.",
     "years_required": 0
   },
+  "cf4cf34bcc23ed40": {
+    "company": "Quora",
+    "first_seen": "2026-12-03",
+    "location": "Remote",
+    "posted_at": "2026-12-03T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad: Full Stack Software Engineer",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/1PV?s=A"
+  },
   "d082a3a0c19b23fb": {
     "company": "Keysight Technologies",
     "first_seen": "2026-11-05",
@@ -2196,6 +2184,21 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1oT?s=A"
+  },
+  "d735f4eb85926728": {
+    "company": "Rescale",
+    "first_seen": "2026-12-03",
+    "fit_score": 3,
+    "location": "Remote (North America)",
+    "posted_at": "2026-12-02T21:34:51.927000+00:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer, Money Team",
+    "role_category": "swe",
+    "source": "Ashby:rescale",
+    "url": "https://jobs.ashbyhq.com/rescale/13c6317e-4b89-4b34-8f0f-4473db854bc6",
+    "verified": true,
+    "verify_reason": "Requires 2+ years of web application and data engineering experience.",
+    "years_required": 2
   },
   "d9e54e7ef66c4ad1": {
     "company": "Winn-Marion Companies",
@@ -2560,6 +2563,32 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1rE?s=A"
   },
+  "fb059bcffdb8f554": {
+    "company": "Composio",
+    "first_seen": "2026-12-03",
+    "location": "San Francisco, CA",
+    "posted_at": "2026-12-03T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad: Forward Deployed Engineer",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/1PU?s=A"
+  },
+  "fbae08475a956b2f": {
+    "company": "Dropbox",
+    "first_seen": "2026-12-03",
+    "fit_score": 3,
+    "location": "Remote - US: All locations",
+    "posted_at": "2026-12-02T23:47:29-05:00",
+    "posting_type": "verified_entry",
+    "role": "Solutions Engineer",
+    "role_category": "sales_eng",
+    "source": "Greenhouse:dropbox",
+    "url": "https://jobs.dropbox.com/listing/8411560?gh_jid=8411560",
+    "verified": true,
+    "verify_reason": "No experience requirement stated, but requires technical object storage skills.",
+    "years_required": 0
+  },
   "fc83bbc0d6f858c7": {
     "company": "Affirm",
     "first_seen": "2026-11-21",
@@ -2600,16 +2629,5 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1IJ?s=A"
-  },
-  "ff9c157fb935dcdb": {
-    "company": "Verkada",
-    "first_seen": "2026-11-02",
-    "location": "San Mateo, CA",
-    "posted_at": "2026-11-02T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Backend Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/19H?s=A"
   }
 }
