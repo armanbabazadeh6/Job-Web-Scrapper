@@ -2826,6 +2826,17 @@
     "verified": false,
     "years": 4
   },
+  "423d4c7227189f89": {
+    "cached_at": "2026-12-04",
+    "clearance_required": true,
+    "entry_level": true,
+    "fit_score": 5,
+    "reason": "Matches candidate graduating December 2026 for 2027 start.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
   "424a7e076da8fff8": {
     "cached_at": "2026-10-06",
     "clearance_required": false,
@@ -3067,6 +3078,17 @@
     "seniority": "senior",
     "verified": true,
     "years": 10
+  },
+  "49d24d98b7e8e384": {
+    "cached_at": "2026-12-04",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 1,
+    "reason": "Immediate start date does not match candidate's January 2027 availability.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 0
   },
   "49dc87898056cf82": {
     "cached_at": "2026-09-19",
@@ -4585,6 +4607,17 @@
     "seniority": null,
     "verified": false,
     "years": null
+  },
+  "6d21fbb72ed76597": {
+    "cached_at": "2026-12-04",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 5+ years experience, exceeding entry-level qualifications.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 5
   },
   "6dc30eb1fed258cc": {
     "cached_at": "2026-11-01",
@@ -7060,6 +7093,17 @@
     "seniority": null,
     "verified": false,
     "years": null
+  },
+  "a65410252d20b576": {
+    "cached_at": "2026-12-04",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 2,
+    "reason": "Immediate start date does not match candidate's January 2027 availability.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
   },
   "a6d5b70178beaa54": {
     "cached_at": "2026-09-30",
@@ -9755,6 +9799,17 @@
     "seniority": "senior",
     "verified": true,
     "years": 7
+  },
+  "e6713cc0ca3df67e": {
+    "cached_at": "2026-12-04",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 2,
+    "reason": "Immediate start date does not match candidate's January 2027 availability.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
   },
   "e67846c77b661292": {
     "cached_at": "2026-10-26",

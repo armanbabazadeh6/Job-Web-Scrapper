@@ -728,6 +728,22 @@
     "verify_reason": "Start date mismatch for January 2027 availability.",
     "years_required": 0
   },
+  "423d4c7227189f89": {
+    "clearance_required": true,
+    "company": "Northrop Grumman",
+    "first_seen": "2026-12-04",
+    "fit_score": 5,
+    "location": "Palmdale, California",
+    "posted_at": null,
+    "posting_type": "verified_entry",
+    "role": "2027 Associate Software Engineer",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://jobs.northropgrumman.com/careers/job/1340075672553-2027-associate-software-engineer-united-states-california-palmdale?domain=ngc.com",
+    "verified": true,
+    "verify_reason": "Matches candidate graduating December 2026 for 2027 start.",
+    "years_required": 0
+  },
   "46034e45e4e9f43c": {
     "company": "PNC",
     "first_seen": "2026-11-07",
@@ -805,6 +821,21 @@
     "role_category": "platform",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1iB?s=A"
+  },
+  "49d24d98b7e8e384": {
+    "company": "Supabase",
+    "first_seen": "2026-12-04",
+    "fit_score": 1,
+    "location": "Remote, APAC",
+    "posted_at": "2026-12-04T14:52:04.353000+00:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer, Observability - Logging (Japan, Singapore)",
+    "role_category": "swe",
+    "source": "Ashby:supabase",
+    "url": "https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723",
+    "verified": true,
+    "verify_reason": "Immediate start date does not match candidate's January 2027 availability.",
+    "years_required": 0
   },
   "4a55211d198ac61a": {
     "company": "IMC",
@@ -1443,6 +1474,17 @@
     "verify_reason": "Requires 1 to 2 years of experience; entry level role.",
     "years_required": 1
   },
+  "91462049a87a323c": {
+    "company": "XPENG Motors",
+    "first_seen": "2026-12-04",
+    "location": "Santa Clara, California",
+    "posted_at": null,
+    "posting_type": "new_grad",
+    "role": "Software Engineer New Grad - Computing Platform",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.jobleads.com/us/job/software-engineer-new-grad-computing-platform--santa-clara--e99e1cc8a11d8c6f3da2939050845c16d"
+  },
   "955b0d5300c67267": {
     "company": "Quantiq",
     "first_seen": "2026-11-23",
@@ -1653,6 +1695,21 @@
     "url": "https://www.brex.com/careers/8968805002?gh_jid=8968805002",
     "verified": true,
     "verify_reason": "Early member role on a growing team without explicit experience minimum.",
+    "years_required": 0
+  },
+  "a65410252d20b576": {
+    "company": "Samsara",
+    "first_seen": "2026-12-04",
+    "fit_score": 2,
+    "location": "Remote - CA; Remote - IL; Remote - Seattle; Remote - TX",
+    "posted_at": "2026-12-04T07:07:44-05:00",
+    "posting_type": "verified_entry",
+    "role": "Implementation Consultant",
+    "role_category": "consulting",
+    "source": "Greenhouse:samsara",
+    "url": "https://www.samsara.com/company/careers/roles/8435457?gh_jid=8435457",
+    "verified": true,
+    "verify_reason": "Immediate start date does not match candidate's January 2027 availability.",
     "years_required": 0
   },
   "a7867a297546fb8c": {
@@ -2414,6 +2471,21 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1Ee?s=A"
+  },
+  "e6713cc0ca3df67e": {
+    "company": "WASEYABEK DEVELOPMENT COMPANY LLC",
+    "first_seen": "2026-12-04",
+    "fit_score": 2,
+    "location": "Warren, Michigan",
+    "posted_at": null,
+    "posting_type": "verified_entry",
+    "role": "Developer I (Software Developer) - Army Logistics",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.indeed.com/viewjob?jk=13317f16c20315df",
+    "verified": true,
+    "verify_reason": "Immediate start date does not match candidate's January 2027 availability.",
+    "years_required": 0
   },
   "e7e1495804cdb8db": {
     "company": "Cursor",
