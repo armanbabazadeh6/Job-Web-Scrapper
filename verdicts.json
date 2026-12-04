@@ -780,6 +780,17 @@
     "verified": true,
     "years": 0
   },
+  "12ace6422ac46992": {
+    "cached_at": "2026-12-04",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 2,
+    "reason": "Requires 2+ years experience; timing mismatch for December 2026 graduate.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 2
+  },
   "12d0158113df9083": {
     "cached_at": "2026-11-20",
     "clearance_required": false,
@@ -823,6 +834,17 @@
     "seniority": "junior",
     "verified": true,
     "years": 0
+  },
+  "147dee8bac12c7ff": {
+    "cached_at": "2026-12-04",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 3+ years of software engineering experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 3
   },
   "149c226b9d14a74c": {
     "cached_at": "2026-09-29",
@@ -1087,17 +1109,6 @@
     "seniority": "mid",
     "verified": true,
     "years": 3
-  },
-  "1a21a33eee435886": {
-    "cached_at": "2026-09-04",
-    "clearance_required": true,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Timeline mismatch (available Jan 2027) and requires prior field engineering experience.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 0
   },
   "1a31a7ce73352a3e": {
     "cached_at": "2026-11-05",
@@ -1395,17 +1406,6 @@
     "seniority": "new_grad",
     "verified": true,
     "years": 0
-  },
-  "21e3f65b14861491": {
-    "cached_at": "2026-09-04",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 5
   },
   "225daf3f0676e6a0": {
     "cached_at": "2026-09-16",
@@ -1996,6 +1996,17 @@
     "entry_level": true,
     "fit_score": 3,
     "reason": "Founding member role with no stated experience minimum.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
+  },
+  "2ff41c4ea9bf4558": {
+    "cached_at": "2026-12-04",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 2,
+    "reason": "No experience stated; timing mismatch for December 2026 graduate.",
     "salary": null,
     "seniority": "junior",
     "verified": true,
@@ -2969,6 +2980,17 @@
     "verified": false,
     "years": null
   },
+  "46964611bd0dc4a1": {
+    "cached_at": "2026-12-04",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 5+ years of product management experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 5
+  },
   "474232416531d064": {
     "cached_at": "2026-11-10",
     "clearance_required": false,
@@ -3508,17 +3530,6 @@
     "verified": false,
     "years": 4
   },
-  "541ceb8bbd811934": {
-    "cached_at": "2026-09-04",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "543883f501ce0396": {
     "cached_at": "2026-10-26",
     "clearance_required": false,
@@ -3771,17 +3782,6 @@
     "seniority": null,
     "verified": false,
     "years": null
-  },
-  "5c380e6365bb3292": {
-    "cached_at": "2026-09-04",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Timeline mismatch (available Jan 2027) and requires prior field engineering experience.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 0
   },
   "5c5002a80c3661c9": {
     "cached_at": "2026-10-01",
@@ -4289,6 +4289,17 @@
     "verified": false,
     "years": null
   },
+  "67e5823b1d807d62": {
+    "cached_at": "2026-12-04",
+    "clearance_required": true,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Associate role requiring 1 year experience and security clearance.",
+    "salary": "$82,000 to $89,000",
+    "seniority": "junior",
+    "verified": true,
+    "years": 1
+  },
   "67e6b702d61449da": {
     "cached_at": "2026-09-11",
     "clearance_required": false,
@@ -4497,6 +4508,17 @@
     "seniority": null,
     "verified": false,
     "years": 7
+  },
+  "6bb2f208d22a6524": {
+    "cached_at": "2026-12-04",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 4+ years of technical consulting experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 4
   },
   "6c14e7cee438e3da": {
     "cached_at": "2026-10-10",
@@ -4927,6 +4949,17 @@
     "verified": false,
     "years": 7
   },
+  "7954a249b55b5ef9": {
+    "cached_at": "2026-12-04",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Entry-level remote role suitable for recent Computer Science graduates.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
   "795b9d7edaa17a05": {
     "cached_at": "2026-10-19",
     "clearance_required": false,
@@ -5114,17 +5147,6 @@
     "verified": false,
     "years": null
   },
-  "7dbc8b8f641e9038": {
-    "cached_at": "2026-09-04",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "7e19a56c02841c16": {
     "cached_at": "2026-09-25",
     "clearance_required": false,
@@ -5146,6 +5168,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 3
+  },
+  "7e74e58c37e3a0bd": {
+    "cached_at": "2026-12-04",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 4+ years of technical consulting experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 4
   },
   "7ecdb7e26dc7b867": {
     "cached_at": "2026-11-19",
@@ -5345,6 +5378,17 @@
     "verified": false,
     "years": null
   },
+  "8387547e678d7ec3": {
+    "cached_at": "2026-12-04",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 2,
+    "reason": "No experience stated; timing mismatch for December 2026 graduate.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
+  },
   "83aad823336e4f24": {
     "cached_at": "2026-10-15",
     "clearance_required": false,
@@ -5366,6 +5410,17 @@
     "seniority": null,
     "verified": false,
     "years": null
+  },
+  "841a8e54fb3ad4b7": {
+    "cached_at": "2026-12-04",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 2,
+    "reason": "No experience stated; timing mismatch for December 2026 graduate.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
   },
   "841d7ebb3df5717c": {
     "cached_at": "2026-11-25",
@@ -5685,6 +5740,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 0
+  },
+  "8a07ac42d4a2e1dd": {
+    "cached_at": "2026-12-04",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 3,
+    "reason": "Requires 1-3 years of experience building production distributed systems.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 1
   },
   "8a0bd1696736074a": {
     "cached_at": "2026-10-21",
@@ -6181,17 +6247,6 @@
     "verified": true,
     "years": 3
   },
-  "941898949cccabf6": {
-    "cached_at": "2026-09-04",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "94462e45103347fd": {
     "cached_at": "2026-11-12",
     "clearance_required": false,
@@ -6411,17 +6466,6 @@
     "seniority": "junior",
     "verified": true,
     "years": 0
-  },
-  "99925bcbe21272c0": {
-    "cached_at": "2026-09-04",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
   },
   "99a0de6b3ebbe7e2": {
     "cached_at": "2026-12-03",
@@ -6841,17 +6885,6 @@
     "verified": false,
     "years": null
   },
-  "a35b66a5b96c8347": {
-    "cached_at": "2026-09-04",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 5
-  },
   "a38a6ee7874d3113": {
     "cached_at": "2026-10-21",
     "clearance_required": false,
@@ -6917,17 +6950,6 @@
     "seniority": "mid",
     "verified": true,
     "years": 0
-  },
-  "a4a8daf2bf88180f": {
-    "cached_at": "2026-09-04",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
   },
   "a4ba3eeca7401e01": {
     "cached_at": "2026-11-09",
@@ -8051,16 +8073,16 @@
     "verified": true,
     "years": 3
   },
-  "bd94d1d0ae494af1": {
-    "cached_at": "2026-09-04",
+  "bdaf012782f748ba": {
+    "cached_at": "2026-12-04",
     "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
+    "entry_level": true,
+    "fit_score": 3,
+    "reason": "Software Engineer II role with no explicit minimum experience listed.",
     "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
+    "seniority": "mid",
+    "verified": true,
+    "years": 0
   },
   "bdb0d946c3f48fb1": {
     "cached_at": "2026-11-05",
@@ -8519,6 +8541,17 @@
     "entry_level": true,
     "fit_score": 2,
     "reason": "Entry-level role for recent graduates, but start timing mismatches Jan 2027.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
+  "c7c8dcc02d885b14": {
+    "cached_at": "2026-12-04",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 5,
+    "reason": "Explicitly targets December 2026 graduates for entry-level embedded role.",
     "salary": null,
     "seniority": "new_grad",
     "verified": true,
@@ -9294,6 +9327,17 @@
     "verified": true,
     "years": 0
   },
+  "dc7f34b4b80595aa": {
+    "cached_at": "2026-12-04",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Entry-level associate role for foundational software development skills.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
   "dcc1c090ab4ede40": {
     "cached_at": "2026-10-09",
     "clearance_required": false,
@@ -9370,17 +9414,6 @@
     "seniority": "mid",
     "verified": true,
     "years": 3
-  },
-  "de5f42bc4c4fb236": {
-    "cached_at": "2026-09-04",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
   },
   "df0da3392df89515": {
     "cached_at": "2026-10-29",
@@ -10537,17 +10570,6 @@
     "verified": true,
     "years": 0
   },
-  "fa7bf1d1efed6478": {
-    "cached_at": "2026-09-04",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Immediate start date mismatch for a December 2026 graduate.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 0
-  },
   "faa37fe79de159d1": {
     "cached_at": "2026-10-09",
     "clearance_required": false,
@@ -10646,17 +10668,6 @@
     "seniority": null,
     "verified": false,
     "years": 5
-  },
-  "fcd6c4ddd77ac0a1": {
-    "cached_at": "2026-09-04",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
   },
   "fced6222395da5c9": {
     "cached_at": "2026-10-02",
@@ -10822,6 +10833,17 @@
     "seniority": null,
     "verified": false,
     "years": 7
+  },
+  "ffa9e043ee6fd7de": {
+    "cached_at": "2026-12-04",
+    "clearance_required": true,
+    "entry_level": true,
+    "fit_score": 5,
+    "reason": "Targeted 2027 entry-level associate role matching candidate graduation timeline.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
   },
   "ffd77552e1ad68da": {
     "cached_at": "2026-12-03",
