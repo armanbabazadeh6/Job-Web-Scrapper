@@ -901,6 +901,17 @@
     "verified": true,
     "years": 2
   },
+  "15863b43bee1bec6": {
+    "cached_at": "2026-12-05",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Explicitly senior role requiring ownership of large-scale pipelines.",
+    "salary": null,
+    "seniority": "senior",
+    "verified": true,
+    "years": 0
+  },
   "159165011e4cae22": {
     "cached_at": "2026-10-02",
     "clearance_required": false,
@@ -1572,17 +1583,6 @@
     "verified": true,
     "years": 0
   },
-  "269caba8a3f18edd": {
-    "cached_at": "2026-09-05",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 2,
-    "reason": "Candidate not available until January 2027; immediate hire expected.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 0
-  },
   "26dcb7e13e2591d1": {
     "cached_at": "2026-11-10",
     "clearance_required": false,
@@ -1974,6 +1974,17 @@
     "entry_level": true,
     "fit_score": 5,
     "reason": "Hiring for January 2027 cohort, perfect match for graduation timeline.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
+  "2f365629894172f1": {
+    "cached_at": "2026-12-05",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Accepts project or internship experience for entry-level full-stack role.",
     "salary": null,
     "seniority": "new_grad",
     "verified": true,
@@ -2528,6 +2539,17 @@
     "seniority": "junior",
     "verified": true,
     "years": 1
+  },
+  "3e045781c5e2531f": {
+    "cached_at": "2026-12-05",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 5
   },
   "3e2ef52522d5c71f": {
     "cached_at": "2026-09-14",
@@ -3529,6 +3551,17 @@
     "seniority": null,
     "verified": false,
     "years": 5
+  },
+  "53e32f30e008806c": {
+    "cached_at": "2026-12-05",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 3+ years of experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 3
   },
   "53f88b2160c9aade": {
     "cached_at": "2026-11-03",
@@ -5114,17 +5147,6 @@
     "verified": true,
     "years": 2
   },
-  "7b8ffc98d689224b": {
-    "cached_at": "2026-09-05",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 5
-  },
   "7bbb1e79f07c90f5": {
     "cached_at": "2026-11-19",
     "clearance_required": false,
@@ -5322,6 +5344,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 3
+  },
+  "81a050b0c0219d92": {
+    "cached_at": "2026-12-05",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 3,
+    "reason": "No experience requirement stated; candidate available January 2027.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 0
   },
   "81fc60a9f881ba91": {
     "cached_at": "2026-11-10",
@@ -7171,6 +7204,17 @@
     "verified": true,
     "years": 8
   },
+  "a824d6013f90b427": {
+    "cached_at": "2026-12-05",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 3,
+    "reason": "Accepts internship experience; candidate available in January 2027.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
   "a87663a242d3065b": {
     "cached_at": "2026-09-24",
     "clearance_required": false,
@@ -7192,6 +7236,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 3
+  },
+  "a9301f08222f5ff8": {
+    "cached_at": "2026-12-05",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 8
   },
   "a93827da03598647": {
     "cached_at": "2026-11-17",
@@ -7633,6 +7688,17 @@
     "verified": false,
     "years": null
   },
+  "b34b78d117f21a57": {
+    "cached_at": "2026-12-05",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 3+ years of production software engineering experience.",
+    "salary": "$156,000-$184,000",
+    "seniority": "mid",
+    "verified": true,
+    "years": 3
+  },
   "b34d26530b56bb3e": {
     "cached_at": "2026-11-19",
     "clearance_required": false,
@@ -7787,17 +7853,6 @@
     "verified": true,
     "years": 0
   },
-  "b5dd1b294d613b79": {
-    "cached_at": "2026-09-05",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires senior leadership experience as a Product Lead.",
-    "salary": null,
-    "seniority": "lead",
-    "verified": true,
-    "years": 0
-  },
   "b5eb47d72d2ca6a5": {
     "cached_at": "2026-11-25",
     "clearance_required": false,
@@ -7860,6 +7915,17 @@
     "fit_score": 1,
     "reason": "Requires 5 years of post-baccalaureate software engineering experience.",
     "salary": "$193,461 - $285,600/yr",
+    "seniority": "senior",
+    "verified": true,
+    "years": 5
+  },
+  "b6fdeeb205047d3a": {
+    "cached_at": "2026-12-05",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 5+ years of software or ML engineering experience.",
+    "salary": null,
     "seniority": "senior",
     "verified": true,
     "years": 5
@@ -8656,6 +8722,17 @@
     "verified": true,
     "years": 2
   },
+  "c96cdbb77d222e21": {
+    "cached_at": "2026-12-05",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 2,
+    "reason": "Entry-level role for recent grads; start timing mismatched for Jan 2027.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
   "c9e84b128cc79672": {
     "cached_at": "2026-10-07",
     "clearance_required": false,
@@ -8666,6 +8743,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 0
+  },
+  "ca9899ade10caa50": {
+    "cached_at": "2026-12-05",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 2,
+    "reason": "Requires 2+ years experience and immediate availability before graduation.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 2
   },
   "cbb34327434213c2": {
     "cached_at": "2026-11-10",
@@ -10570,6 +10658,17 @@
     "verified": true,
     "years": 0
   },
+  "f9c068186ae4814c": {
+    "cached_at": "2026-12-05",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 5
+  },
   "f9e763a9ad4df45b": {
     "cached_at": "2026-11-12",
     "clearance_required": false,
@@ -10644,6 +10743,17 @@
     "reason": "Requires prior professional experience as a credit investor.",
     "salary": null,
     "seniority": "mid",
+    "verified": true,
+    "years": 0
+  },
+  "fb2ee7ba3c1bd44c": {
+    "cached_at": "2026-12-05",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires leading chip design through tapeout and bring-up.",
+    "salary": null,
+    "seniority": "senior",
     "verified": true,
     "years": 0
   },

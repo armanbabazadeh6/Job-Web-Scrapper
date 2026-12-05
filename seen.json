@@ -132,21 +132,6 @@
     "verify_reason": "No experience requirements stated, but role is not new-grad targeted.",
     "years_required": 0
   },
-  "0fc1c2b5ea1d3302": {
-    "company": "Ramp",
-    "first_seen": "2026-11-04",
-    "fit_score": 4,
-    "location": "Remote (US)",
-    "posted_at": "2026-11-03T22:33:38.811000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Technical Consultant, Commercial",
-    "role_category": "consulting",
-    "source": "Ashby:ramp",
-    "url": "https://jobs.ashbyhq.com/ramp/100c09be-f179-406f-893e-8a212f32c642",
-    "verified": true,
-    "verify_reason": "No experience required; suitable for a technical new graduate.",
-    "years_required": 0
-  },
   "0fd467e6c9f41e6c": {
     "company": "Northrop Grumman",
     "first_seen": "2026-11-13",
@@ -246,17 +231,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1wd?s=A"
-  },
-  "14b29e585360622b": {
-    "company": "endeavorai.com",
-    "first_seen": "2026-11-04",
-    "location": "Chicago, IL",
-    "posted_at": "2026-11-04T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Forward Deployed Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1fT?s=A"
   },
   "14c782758ff76bde": {
     "company": "Modal",
@@ -603,6 +577,21 @@
     "source": "vanshb03 New-Grad 2026",
     "url": ""
   },
+  "2f365629894172f1": {
+    "company": "Minutehouse",
+    "first_seen": "2026-12-05",
+    "fit_score": 4,
+    "location": "",
+    "posted_at": null,
+    "posting_type": "verified_entry",
+    "role": "Full-Stack Web Developer",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/full-stack-web-developer-at-minutehouse-4497330615",
+    "verified": true,
+    "verify_reason": "Accepts project or internship experience for entry-level full-stack role.",
+    "years_required": 0
+  },
   "2ff41c4ea9bf4558": {
     "company": "Ramp",
     "first_seen": "2026-12-04",
@@ -877,17 +866,6 @@
     "verified": true,
     "verify_reason": "Requires prior production backend systems experience and track record.",
     "years_required": 0
-  },
-  "4e473e32d0d3f941": {
-    "company": "Nuance Labs",
-    "first_seen": "2026-11-04",
-    "location": "Seattle, WA",
-    "posted_at": "2026-11-04T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Member of Technical Staff \u2014 Model Optimization and Inference",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1g7?s=A"
   },
   "52da92db6dfc241d": {
     "company": "Airbnb",
@@ -1257,6 +1235,21 @@
     "url": "https://jobs.ashbyhq.com/cursor/5eca4fb7-1ae0-4eb2-8f87-fa470b3c1d17",
     "verified": true,
     "verify_reason": "Accepts CS degree; start date Jan 2027 creates timing mismatch.",
+    "years_required": 0
+  },
+  "81a050b0c0219d92": {
+    "company": "Instacart",
+    "first_seen": "2026-12-05",
+    "fit_score": 3,
+    "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+    "posted_at": "2026-12-04T12:29:04-05:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer II, - Ads",
+    "role_category": "swe",
+    "source": "Greenhouse:instacart",
+    "url": "https://instacart.careers/job/?gh_jid=8435070",
+    "verified": true,
+    "verify_reason": "No experience requirement stated; candidate available January 2027.",
     "years_required": 0
   },
   "81fc60a9f881ba91": {
@@ -1739,6 +1732,21 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1Ce?s=A"
   },
+  "a824d6013f90b427": {
+    "company": "Affirm",
+    "first_seen": "2026-12-05",
+    "fit_score": 3,
+    "location": "Remote US",
+    "posted_at": "2026-12-04T14:22:46-05:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer I, Backend",
+    "role_category": "swe",
+    "source": "Greenhouse:affirm",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+    "verified": true,
+    "verify_reason": "Accepts internship experience; candidate available in January 2027.",
+    "years_required": 0
+  },
   "a93827da03598647": {
     "company": "Stripe",
     "first_seen": "2026-11-17",
@@ -1840,21 +1848,6 @@
     "url": "https://www.samsara.com/company/careers/roles/8359108?gh_jid=8359108",
     "verified": true,
     "verify_reason": "No experience required, but timing mismatch for January 2027 availability.",
-    "years_required": 0
-  },
-  "b32be1ca89d95cc2": {
-    "company": "RTX",
-    "first_seen": "2026-11-04",
-    "fit_score": 5,
-    "location": "Cedar Rapids, Iowa",
-    "posted_at": "2026-11-04T00:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Entry-Level Software Developer - Application Support & Sustainment (Remote)",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://careers.rtx.com/global/en/job/01885356/Entry-Level-Software-Developer-Application-Support-Sustainment-Remote",
-    "verified": true,
-    "verify_reason": "Requires degree and under two years experience; fits graduation timeline.",
     "years_required": 0
   },
   "b396fa4badab05b6": {
@@ -2192,6 +2185,21 @@
     "verify_reason": "Requires 2 years of prior full-time software development experience.",
     "years_required": 2
   },
+  "c96cdbb77d222e21": {
+    "company": "SynergisticIT",
+    "first_seen": "2026-12-05",
+    "fit_score": 2,
+    "location": "Montgomery, Alabama",
+    "posted_at": null,
+    "posting_type": "verified_entry",
+    "role": "Junior Full Stack Engineer at SynergisticIT United States",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://nailtechexpert.com/apply/job/junior-full-stack-engineer-at-synergisticit-united-states-d3RwdTBDR2lKSHFvTVN4SEFicThyNUc2RWc9PQ==",
+    "verified": true,
+    "verify_reason": "Entry-level role for recent grads; start timing mismatched for Jan 2027.",
+    "years_required": 0
+  },
   "ca50e39d0549856c": {
     "company": "Peraton",
     "first_seen": "2026-11-17",
@@ -2202,6 +2210,21 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1Bi?s=A"
+  },
+  "ca9899ade10caa50": {
+    "company": "Databricks",
+    "first_seen": "2026-12-05",
+    "fit_score": 2,
+    "location": "United States",
+    "posted_at": "2026-12-04T17:18:55-05:00",
+    "posting_type": "verified_entry",
+    "role": "Deployment Strategist - AMER Industries",
+    "role_category": "swe",
+    "source": "Greenhouse:databricks",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8968108002",
+    "verified": true,
+    "verify_reason": "Requires 2+ years experience and immediate availability before graduation.",
+    "years_required": 2
   },
   "cbb34327434213c2": {
     "company": "Cursor",
