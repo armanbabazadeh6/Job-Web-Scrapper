@@ -1504,6 +1504,21 @@
     "verify_reason": "Requires production billing experience; start date Jan 2027 creates timing gap.",
     "years_required": 0
   },
+  "970aa1389bd26fe9": {
+    "company": "The Mitre Corporation",
+    "first_seen": "2026-12-05",
+    "fit_score": 4,
+    "location": "McLean, Virginia",
+    "posted_at": null,
+    "posting_type": "verified_entry",
+    "role": "Software Engineer",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://careers.mitre.org/us/en/job/R117614/Software-Engineer",
+    "verified": true,
+    "verify_reason": "Early-career full-time position requiring 0-2 years of software engineering experience.",
+    "years_required": 0
+  },
   "970bde83bf9dd16d": {
     "company": "HNTB Corporation",
     "first_seen": "2026-11-05",

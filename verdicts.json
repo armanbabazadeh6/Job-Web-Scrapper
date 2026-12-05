@@ -6401,6 +6401,17 @@
     "verified": true,
     "years": 5
   },
+  "970aa1389bd26fe9": {
+    "cached_at": "2026-12-05",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Early-career full-time position requiring 0-2 years of software engineering experience.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
+  },
   "9724ddc1ebd24475": {
     "cached_at": "2026-09-22",
     "clearance_required": false,
@@ -8138,6 +8149,17 @@
     "seniority": "new_grad",
     "verified": true,
     "years": 0
+  },
+  "bcd65cadb54adef0": {
+    "cached_at": "2026-12-05",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 4
   },
   "bcfa24924ad5c866": {
     "cached_at": "2026-10-14",
