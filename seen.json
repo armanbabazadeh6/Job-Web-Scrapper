@@ -1231,6 +1231,21 @@
     "verify_reason": "Accepts CS degree; start date Jan 2027 creates timing mismatch.",
     "years_required": 0
   },
+  "7ef396bbe470e209": {
+    "company": "BAE Systems",
+    "first_seen": "2026-12-06",
+    "fit_score": 4,
+    "location": "Hudson, New Hampshire",
+    "posted_at": null,
+    "posting_type": "verified_entry",
+    "role": "Software Engineer II (Sign-On Bonus Available)",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://jobs.baesystems.com/global/en/job/129817BR/Software-Engineer-II-Sign-On-Bonus-Available",
+    "verified": true,
+    "verify_reason": "Targets early career software professionals with no experience requirement stated.",
+    "years_required": 0
+  },
   "81a050b0c0219d92": {
     "company": "Instacart",
     "first_seen": "2026-12-05",

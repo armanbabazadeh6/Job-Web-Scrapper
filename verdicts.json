@@ -5279,6 +5279,17 @@
     "verified": false,
     "years": 5
   },
+  "7ef396bbe470e209": {
+    "cached_at": "2026-12-06",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Targets early career software professionals with no experience requirement stated.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
+  },
   "805cdf97009231d9": {
     "cached_at": "2026-11-18",
     "clearance_required": false,
@@ -5718,6 +5729,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 2
+  },
+  "87840bfc6c98b56b": {
+    "cached_at": "2026-12-06",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 3-6 years of full-stack software engineering experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 3
   },
   "87915addd2359939": {
     "cached_at": "2026-09-30",
@@ -6301,6 +6323,17 @@
     "seniority": null,
     "verified": false,
     "years": 5
+  },
+  "939bd7b2eddb1162": {
+    "cached_at": "2026-12-06",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
   },
   "93a20338974857c0": {
     "cached_at": "2026-10-06",
@@ -8127,6 +8160,17 @@
     "seniority": "junior",
     "verified": true,
     "years": 0
+  },
+  "bb8595ef3bb2bbda": {
+    "cached_at": "2026-12-06",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 5
   },
   "bc4e647eed69b275": {
     "cached_at": "2026-09-30",
@@ -10162,6 +10206,17 @@
     "seniority": "staff",
     "verified": true,
     "years": 0
+  },
+  "e93fcbd2416e7424": {
+    "cached_at": "2026-12-06",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
   },
   "e968ff8f3bac745a": {
     "cached_at": "2026-10-09",
