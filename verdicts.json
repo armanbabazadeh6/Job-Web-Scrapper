@@ -2529,6 +2529,17 @@
     "verified": true,
     "years": 0
   },
+  "3d3320b1b1566293": {
+    "cached_at": "2026-12-06",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Associate role with no experience required.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
+  },
   "3dd24364dace7b0b": {
     "cached_at": "2026-10-27",
     "clearance_required": false,
@@ -4297,6 +4308,17 @@
     "reason": "Requires immediate availability; candidate not available until January 2027.",
     "salary": null,
     "seniority": "junior",
+    "verified": true,
+    "years": 0
+  },
+  "66eb4c0a21a7e9df": {
+    "cached_at": "2026-12-06",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 5,
+    "reason": "Entry-level 2027 role aligns perfectly with candidate graduation timeline.",
+    "salary": "$120,960-$195,048",
+    "seniority": "new_grad",
     "verified": true,
     "years": 0
   },
@@ -8315,6 +8337,17 @@
     "verified": true,
     "years": 0
   },
+  "c0e4ad458fd67216": {
+    "cached_at": "2026-12-06",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Full-time role with no experience requirement specified.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
+  },
   "c0fcb48339e1650b": {
     "cached_at": "2026-09-30",
     "clearance_required": false,
@@ -8578,6 +8611,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 3
+  },
+  "c6894e0b074e632c": {
+    "cached_at": "2026-12-06",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Infrastructure engineering role open to starting career levels.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
   },
   "c6d9c6246ae0a804": {
     "cached_at": "2026-10-08",

@@ -649,17 +649,6 @@
     "verify_reason": "Requires platform system experience; no minimum years required.",
     "years_required": 0
   },
-  "3a6964f405ff0231": {
-    "company": "FlexAI",
-    "first_seen": "2026-11-05",
-    "location": "San Jose, CA",
-    "posted_at": "2026-11-05T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1iq?s=A"
-  },
   "3cc9c41ba8751cfc": {
     "company": "Openai",
     "first_seen": "2026-11-25",
@@ -685,6 +674,21 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1mS?s=A"
+  },
+  "3d3320b1b1566293": {
+    "company": "DZYNE Technologies",
+    "first_seen": "2026-12-06",
+    "fit_score": 4,
+    "location": "Irvine, California",
+    "posted_at": null,
+    "posting_type": "verified_entry",
+    "role": "Associate Software Engineer",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/associate-software-engineer-at-dzyne-technologies-4497393173",
+    "verified": true,
+    "verify_reason": "Associate role with no experience required.",
+    "years_required": 0
   },
   "40d12a505ee1f388": {
     "company": "Cogniteh Technologies",
@@ -800,17 +804,6 @@
     "verify_reason": "Requires 2-3 years experience and has start timing mismatch.",
     "years_required": 2
   },
-  "488392921a91f343": {
-    "company": "Northrop Grumman",
-    "first_seen": "2026-11-05",
-    "location": "Roy, UT",
-    "posted_at": "2026-11-05T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Associate Cyber Systems Engineer \ud83c\uddfa\ud83c\uddf8",
-    "role_category": "platform",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1iB?s=A"
-  },
   "49d24d98b7e8e384": {
     "company": "Supabase",
     "first_seen": "2026-12-04",
@@ -906,21 +899,6 @@
     "url": "https://www.linkedin.com/jobs/view/forward-deployed-engineer-us-east-coast-at-n8n-4493891776",
     "verified": true,
     "verify_reason": "Immediate enterprise deployment role; candidate available starting January 2027.",
-    "years_required": 0
-  },
-  "5bba914bee306be3": {
-    "company": "Tech Consulting",
-    "first_seen": "2026-11-05",
-    "fit_score": 4,
-    "location": "Knoxville, Tennessee",
-    "posted_at": "2026-11-04T16:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Junior Software Engineer",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://www.linkedin.com/jobs/view/junior-software-engineer-at-tech-consulting-4485503636",
-    "verified": true,
-    "verify_reason": "Ideal for recent graduates; requires no prior full-time experience.",
     "years_required": 0
   },
   "5c8c5a849c309c6d": {
@@ -1037,6 +1015,22 @@
     "url": "https://www.linkedin.com/jobs/view/l1-java-software-developer-at-beaconfire-inc-4494229134",
     "verified": true,
     "verify_reason": "Requires immediate availability; candidate not available until January 2027.",
+    "years_required": 0
+  },
+  "66eb4c0a21a7e9df": {
+    "company": "IBM",
+    "first_seen": "2026-12-06",
+    "fit_score": 5,
+    "location": "California City, California",
+    "posted_at": null,
+    "posting_type": "verified_entry",
+    "role": "Entry Level Software Developer 2027",
+    "role_category": "swe",
+    "salary": "$120,960-$195,048",
+    "source": "JSearch",
+    "url": "https://www.theladders.com/job/entry-level-software-developer-2027-ibm-california-city-ca_90157765",
+    "verified": true,
+    "verify_reason": "Entry-level 2027 role aligns perfectly with candidate graduation timeline.",
     "years_required": 0
   },
   "674936c1bbb74894": {
@@ -1519,17 +1513,6 @@
     "verify_reason": "Early-career full-time position requiring 0-2 years of software engineering experience.",
     "years_required": 0
   },
-  "970bde83bf9dd16d": {
-    "company": "HNTB Corporation",
-    "first_seen": "2026-11-05",
-    "location": "Hollywood, Florida",
-    "posted_at": "2026-11-05T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad Software Engineer - Launch",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://www.learn4good.com/jobs/hollywood/florida/software_development/5584332758/e/"
-  },
   "9788bf475e121a0f": {
     "company": "Ramp",
     "first_seen": "2026-11-19",
@@ -1543,21 +1526,6 @@
     "url": "https://jobs.ashbyhq.com/ramp/da40ed6e-1c32-4284-89f5-2ad0813b8d49",
     "verified": true,
     "verify_reason": "Requires immediate availability; candidate available starting January 2027.",
-    "years_required": 0
-  },
-  "986f0bb840232c5b": {
-    "company": "Valeris",
-    "first_seen": "2026-11-05",
-    "fit_score": 3,
-    "location": "Morrisville, North Carolina",
-    "posted_at": "2026-11-05T16:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Junior Product Analyst",
-    "role_category": "product",
-    "source": "JSearch",
-    "url": "https://www.linkedin.com/jobs/view/junior-product-analyst-at-valeris-4485843505",
-    "verified": true,
-    "verify_reason": "Explicitly entry-level, but immediate hiring timeline precedes candidate's availability date.",
     "years_required": 0
   },
   "98ab9997599b350b": {
@@ -1646,22 +1614,6 @@
     "url": "https://jobs.ashbyhq.com/openai/e70a2b94-17d7-4083-a028-943bae53d126",
     "verified": true,
     "verify_reason": "Entry level, but start timing mismatch for January 2027 availability.",
-    "years_required": 0
-  },
-  "9ae58a89d886e69a": {
-    "company": "Bectran, Inc.",
-    "first_seen": "2026-11-05",
-    "fit_score": 2,
-    "location": "Schaumburg, Illinois",
-    "posted_at": "2026-11-04T17:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Associate Software Engineer",
-    "role_category": "swe",
-    "salary": "$70,000 to $75,000",
-    "source": "JSearch",
-    "url": "https://www.linkedin.com/jobs/view/associate-software-engineer-at-bectran-inc-4487524312",
-    "verified": true,
-    "verify_reason": "Entry-level CS position, but immediate hiring mismatches January 2027 availability.",
     "years_required": 0
   },
   "9b3cdcaa22368dc8": {
@@ -1902,17 +1854,6 @@
     "source": "JSearch",
     "url": "https://www.ziprecruiter.com/c/SpruceID/Job/Full-Stack-Software-Engineer-Remote/-in-Remote,US?jid=19daffea3bfe03e5"
   },
-  "b4cead70cd23f759": {
-    "company": "Booz Allen Hamilton",
-    "first_seen": "2026-11-05",
-    "location": "McLean, VA",
-    "posted_at": "2026-11-05T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Software Developer \ud83c\uddfa\ud83c\uddf8",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1iX?s=A"
-  },
   "b528b14bf5c4f4a7": {
     "company": "Reddit",
     "first_seen": "2026-11-12",
@@ -2066,21 +2007,6 @@
     "verify_reason": "Software Engineer II role with no explicit minimum experience listed.",
     "years_required": 0
   },
-  "bdb0d946c3f48fb1": {
-    "company": "Openai",
-    "first_seen": "2026-11-05",
-    "fit_score": 3,
-    "location": "San Francisco",
-    "posted_at": "2026-11-05T19:33:17.025000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Agent Platform",
-    "role_category": "swe",
-    "source": "Ashby:openai",
-    "url": "https://jobs.ashbyhq.com/openai/783704d7-5afa-45aa-899b-1d6799f73004",
-    "verified": true,
-    "verify_reason": "No minimum experience stated; hiring timeline precedes candidate's January 2027 availability.",
-    "years_required": 0
-  },
   "be3b5677039df0e2": {
     "company": "IBM",
     "first_seen": "2026-11-23",
@@ -2127,6 +2053,21 @@
     "verify_reason": "Entry-level fullstack role accepting practical experience or a Bachelor's.",
     "years_required": 0
   },
+  "c0e4ad458fd67216": {
+    "company": "International Business Machines Corporation",
+    "first_seen": "2026-12-06",
+    "fit_score": 4,
+    "location": "Rochester, Minnesota",
+    "posted_at": null,
+    "posting_type": "verified_entry",
+    "role": "Cloud & Infrastructure Software Engineer",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.jobleads.com/us/job/cloud-infrastructure-software-engineer--rochester--e4e8d0597496bf45d004a043c38971f15",
+    "verified": true,
+    "verify_reason": "Full-time role with no experience requirement specified.",
+    "years_required": 0
+  },
   "c0ecd46ab5e5a13a": {
     "company": "Scout AI",
     "first_seen": "2026-11-26",
@@ -2167,6 +2108,21 @@
     "url": "https://www.linkedin.com/jobs/view/software-engineering-entry-level-at-futurepillar-4489896741",
     "verified": true,
     "verify_reason": "Entry level software role requiring 0+ years experience and Secret clearance.",
+    "years_required": 0
+  },
+  "c6894e0b074e632c": {
+    "company": "Epic",
+    "first_seen": "2026-12-06",
+    "fit_score": 4,
+    "location": "Fullerton, California",
+    "posted_at": null,
+    "posting_type": "verified_entry",
+    "role": "Infrastructure Engineer",
+    "role_category": "platform",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/infrastructure-engineer-at-epic-4454284882",
+    "verified": true,
+    "verify_reason": "Infrastructure engineering role open to starting career levels.",
     "years_required": 0
   },
   "c7c8dcc02d885b14": {
@@ -2282,17 +2238,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1PV?s=A"
-  },
-  "d082a3a0c19b23fb": {
-    "company": "Keysight Technologies",
-    "first_seen": "2026-11-05",
-    "location": "Santa Rosa, CA",
-    "posted_at": "2026-11-05T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Software Engineer, Semiconductor Technology \ud83c\uddfa\ud83c\uddf8",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": ""
   },
   "d1143df8c1383306": {
     "company": "Ramp",
@@ -2541,21 +2486,6 @@
     "verify_reason": "Requires database experience; no minimum years of experience stated.",
     "years_required": 0
   },
-  "e8b7044ad1887168": {
-    "company": "Openai",
-    "first_seen": "2026-11-05",
-    "fit_score": 3,
-    "location": "San Francisco",
-    "posted_at": "2026-11-05T22:23:39.541000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Founding Full Stack Software Engineer, Consulting",
-    "role_category": "swe",
-    "source": "Ashby:openai",
-    "url": "https://jobs.ashbyhq.com/openai/80c40695-5cd7-4206-96b6-873158a8e696",
-    "verified": true,
-    "verify_reason": "No minimum experience stated; hiring timeline precedes candidate's January 2027 availability.",
-    "years_required": 0
-  },
   "eb987f298771f990": {
     "company": "Salesforce",
     "first_seen": "2026-11-11",
@@ -2594,17 +2524,6 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1p1?s=A"
   },
-  "eef7d066d0d591d3": {
-    "company": "General Motors",
-    "first_seen": "2026-11-05",
-    "location": "",
-    "posted_at": "2026-11-04T07:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "Software Systems Engineer, Data Labeling Engineering - Early Career",
-    "role_category": "platform",
-    "source": "JSearch",
-    "url": "https://search-careers.gm.com/en/jobs/jr-202619939/software-systems-engineer-data-labeling-engineering-early-career/"
-  },
   "ef0cdfd1ad5348ff": {
     "company": "Digitize",
     "first_seen": "2026-11-17",
@@ -2619,17 +2538,6 @@
     "verified": true,
     "verify_reason": "Explicitly welcomes recent grads for entry-level embedded role.",
     "years_required": 0
-  },
-  "efc2882d9b6e2678": {
-    "company": "StubHub",
-    "first_seen": "2026-11-05",
-    "location": "New York, NY",
-    "posted_at": "2026-11-05T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Software Engineer I, Consumer Experience",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1iQ?s=A"
   },
   "f0a150d69b074bb4": {
     "company": "Cursor",
