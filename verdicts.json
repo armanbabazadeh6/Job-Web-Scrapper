@@ -4520,6 +4520,17 @@
     "verified": false,
     "years": 4
   },
+  "6acd543390b63c80": {
+    "cached_at": "2026-12-07",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Entry-level role open to fresh graduates with 0 years required.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
   "6ad86cfb12852c51": {
     "cached_at": "2026-09-21",
     "clearance_required": false,
@@ -6236,6 +6247,17 @@
     "verified": true,
     "years": 0
   },
+  "92224db94d848ad7": {
+    "cached_at": "2026-12-07",
+    "clearance_required": true,
+    "entry_level": true,
+    "fit_score": 3,
+    "reason": "Entry-level role requiring 0 years experience but demands clearance eligibility.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
   "923e233c7fbc7e5c": {
     "cached_at": "2026-10-07",
     "clearance_required": false,
@@ -7930,6 +7952,17 @@
     "verified": true,
     "years": 2
   },
+  "b61323e982472d94": {
+    "cached_at": "2026-12-07",
+    "clearance_required": true,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 7 years experience and active TS/SCI poly clearance.",
+    "salary": null,
+    "seniority": "senior",
+    "verified": true,
+    "years": 7
+  },
   "b61e4b8d1e9de044": {
     "cached_at": "2026-09-13",
     "clearance_required": false,
@@ -9327,6 +9360,17 @@
     "verified": false,
     "years": null
   },
+  "d67fd54643dbadcf": {
+    "cached_at": "2026-12-07",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Entry-level embedded software position requiring no prior experience.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
   "d6cfe07a92336b52": {
     "cached_at": "2026-10-29",
     "clearance_required": false,
@@ -9656,6 +9700,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 3
+  },
+  "dec15695d3506f97": {
+    "cached_at": "2026-12-07",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Entry-level backend position requiring no prior professional experience.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
   },
   "df0da3392df89515": {
     "cached_at": "2026-10-29",
@@ -10599,6 +10654,17 @@
     "fit_score": 1,
     "reason": "Candidate's availability (January 2027) does not align with current hiring timeline.",
     "salary": "$82,000",
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
+  "f479fdd1be6269ce": {
+    "cached_at": "2026-12-07",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Entry-level software engineer role targeting recent computer science graduates.",
+    "salary": null,
     "seniority": "new_grad",
     "verified": true,
     "years": 0
