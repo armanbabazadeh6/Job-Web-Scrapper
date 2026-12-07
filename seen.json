@@ -707,6 +707,17 @@
     "verify_reason": "Matches candidate graduating December 2026 for 2027 start.",
     "years_required": 0
   },
+  "438857fbfdee6a2b": {
+    "company": "Microsoft",
+    "first_seen": "2026-12-07",
+    "location": "Remote",
+    "posted_at": "2026-12-07T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad 2027: Software Engineering, CoreAI",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/1TU?s=A"
+  },
   "46034e45e4e9f43c": {
     "company": "PNC",
     "first_seen": "2026-11-07",
@@ -986,6 +997,22 @@
     "url": "https://www.theladders.com/job/entry-level-software-developer-2027-ibm-california-city-ca_90157765",
     "verified": true,
     "verify_reason": "Entry-level 2027 role aligns perfectly with candidate graduation timeline.",
+    "years_required": 0
+  },
+  "671ad970d3f43f17": {
+    "clearance_required": true,
+    "company": "BAE Systems",
+    "first_seen": "2026-12-07",
+    "fit_score": 5,
+    "location": "San Diego, California",
+    "posted_at": null,
+    "posting_type": "verified_entry",
+    "role": "2027 Entry Level Software Engineer - Hardware",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://jobs.baesystems.com/global/en/job/128963BR/2027-Entry-Level-Software-Engineer-Hardware",
+    "verified": true,
+    "verify_reason": "Entry-level role for 2027 grads requiring security clearance eligibility.",
     "years_required": 0
   },
   "674936c1bbb74894": {
@@ -1446,6 +1473,21 @@
     "verify_reason": "Requires 1 to 2 years of experience; entry level role.",
     "years_required": 1
   },
+  "9127ea1b01ba53a9": {
+    "company": "Nike",
+    "first_seen": "2026-12-07",
+    "fit_score": 3,
+    "location": "Beaverton, Oregon",
+    "posted_at": null,
+    "posting_type": "verified_entry",
+    "role": "Software Engineer II - Service Platform",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://careers.nike.com/software-engineer-ii-service-platform/job/R-98475",
+    "verified": true,
+    "verify_reason": "Requires 2+ years experience, matching the entry-level threshold.",
+    "years_required": 2
+  },
   "91462049a87a323c": {
     "company": "XPENG Motors",
     "first_seen": "2026-12-04",
@@ -1657,6 +1699,17 @@
     "verified": true,
     "verify_reason": "Early member role on a growing team without explicit experience minimum.",
     "years_required": 0
+  },
+  "a47ad1a01b8e6439": {
+    "company": "SpruceID",
+    "first_seen": "2026-12-07",
+    "location": "Parkersburg, West Virginia",
+    "posted_at": null,
+    "posting_type": "new_grad",
+    "role": "Full-Stack Software Engineer (New Grad) - Remote at SpruceID United States",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://strategicshift.co/work/job/full-stack-software-engineer-new-grad-remote-at-spruceid-united-states-RGpSQncxdzNDSkZ6bW5wVlhoNEM0c3AvdkE9PQ=="
   },
   "a65410252d20b576": {
     "company": "Samsara",

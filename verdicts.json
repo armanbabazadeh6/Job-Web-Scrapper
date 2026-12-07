@@ -1561,6 +1561,17 @@
     "verified": true,
     "years": 0
   },
+  "259d621c2ca21c92": {
+    "cached_at": "2026-12-07",
+    "clearance_required": true,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 4-8 years experience and Top Secret clearance.",
+    "salary": "$87,100\u2013$157,450",
+    "seniority": "mid",
+    "verified": true,
+    "years": 4
+  },
   "262c27e18676d656": {
     "cached_at": "2026-10-07",
     "clearance_required": false,
@@ -3012,6 +3023,17 @@
     "seniority": "junior",
     "verified": true,
     "years": 0
+  },
+  "463e012ae7775c55": {
+    "cached_at": "2026-12-07",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
   },
   "465ba174366918b7": {
     "cached_at": "2026-11-09",
@@ -6192,6 +6214,17 @@
     "verified": false,
     "years": null
   },
+  "9127ea1b01ba53a9": {
+    "cached_at": "2026-12-07",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 3,
+    "reason": "Requires 2+ years experience, matching the entry-level threshold.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 2
+  },
   "915453e97f8d8292": {
     "cached_at": "2026-10-22",
     "clearance_required": false,
@@ -6400,6 +6433,17 @@
     "seniority": null,
     "verified": false,
     "years": null
+  },
+  "948960de8b405465": {
+    "cached_at": "2026-12-07",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires a minimum of 4 years of prior relevant experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 4
   },
   "94a73c0342b73f70": {
     "cached_at": "2026-10-19",
@@ -9216,6 +9260,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 0
+  },
+  "d3a7b88ae0a78a0e": {
+    "cached_at": "2026-12-07",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires at least six years of hands-on experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 6
   },
   "d3f84c2338f3a1fe": {
     "cached_at": "2026-09-19",
