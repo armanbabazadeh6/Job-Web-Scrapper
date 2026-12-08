@@ -5235,6 +5235,17 @@
     "verified": false,
     "years": 8
   },
+  "7c448ff311757ecb": {
+    "cached_at": "2026-12-08",
+    "clearance_required": true,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 8 years of experience and active TS/SCI clearance.",
+    "salary": null,
+    "seniority": "senior",
+    "verified": true,
+    "years": 8
+  },
   "7c69f1dd5f25d444": {
     "cached_at": "2026-11-01",
     "clearance_required": false,
@@ -6676,6 +6687,17 @@
     "verified": true,
     "years": 0
   },
+  "992f361e0ff93e2c": {
+    "cached_at": "2026-12-08",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 8
+  },
   "99413e09e24dd5cc": {
     "cached_at": "2026-10-24",
     "clearance_required": false,
@@ -6719,6 +6741,17 @@
     "seniority": "new_grad",
     "verified": true,
     "years": 0
+  },
+  "99fbc61db13cb54e": {
+    "cached_at": "2026-12-08",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
   },
   "9a00c4751bfbca7a": {
     "cached_at": "2026-10-09",

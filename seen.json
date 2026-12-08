@@ -2371,6 +2371,17 @@
     "verify_reason": "Requires 2+ years of web application and data engineering experience.",
     "years_required": 2
   },
+  "dc022f89108d4536": {
+    "company": "Dell Technologies",
+    "first_seen": "2026-12-08",
+    "location": "Hopkinton, MA",
+    "posted_at": "2026-12-08T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad 2027: ISG Software Engineer 1",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/1UM?s=A"
+  },
   "dc7f34b4b80595aa": {
     "company": "Cisive Inc.",
     "first_seen": "2026-12-04",
