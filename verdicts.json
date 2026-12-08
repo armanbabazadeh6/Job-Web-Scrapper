@@ -230,6 +230,17 @@
     "verified": false,
     "years": 6
   },
+  "05508c4dda598bd0": {
+    "cached_at": "2026-12-08",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
+  },
   "059da0cbeeec59db": {
     "cached_at": "2026-11-25",
     "clearance_required": false,
@@ -3057,6 +3068,17 @@
     "verified": true,
     "years": 5
   },
+  "46c294aedf8851a1": {
+    "cached_at": "2026-12-08",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 8
+  },
   "474232416531d064": {
     "cached_at": "2026-11-10",
     "clearance_required": false,
@@ -5719,6 +5741,17 @@
     "verified": true,
     "years": 3
   },
+  "86ce013549a39ced": {
+    "cached_at": "2026-12-08",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
+  },
   "86e40032e7578cdc": {
     "cached_at": "2026-10-21",
     "clearance_required": false,
@@ -8183,6 +8216,17 @@
     "verified": false,
     "years": 5
   },
+  "b9fb0be7d88656c6": {
+    "cached_at": "2026-12-08",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 5,
+    "reason": "Explicitly targets new graduates and early-career software engineers.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
   "ba5fdb839603c4cd": {
     "cached_at": "2026-10-13",
     "clearance_required": false,
@@ -8986,6 +9030,17 @@
     "verified": true,
     "years": 3
   },
+  "ccc921ecc498a165": {
+    "cached_at": "2026-12-08",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 2,
+    "reason": "Requires prior security architecture and production backend engineering experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 0
+  },
   "ccf05fedbf6519be": {
     "cached_at": "2026-10-23",
     "clearance_required": false,
@@ -9381,6 +9436,17 @@
     "seniority": null,
     "verified": false,
     "years": 8
+  },
+  "d54b6c1d16c95434": {
+    "cached_at": "2026-12-08",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 3+ years of experience and prior pre-sales experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 3
   },
   "d615a47e556b7ab2": {
     "cached_at": "2026-11-01",
@@ -10372,6 +10438,17 @@
     "verified": true,
     "years": 0
   },
+  "ed1ac3c7a6537c74": {
+    "cached_at": "2026-12-08",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 4
+  },
   "ed33a9a2e34210b3": {
     "cached_at": "2026-11-10",
     "clearance_required": false,
@@ -10709,6 +10786,17 @@
     "fit_score": 1,
     "reason": "Candidate's availability (January 2027) does not align with current hiring timeline.",
     "salary": "$82,000",
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
+  "f4330443ebe1654a": {
+    "cached_at": "2026-12-08",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 5,
+    "reason": "Entry-level role requiring a degree in CS or related field.",
+    "salary": null,
     "seniority": "new_grad",
     "verified": true,
     "years": 0

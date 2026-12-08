@@ -718,21 +718,6 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1TU?s=A"
   },
-  "46034e45e4e9f43c": {
-    "company": "PNC",
-    "first_seen": "2026-11-07",
-    "fit_score": 3,
-    "location": "",
-    "posted_at": "2026-11-07T00:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer - AI Agents / Generative AI",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://careers.pnc.com/global/en/job/R240298/Software-Engineer-AI-Agents-Generative-AI",
-    "verified": true,
-    "verify_reason": "No minimum experience required; mandates hands-on Python and GenAI experience.",
-    "years_required": 0
-  },
   "46b064efc84a74c1": {
     "company": "D3",
     "first_seen": "2026-11-08",
@@ -1990,6 +1975,21 @@
     "verify_reason": "No experience required; fullstack software engineer role.",
     "years_required": 0
   },
+  "b9fb0be7d88656c6": {
+    "company": "Purestorage",
+    "first_seen": "2026-12-08",
+    "fit_score": 5,
+    "location": "Santa Clara, California",
+    "posted_at": "2026-12-07T16:34:17-05:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer, Hyperscale CI and Testfleet Support",
+    "role_category": "swe",
+    "source": "Greenhouse:purestorage",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8442717",
+    "verified": true,
+    "verify_reason": "Explicitly targets new graduates and early-career software engineers.",
+    "years_required": 0
+  },
   "bcb3bbf21de9e234": {
     "company": "Epic Systems Corporation",
     "first_seen": "2026-11-26",
@@ -2654,6 +2654,21 @@
     "verified": true,
     "verify_reason": "Requires 2 years of professional software development experience.",
     "years_required": 2
+  },
+  "f4330443ebe1654a": {
+    "company": "Epic",
+    "first_seen": "2026-12-08",
+    "fit_score": 5,
+    "location": "Cape Coral, Florida",
+    "posted_at": "2026-12-07T17:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Entry-Level Software Developer",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/entry-level-software-developer-at-epic-3986117172",
+    "verified": true,
+    "verify_reason": "Entry-level role requiring a degree in CS or related field.",
+    "years_required": 0
   },
   "f479fdd1be6269ce": {
     "company": "TechVanguard Solutions",
