@@ -637,6 +637,17 @@
     "verified": false,
     "years": null
   },
+  "106c30c94fefc4e4": {
+    "cached_at": "2026-12-09",
+    "clearance_required": true,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 4+ years experience and ability to obtain clearance.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 4
+  },
   "108eeab08d3175d0": {
     "cached_at": "2026-11-10",
     "clearance_required": false,
@@ -1473,6 +1484,17 @@
     "verified": false,
     "years": null
   },
+  "23b978f15fd5a7f4": {
+    "cached_at": "2026-12-09",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "No minimum years of experience requirement stated.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
+  },
   "23cafaf9a560a075": {
     "cached_at": "2026-11-06",
     "clearance_required": false,
@@ -2144,6 +2166,17 @@
     "verified": true,
     "years": 0
   },
+  "330a50cd6c1dfc61": {
+    "cached_at": "2026-12-09",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Targets upcoming graduates requiring 0 years of work experience.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
   "330be6c53eea392b": {
     "cached_at": "2026-10-02",
     "clearance_required": false,
@@ -2473,6 +2506,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 3
+  },
+  "3bd839e32e24dd1d": {
+    "cached_at": "2026-12-09",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 5
   },
   "3c65045d1899968e": {
     "cached_at": "2026-10-14",
@@ -3761,6 +3805,17 @@
     "verified": false,
     "years": null
   },
+  "58daf7b81be2eafb": {
+    "cached_at": "2026-12-09",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 5
+  },
   "595746395464a20b": {
     "cached_at": "2026-10-01",
     "clearance_required": false,
@@ -4009,6 +4064,17 @@
     "entry_level": true,
     "fit_score": 3,
     "reason": "No explicit years of experience required in description.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
+  },
+  "61913a30ab84fc3e": {
+    "cached_at": "2026-12-09",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Requires 0-3 years experience; internships and projects count.",
     "salary": null,
     "seniority": "junior",
     "verified": true,
@@ -9542,6 +9608,17 @@
     "entry_level": false,
     "fit_score": 1,
     "reason": "Requires 3 or more years of relevant experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 3
+  },
+  "d7d204be6bffab4d": {
+    "cached_at": "2026-12-09",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires at least 3 years of backend systems experience.",
     "salary": null,
     "seniority": "mid",
     "verified": true,

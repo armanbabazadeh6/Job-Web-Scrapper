@@ -68,6 +68,28 @@
     "verify_reason": "Requires developer platform experience; no minimum years stated.",
     "years_required": 0
   },
+  "0517c56c348604cd": {
+    "company": "NewsBreak",
+    "first_seen": "2026-12-09",
+    "location": "Mountain View, CA",
+    "posted_at": "2026-12-09T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad: Data Infra Engineer",
+    "role_category": "platform",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/1VA?s=A"
+  },
+  "06798136987b829f": {
+    "company": "NewsBreak",
+    "first_seen": "2026-12-09",
+    "location": "Mountain View, CA",
+    "posted_at": "2026-12-09T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad: Data Infrastructure Engineer",
+    "role_category": "platform",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/1VB?s=A"
+  },
   "071c05a3b021315e": {
     "company": "Circle",
     "first_seen": "2026-11-17",
@@ -381,6 +403,21 @@
     "verify_reason": "Requires 2+ years experience; candidate available January 2027.",
     "years_required": 2
   },
+  "23b978f15fd5a7f4": {
+    "company": "Qualtrics",
+    "first_seen": "2026-12-09",
+    "fit_score": 4,
+    "location": "Reston, Virginia",
+    "posted_at": "2026-12-08T23:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer II - Discover Studio",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.qualtrics.com/careers/us/en/job/8357630/Software-Engineer-II-Discover-Studio",
+    "verified": true,
+    "verify_reason": "No minimum years of experience requirement stated.",
+    "years_required": 0
+  },
   "248b1cc99ddc5e0b": {
     "company": "Reddit",
     "first_seen": "2026-12-03",
@@ -464,6 +501,17 @@
     "role_category": "platform",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1qn?s=A"
+  },
+  "295532c795371f09": {
+    "company": "ByteDance",
+    "first_seen": "2026-12-09",
+    "location": "San Jose, CA",
+    "posted_at": "2026-12-09T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad 2027: Software Engineer (GPU Resource Efficiency)",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/1VE?s=A"
   },
   "2a349a6f395d2c75": {
     "clearance_required": true,
@@ -586,6 +634,21 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1EQ?s=A"
+  },
+  "330a50cd6c1dfc61": {
+    "company": "Cisco",
+    "first_seen": "2026-12-09",
+    "fit_score": 4,
+    "location": "North Carolina",
+    "posted_at": "2026-12-08T23:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer Data & AI I (Full Time) \u2013 United States",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/software-engineer-data-ai-i-full-time-%E2%80%93-united-states-at-cisco-4499054891",
+    "verified": true,
+    "verify_reason": "Targets upcoming graduates requiring 0 years of work experience.",
+    "years_required": 0
   },
   "37fdfe64fd1f5625": {
     "company": "Stripe",
@@ -901,6 +964,21 @@
     "url": "https://jobs.ashbyhq.com/Sierra/f7d90e1b-0097-4ec2-b577-3b4610bdcc05",
     "verified": true,
     "verify_reason": "No explicit years of experience required in description.",
+    "years_required": 0
+  },
+  "61913a30ab84fc3e": {
+    "company": "Ericsson",
+    "first_seen": "2026-12-09",
+    "fit_score": 4,
+    "location": "Boise, Idaho",
+    "posted_at": "2026-12-08T20:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Modem Software Engineer",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://jobs.ericsson.com/careers/job/563121777731547-modem-software-engineer-boise-idaho-united-states?domain=ericsson.com",
+    "verified": true,
+    "verify_reason": "Requires 0-3 years experience; internships and projects count.",
     "years_required": 0
   },
   "6312fc369b3190a6": {
