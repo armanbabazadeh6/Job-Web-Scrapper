@@ -159,22 +159,6 @@
     "verify_reason": "Accepts CS degree; start date Jan 2027 creates timing mismatch.",
     "years_required": 0
   },
-  "10d34003d1309dc2": {
-    "clearance_required": true,
-    "company": "Global Enterprise Services, LLC",
-    "first_seen": "2026-11-08",
-    "fit_score": 4,
-    "location": "Fort Meade, Maryland",
-    "posted_at": "2026-11-07T23:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer (RPA) - Entry Level",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://jobs.digitalhire.com/job-listing/opening/17jS0s2HpaOeMJ9noxpVmQ",
-    "verified": true,
-    "verify_reason": "Requires DoD Secret clearance; targets recent graduates within 12 months.",
-    "years_required": 0
-  },
   "1286b0759bcd6015": {
     "company": "Palantir",
     "first_seen": "2026-11-19",
@@ -649,17 +633,6 @@
     "verify_reason": "Requires production experience building real-time or distributed systems.",
     "years_required": 0
   },
-  "3d29680f7f3585f8": {
-    "company": "D3",
-    "first_seen": "2026-11-08",
-    "location": "Los Angeles, CA",
-    "posted_at": "2026-11-08T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Frontend Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1mS?s=A"
-  },
   "3d3320b1b1566293": {
     "company": "DZYNE Technologies",
     "first_seen": "2026-12-06",
@@ -717,17 +690,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1TU?s=A"
-  },
-  "46b064efc84a74c1": {
-    "company": "D3",
-    "first_seen": "2026-11-08",
-    "location": "Los Angeles, CA",
-    "posted_at": "2026-11-08T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Backend Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1mR?s=A"
   },
   "46f1d2f99a421c6d": {
     "company": "NVIDIA",
@@ -809,6 +771,21 @@
     "url": "https://jobs.ashbyhq.com/ramp/939892e5-5273-4bfc-8c41-a6c51cabb228",
     "verified": true,
     "verify_reason": "Requires prior production backend systems experience and track record.",
+    "years_required": 0
+  },
+  "52146110f03025dd": {
+    "company": "Gitlab",
+    "first_seen": "2026-12-09",
+    "fit_score": 2,
+    "location": "Remote, Canada; Remote, United States",
+    "posted_at": "2026-12-08T16:24:49-05:00",
+    "posting_type": "verified_entry",
+    "role": "Intermediate Backend Engineer",
+    "role_category": "swe",
+    "source": "Greenhouse:gitlab",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002",
+    "verified": true,
+    "verify_reason": "Intermediate role with no stated years requirement; timing mismatch.",
     "years_required": 0
   },
   "52da92db6dfc241d": {
@@ -1541,6 +1518,21 @@
     "verify_reason": "Early-career full-time position requiring 0-2 years of software engineering experience.",
     "years_required": 0
   },
+  "975fa8b30bd4c4b5": {
+    "company": "Ramp",
+    "first_seen": "2026-12-09",
+    "fit_score": 1,
+    "location": "New York, NY (HQ)",
+    "posted_at": "2026-12-08T23:04:11.677000+00:00",
+    "posting_type": "verified_entry",
+    "role": "Solutions Consultant, Stack",
+    "role_category": "sales_eng",
+    "source": "Ashby:ramp",
+    "url": "https://jobs.ashbyhq.com/ramp/a28ae194-7b53-40b6-be8d-bd2c63859465",
+    "verified": true,
+    "verify_reason": "Requires prior financial transformation experience; immediate start timing mismatch.",
+    "years_required": 0
+  },
   "9788bf475e121a0f": {
     "company": "Ramp",
     "first_seen": "2026-11-19",
@@ -1685,6 +1677,21 @@
     "verify_reason": "Early member role on a growing team without explicit experience minimum.",
     "years_required": 0
   },
+  "9f94f4501e7eec3b": {
+    "company": "Coinbase",
+    "first_seen": "2026-12-09",
+    "fit_score": 2,
+    "location": "Remote - USA",
+    "posted_at": "2026-12-08T11:36:22-05:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer",
+    "role_category": "swe",
+    "source": "Greenhouse:coinbase",
+    "url": "https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950",
+    "verified": true,
+    "verify_reason": "No experience stated, but timing mismatched for January 2027 start.",
+    "years_required": 0
+  },
   "a47ad1a01b8e6439": {
     "company": "SpruceID",
     "first_seen": "2026-12-07",
@@ -1813,6 +1820,21 @@
     "url": "https://jobs.ashbyhq.com/Perplexity/f4312e0a-7d39-4af9-9a7d-b0fe041a228a",
     "verified": true,
     "verify_reason": "Allows early-career applicants, but candidate is unavailable until January 2027.",
+    "years_required": 2
+  },
+  "adb564391c354490": {
+    "company": "Stripe",
+    "first_seen": "2026-12-09",
+    "fit_score": 2,
+    "location": "San Francisco, Seattle",
+    "posted_at": "2026-12-08T17:28:08-05:00",
+    "posting_type": "verified_entry",
+    "role": "Android Engineer, Terminal, US",
+    "role_category": "swe",
+    "source": "Greenhouse:stripe",
+    "url": "https://stripe.com/jobs/search?gh_jid=8465328",
+    "verified": true,
+    "verify_reason": "Requires 2\u20136 years of experience in Android development.",
     "years_required": 2
   },
   "af3ed1e3d5c4a87d": {
@@ -1948,17 +1970,6 @@
     "verified": true,
     "verify_reason": "Requires 2+ years backend experience; start date mismatches Jan 2027 availability.",
     "years_required": 2
-  },
-  "b7c8b26265925554": {
-    "company": "Citadel",
-    "first_seen": "2026-11-08",
-    "location": "New York, New York",
-    "posted_at": "2026-11-08T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "Software Engineer - University Graduate (US)",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://www.citadel.com/careers/details/software-engineer-university-graduate-us/"
   },
   "b88749f9d21133cc": {
     "company": "Ramp",
