@@ -165,6 +165,21 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1yD?s=A"
   },
+  "107cef6974400c3a": {
+    "company": "Reddit",
+    "first_seen": "2026-12-10",
+    "fit_score": 2,
+    "location": "New York City, NY",
+    "posted_at": "2026-12-09T10:05:36-05:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer",
+    "role_category": "swe",
+    "source": "Greenhouse:reddit",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8460679",
+    "verified": true,
+    "verify_reason": "Requires 2 years experience; candidate available starting Jan 2027.",
+    "years_required": 2
+  },
   "108eeab08d3175d0": {
     "company": "Cursor",
     "first_seen": "2026-11-10",
@@ -361,33 +376,6 @@
     "verify_reason": "No experience required; implementation consultant role.",
     "years_required": 0
   },
-  "224ce1f79737b2a1": {
-    "company": "Shield AI",
-    "first_seen": "2026-11-09",
-    "location": "Washington, DC",
-    "posted_at": "2026-11-09T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Engineer II, Software - Ground Control Station - Full Stack \ud83c\uddfa\ud83c\uddf8",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1nm?s=A"
-  },
-  "235d8de9fb4f7486": {
-    "company": "Coinbase",
-    "first_seen": "2026-11-09",
-    "fit_score": 2,
-    "location": "Remote - USA",
-    "posted_at": "2026-11-09T11:23:20-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Wallets, Liquidity and Bridging Team",
-    "role_category": "swe",
-    "salary": "$152,405-$179,300 USD",
-    "source": "Greenhouse:coinbase",
-    "url": "https://www.coinbase.com/careers/positions/8139750?gh_jid=8139750",
-    "verified": true,
-    "verify_reason": "Requires at least 2+ years of experience in software engineering.",
-    "years_required": 2
-  },
   "23789f37df616b92": {
     "company": "Robinhood",
     "first_seen": "2026-11-16",
@@ -529,21 +517,6 @@
     "verify_reason": "Requires 1+ year experience and Secret clearance eligibility.",
     "years_required": 1
   },
-  "2a61d4c8a076135e": {
-    "company": "Notion",
-    "first_seen": "2026-11-09",
-    "fit_score": 3,
-    "location": "San Francisco, California",
-    "posted_at": "2026-11-09T16:42:45.703000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Web Infrastructure",
-    "role_category": "swe",
-    "source": "Ashby:notion",
-    "url": "https://jobs.ashbyhq.com/notion/06c2599d-4dd5-4f97-843f-7194b546f042",
-    "verified": true,
-    "verify_reason": "Junior role open to strong fundamentals, but start timing may mismatch.",
-    "years_required": 0
-  },
   "2ac2e16ebaf379a8": {
     "company": "Northrop Grumman",
     "first_seen": "2026-11-23",
@@ -582,17 +555,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1rD?s=A"
-  },
-  "2f15ac44dce89b9d": {
-    "company": "PointOne",
-    "first_seen": "2026-11-09",
-    "location": "New York, NY",
-    "posted_at": "2026-11-10T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2025: Software Engineer \ud83c\uddfa\ud83c\uddf8",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": ""
   },
   "2f365629894172f1": {
     "company": "Minutehouse",
@@ -1381,6 +1343,21 @@
     "verify_reason": "Requires backend production experience; start date Jan 2027 creates timing gap.",
     "years_required": 0
   },
+  "881bd4d8c585bb9a": {
+    "company": "Lambda",
+    "first_seen": "2026-12-10",
+    "fit_score": 2,
+    "location": "San Francisco Office (Fremont St)",
+    "posted_at": "2026-12-09T22:57:42.295000+00:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer",
+    "role_category": "swe",
+    "source": "Ashby:lambda",
+    "url": "https://jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406",
+    "verified": true,
+    "verify_reason": "No experience required, but candidate available starting Jan 2027.",
+    "years_required": 0
+  },
   "890ded2b6815d1ec": {
     "company": "Wanderlog (W19)",
     "first_seen": "2026-11-17",
@@ -1853,21 +1830,6 @@
     "verify_reason": "No experience requirement stated; product management strategy scope.",
     "years_required": 0
   },
-  "aae31f48a7961714": {
-    "company": "Elevenlabs",
-    "first_seen": "2026-11-09",
-    "fit_score": 3,
-    "location": "Remote",
-    "posted_at": "2026-11-09T16:22:22.414000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Full-Stack Engineer - ElevenAPI",
-    "role_category": "swe",
-    "source": "Ashby:elevenlabs",
-    "url": "https://jobs.ashbyhq.com/ElevenLabs/108c99e6-ba2b-44a0-b830-7d535e14a152",
-    "verified": true,
-    "verify_reason": "No experience requirements stated; immediate hiring mismatches Jan 2027 availability.",
-    "years_required": 0
-  },
   "ad33e85937826efc": {
     "clearance_required": true,
     "company": "BAE Systems",
@@ -1928,6 +1890,21 @@
     "url": "https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092",
     "verified": true,
     "verify_reason": "Requires deep database tuning and scaling experience in production.",
+    "years_required": 0
+  },
+  "b0f644b06a86122f": {
+    "company": "Robinhood",
+    "first_seen": "2026-12-10",
+    "fit_score": 2,
+    "location": "Bellevue, WA; Menlo Park, CA",
+    "posted_at": "2026-12-09T14:27:52-05:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer, AI Security",
+    "role_category": "swe",
+    "source": "Greenhouse:robinhood",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8458185?t=gh_src=&gh_jid=8458185",
+    "verified": true,
+    "verify_reason": "No experience required, but candidate available starting Jan 2027.",
     "years_required": 0
   },
   "b112f2cdb095969f": {
@@ -2032,21 +2009,6 @@
     "url": "https://job-boards.greenhouse.io/reddit/jobs/8415553",
     "verified": true,
     "verify_reason": "Requires Master's degree and 2 years of experience.",
-    "years_required": 2
-  },
-  "b669748b2b41afee": {
-    "company": "Coinbase",
-    "first_seen": "2026-11-09",
-    "fit_score": 2,
-    "location": "Remote - USA",
-    "posted_at": "2026-11-09T14:43:45-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer-1",
-    "role_category": "swe",
-    "source": "Greenhouse:coinbase",
-    "url": "https://www.coinbase.com/careers/positions/8278991?gh_jid=8278991",
-    "verified": true,
-    "verify_reason": "Requires 2+ years backend experience; start date mismatches Jan 2027 availability.",
     "years_required": 2
   },
   "b88749f9d21133cc": {
@@ -2419,17 +2381,6 @@
     "verify_reason": "Requires prior DevOps monitoring and system administration experience.",
     "years_required": 0
   },
-  "d5414455811c5a06": {
-    "company": "Wolverine Trading",
-    "first_seen": "2026-11-09",
-    "location": "Chicago, IL",
-    "posted_at": "2026-11-09T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: C++ Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1oT?s=A"
-  },
   "d67fd54643dbadcf": {
     "company": "Hewlett Packard Enterprise",
     "first_seen": "2026-12-07",
@@ -2666,17 +2617,6 @@
     "verified": true,
     "verify_reason": "Requires prior field engineering or enterprise software experience.",
     "years_required": 0
-  },
-  "ee78dfbe4fe7da05": {
-    "company": "SeatGeek",
-    "first_seen": "2026-11-09",
-    "location": "New York, NY",
-    "posted_at": "2026-11-09T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1p1?s=A"
   },
   "ef0cdfd1ad5348ff": {
     "company": "Digitize",
