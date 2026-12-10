@@ -898,6 +898,21 @@
     "source": "JSearch",
     "url": "https://www.linkedin.com/jobs/view/software-engineer-early-career-at-lockheed-martin-4488559449"
   },
+  "5f2a6cd5da35bcd1": {
+    "company": "Supabase",
+    "first_seen": "2026-12-10",
+    "fit_score": 2,
+    "location": "Remote, APAC",
+    "posted_at": "2026-12-10T10:41:47.265000+00:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer - Spark (APAC)",
+    "role_category": "swe",
+    "source": "Ashby:supabase",
+    "url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113",
+    "verified": true,
+    "verify_reason": "Requires substantial production Rust and backend experience.",
+    "years_required": 0
+  },
   "609f5681d62040be": {
     "company": "Airbnb",
     "first_seen": "2026-11-18",
@@ -1229,6 +1244,21 @@
     "verified": true,
     "verify_reason": "Accepts CS degree; start date Jan 2027 creates timing mismatch.",
     "years_required": 0
+  },
+  "7b6fee3421c83c79": {
+    "company": "JPL/NASA",
+    "first_seen": "2026-12-10",
+    "fit_score": 3,
+    "location": "Pasadena, California",
+    "posted_at": "2026-12-09T23:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Engineering Applications Software Engineer l",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.jpl.jobs/job/R6226/Engineering-Applications-Software-Engineer-l",
+    "verified": true,
+    "verify_reason": "Requires 1 year experience; start date timing is distant.",
+    "years_required": 1
   },
   "7ef396bbe470e209": {
     "company": "BAE Systems",
@@ -1730,6 +1760,22 @@
     "url": "https://www.brex.com/careers/8968805002?gh_jid=8968805002",
     "verified": true,
     "verify_reason": "Early member role on a growing team without explicit experience minimum.",
+    "years_required": 0
+  },
+  "9f471b5a66a61346": {
+    "company": "DataAnnotation",
+    "first_seen": "2026-12-10",
+    "fit_score": 1,
+    "location": "",
+    "posted_at": "2026-12-09T21:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Frontend Developer - AI Trainer",
+    "role_category": "swe",
+    "salary": "$50-$100+/hr",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/frontend-developer-ai-trainer-at-dataannotation-4500466771",
+    "verified": true,
+    "verify_reason": "Independent contractor gig position, not a full-time role.",
     "years_required": 0
   },
   "9f94f4501e7eec3b": {

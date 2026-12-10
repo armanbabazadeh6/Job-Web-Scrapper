@@ -1396,6 +1396,17 @@
     "verified": true,
     "years": 2
   },
+  "20ebc2c0046043bd": {
+    "cached_at": "2026-12-10",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires minimum 5 years of professional software development experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 5
+  },
   "214231b035e74300": {
     "cached_at": "2026-10-20",
     "clearance_required": false,
@@ -3992,6 +4003,17 @@
     "verified": true,
     "years": 3
   },
+  "5f2a6cd5da35bcd1": {
+    "cached_at": "2026-12-10",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 2,
+    "reason": "Requires substantial production Rust and backend experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 0
+  },
   "5f4e43775b1b8915": {
     "cached_at": "2026-10-08",
     "clearance_required": false,
@@ -5201,6 +5223,17 @@
     "seniority": null,
     "verified": false,
     "years": 7
+  },
+  "7b6fee3421c83c79": {
+    "cached_at": "2026-12-10",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 3,
+    "reason": "Requires 1 year experience; start date timing is distant.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 1
   },
   "7b89292a88a7addd": {
     "cached_at": "2026-10-02",
@@ -7005,6 +7038,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 3
+  },
+  "9f471b5a66a61346": {
+    "cached_at": "2026-12-10",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 1,
+    "reason": "Independent contractor gig position, not a full-time role.",
+    "salary": "$50-$100+/hr",
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
   },
   "9f94f4501e7eec3b": {
     "cached_at": "2026-12-09",
