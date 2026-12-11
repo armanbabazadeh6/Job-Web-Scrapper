@@ -52,22 +52,6 @@
     "verify_reason": "Requires 2 years of experience; candidate is a new grad.",
     "years_required": 2
   },
-  "04af9bea9787f08c": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 3,
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-10T00:25:39.853000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Services Platform",
-    "role_category": "swe",
-    "salary": "$140,000 - $225,000 USD",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/cebcf532-f723-4b14-a366-765d04b80d4c",
-    "verified": true,
-    "verify_reason": "Requires developer platform experience; no minimum years stated.",
-    "years_required": 0
-  },
   "0517c56c348604cd": {
     "company": "NewsBreak",
     "first_seen": "2026-12-09",
@@ -179,22 +163,6 @@
     "verified": true,
     "verify_reason": "Requires 2 years experience; candidate available starting Jan 2027.",
     "years_required": 2
-  },
-  "108eeab08d3175d0": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 3,
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-10T00:10:43.762000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Client Infrastructure",
-    "role_category": "swe",
-    "salary": "$140,000 - $225,000",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/39386c17-568f-4f9c-b8de-e641c092deaa",
-    "verified": true,
-    "verify_reason": "Accepts CS degree; start date Jan 2027 creates timing mismatch.",
-    "years_required": 0
   },
   "1286b0759bcd6015": {
     "company": "Palantir",
@@ -335,32 +303,6 @@
     "verify_reason": "No experience requirement stated in the job description.",
     "years_required": 0
   },
-  "1ab5c59927774d19": {
-    "company": "Ramp",
-    "first_seen": "2026-11-10",
-    "fit_score": 2,
-    "location": "Remote (US)",
-    "posted_at": "2026-11-10T22:25:34.609000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Solutions Consultant, Post Sales, Mid-Market",
-    "role_category": "sales_eng",
-    "source": "Ashby:ramp",
-    "url": "https://jobs.ashbyhq.com/ramp/492823d8-9651-46cf-9d33-a632ef706879",
-    "verified": true,
-    "verify_reason": "Requires complex ERP integration expertise; no experience years stated.",
-    "years_required": 0
-  },
-  "1c390ee27cf704e8": {
-    "company": "Domino",
-    "first_seen": "2026-11-10",
-    "location": "New York, NY",
-    "posted_at": "2026-11-10T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1q7?s=A"
-  },
   "1d50e517cb2a3ab9": {
     "company": "Brex",
     "first_seen": "2026-11-25",
@@ -421,33 +363,6 @@
     "verify_reason": "No explicit experience requirement stated in posting.",
     "years_required": 0
   },
-  "24d0d501b602d739": {
-    "company": "SambaNova",
-    "first_seen": "2026-11-10",
-    "location": "Austin, TXSan Jose, CA",
-    "posted_at": "2026-11-10T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Cloud Platform Engineer",
-    "role_category": "platform",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1qj?s=A"
-  },
-  "24d149b2dadfb4c7": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 2,
-    "location": "New York, NY",
-    "posted_at": "2026-11-09T21:22:15.695000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Field Engineer",
-    "role_category": "swe",
-    "salary": "$164,500 - $224,000",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/014605a9-3a17-4f7d-9037-6c8bb3278e08",
-    "verified": true,
-    "verify_reason": "Requires prior field engineering or enterprise software experience.",
-    "years_required": 0
-  },
   "25929b74ac563640": {
     "company": "Epic Systems Corporation (Wisconsin)",
     "first_seen": "2026-11-17",
@@ -462,33 +377,6 @@
     "verified": true,
     "verify_reason": "Targeting new graduates with a bachelor's degree willing to relocate.",
     "years_required": 0
-  },
-  "26dcb7e13e2591d1": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 3,
-    "location": "New York, NY",
-    "posted_at": "2026-11-10T06:34:45.313000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Model Routing & Inference",
-    "role_category": "swe",
-    "salary": "$140,000 - $225,000",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/378409f3-a9d9-4b5e-bc91-8112a582d24c",
-    "verified": true,
-    "verify_reason": "Accepts CS degree; start date Jan 2027 creates timing mismatch.",
-    "years_required": 0
-  },
-  "28e13a42eb684471": {
-    "company": "SambaNova",
-    "first_seen": "2026-11-10",
-    "location": "Austin, TXSan Jose, CA",
-    "posted_at": "2026-11-10T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: ML Infrastructure Engineer",
-    "role_category": "platform",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1qn?s=A"
   },
   "295532c795371f09": {
     "company": "ByteDance",
@@ -544,17 +432,6 @@
     "verified": true,
     "verify_reason": "Requires active TS/SCI clearance with polygraph and immediate availability.",
     "years_required": 0
-  },
-  "2bad303bba09b4bf": {
-    "company": "Xperteez Technology",
-    "first_seen": "2026-11-10",
-    "location": "Remote",
-    "posted_at": "2026-11-10T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1rD?s=A"
   },
   "2f365629894172f1": {
     "company": "Minutehouse",
@@ -627,21 +504,6 @@
     "verified": true,
     "verify_reason": "Requires 2 years of experience; candidate is a new grad.",
     "years_required": 2
-  },
-  "3869402f4a2fcf92": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 3,
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-10T02:11:59.262000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Enterprise Platform",
-    "role_category": "swe",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/5bbbd83b-2299-4a5e-9f49-d260fd9ca02e",
-    "verified": true,
-    "verify_reason": "Requires platform system experience; no minimum years required.",
-    "years_required": 0
   },
   "3cc9c41ba8751cfc": {
     "company": "Openai",
@@ -727,21 +589,6 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1S7?s=A"
   },
-  "474232416531d064": {
-    "company": "Samsara",
-    "first_seen": "2026-11-10",
-    "fit_score": 2,
-    "location": "Phoenix, Arizona, United States",
-    "posted_at": "2026-11-10T11:56:36-05:00",
-    "posting_type": "verified_entry",
-    "role": "Enterprise Implementation Consultant - Public Sector",
-    "role_category": "consulting",
-    "source": "Greenhouse:samsara",
-    "url": "https://www.samsara.com/company/careers/roles/8372624?gh_jid=8372624",
-    "verified": true,
-    "verify_reason": "Immediate start date does not align with January 2027 availability.",
-    "years_required": 0
-  },
   "47aa32f97558294e": {
     "company": "US Bank",
     "first_seen": "2026-11-21",
@@ -783,21 +630,6 @@
     "source": "vanshb03 New-Grad 2026",
     "url": ""
   },
-  "4b512ddd1b0a2cc1": {
-    "company": "Ramp",
-    "first_seen": "2026-11-10",
-    "fit_score": 2,
-    "location": "Remote (US)",
-    "posted_at": "2026-11-09T18:22:09.221000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Backend, Comms Platform",
-    "role_category": "swe",
-    "source": "Ashby:ramp",
-    "url": "https://jobs.ashbyhq.com/ramp/939892e5-5273-4bfc-8c41-a6c51cabb228",
-    "verified": true,
-    "verify_reason": "Requires prior production backend systems experience and track record.",
-    "years_required": 0
-  },
   "52146110f03025dd": {
     "company": "Gitlab",
     "first_seen": "2026-12-09",
@@ -812,6 +644,17 @@
     "verified": true,
     "verify_reason": "Intermediate role with no stated years requirement; timing mismatch.",
     "years_required": 0
+  },
+  "52d9856b4e5e02d9": {
+    "company": "Cybernetic Labs",
+    "first_seen": "2026-12-11",
+    "location": "San Francisco, CA",
+    "posted_at": "2026-12-11T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad: Software Engineer, Product",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/1XG?s=A"
   },
   "52da92db6dfc241d": {
     "company": "Airbnb",
@@ -869,22 +712,6 @@
     "url": "https://www.clearancejobs.com/jobs/9319183/entry-level-software-engineer-secret",
     "verified": true,
     "verify_reason": "Requires active Secret clearance and immediate start before January 2027.",
-    "years_required": 0
-  },
-  "5cbcf4cdac6c51ee": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 2,
-    "location": "Remote",
-    "posted_at": "2026-11-09T21:24:58.973000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Field Engineer, Healthcare",
-    "role_category": "swe",
-    "salary": "$164,500 - $224,000",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/60a3541f-f6b6-4da2-a168-40e867a51740",
-    "verified": true,
-    "verify_reason": "Requires prior field engineering or enterprise software experience.",
     "years_required": 0
   },
   "5eaa90369d78f3d5": {
@@ -956,22 +783,6 @@
     "url": "https://jobs.ericsson.com/careers/job/563121777731547-modem-software-engineer-boise-idaho-united-states?domain=ericsson.com",
     "verified": true,
     "verify_reason": "Requires 0-3 years experience; internships and projects count.",
-    "years_required": 0
-  },
-  "6312fc369b3190a6": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 3,
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-10T00:11:17.199000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Compute Infra",
-    "role_category": "swe",
-    "salary": "$140,000 - $225,000",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/bb1e7f02-d30c-49fa-8d67-9a35ecc59462",
-    "verified": true,
-    "verify_reason": "Accepts CS degree; start date Jan 2027 creates timing mismatch.",
     "years_required": 0
   },
   "6465081c30c280a6": {
@@ -1079,17 +890,6 @@
     "verify_reason": "Immediate role start mismatches candidate's January 2027 availability.",
     "years_required": 0
   },
-  "68ce7f006f917444": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-10T00:20:41.676000+00:00",
-    "posting_type": "new_grad",
-    "role": "Software Engineer, New Grad 2027",
-    "role_category": "swe",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/164e27cd-289e-4bcd-8aaf-5280e75c5ed6"
-  },
   "6acd543390b63c80": {
     "company": "RK Infotech LLC",
     "first_seen": "2026-12-07",
@@ -1141,22 +941,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1LY?s=A"
-  },
-  "7224e0638308af2d": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 3,
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-10T00:13:58.327000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Enterprise",
-    "role_category": "swe",
-    "salary": "$140,000 - $225,000",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/39928fa7-8acc-41b9-9143-97b760774f05",
-    "verified": true,
-    "verify_reason": "Requires prior product engineering experience; timing gap for Jan 2027 grad.",
-    "years_required": 0
   },
   "7356b89073aa12ab": {
     "company": "Stripe",
@@ -1229,22 +1013,6 @@
     "verify_reason": "Entry-level remote role suitable for recent Computer Science graduates.",
     "years_required": 0
   },
-  "79a0b36566fca5ca": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 3,
-    "location": "New York, NY",
-    "posted_at": "2026-11-10T00:20:00.182000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Model Lifecycle and Signals",
-    "role_category": "swe",
-    "salary": "$140,000 - $225,000",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/5eca4fb7-1ae0-4eb2-8f87-fa470b3c1d17",
-    "verified": true,
-    "verify_reason": "Accepts CS degree; start date Jan 2027 creates timing mismatch.",
-    "years_required": 0
-  },
   "7b6fee3421c83c79": {
     "company": "JPL/NASA",
     "first_seen": "2026-12-10",
@@ -1290,21 +1058,6 @@
     "verify_reason": "No experience requirement stated; candidate available January 2027.",
     "years_required": 0
   },
-  "81fc60a9f881ba91": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 3,
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-10T00:12:31.175000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Infrastructure",
-    "role_category": "swe",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/359cb8e6-77e8-4a77-be67-a39eb46d2c10",
-    "verified": true,
-    "verify_reason": "Requires cloud platform experience; no minimum years required.",
-    "years_required": 0
-  },
   "8387547e678d7ec3": {
     "company": "Ramp",
     "first_seen": "2026-12-04",
@@ -1345,33 +1098,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": ""
-  },
-  "856a4a04f19286fc": {
-    "company": "Natoma",
-    "first_seen": "2026-11-10",
-    "location": "Boston, MA",
-    "posted_at": "2026-11-10T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1rp?s=A"
-  },
-  "85bf515134f8abad": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 3,
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-10T00:12:19.414000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Core Services",
-    "role_category": "swe",
-    "salary": "$140,000 - $225,000",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/9d756f3e-ec33-4820-9971-f803de7b2d63",
-    "verified": true,
-    "verify_reason": "Requires backend production experience; start date Jan 2027 creates timing gap.",
-    "years_required": 0
   },
   "881bd4d8c585bb9a": {
     "company": "Lambda",
@@ -1477,23 +1203,6 @@
     "verify_reason": "No explicit years of experience required in description.",
     "years_required": 0
   },
-  "8e27c4772c0d3d7b": {
-    "clearance_required": true,
-    "company": "WOOD Consulting Services",
-    "first_seen": "2026-11-10",
-    "fit_score": 1,
-    "location": "San Antonio, Texas",
-    "posted_at": "2026-11-10T00:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Entry to Junior Level",
-    "role_category": "swe",
-    "salary": "$125,000 - $200,000",
-    "source": "JSearch",
-    "url": "https://jobs.digitalhire.com/job-listing/opening/MpgBIAzqSPSlqz2IvcpNy",
-    "verified": true,
-    "verify_reason": "Requires active TS/SCI clearance with polygraph.",
-    "years_required": 0
-  },
   "8e41a7c8744744ae": {
     "company": "Nuro",
     "first_seen": "2026-11-12",
@@ -1573,21 +1282,6 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1GR?s=A"
   },
-  "96349ca6b9dd5e0b": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 3,
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-10T00:09:12.078000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Billing",
-    "role_category": "swe",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/6222602a-f0ca-4558-8364-06970723e917",
-    "verified": true,
-    "verify_reason": "Requires production billing experience; start date Jan 2027 creates timing gap.",
-    "years_required": 0
-  },
   "970aa1389bd26fe9": {
     "company": "The Mitre Corporation",
     "first_seen": "2026-12-05",
@@ -1632,17 +1326,6 @@
     "verified": true,
     "verify_reason": "Requires immediate availability; candidate available starting January 2027.",
     "years_required": 0
-  },
-  "98ab9997599b350b": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-10T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1qa?s=A"
   },
   "9914911241cd251d": {
     "clearance_required": true,
@@ -1819,22 +1502,6 @@
     "verify_reason": "Immediate start date does not match candidate's January 2027 availability.",
     "years_required": 0
   },
-  "a7867a297546fb8c": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 3,
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-10T00:13:20.725000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Developer Productivity",
-    "role_category": "swe",
-    "salary": "$140,000 - $225,000",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/f7dd8f73-e204-4e34-bb4a-2e7fccc4f3f8",
-    "verified": true,
-    "verify_reason": "Requires developer productivity experience; timing gap for Jan 2027 grad.",
-    "years_required": 0
-  },
   "a7ea298cf4f49744": {
     "company": "Cummins",
     "first_seen": "2026-11-18",
@@ -1875,6 +1542,17 @@
     "verified": true,
     "verify_reason": "No experience requirement stated; product management strategy scope.",
     "years_required": 0
+  },
+  "aa6cb6c62eebee37": {
+    "company": "Cybernetic Labs",
+    "first_seen": "2026-12-11",
+    "location": "San Francisco, CA",
+    "posted_at": "2026-12-11T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad 2027: Forward Deployed Engineer",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/1XF?s=A"
   },
   "ad33e85937826efc": {
     "clearance_required": true,
@@ -2333,37 +2011,6 @@
     "verify_reason": "Requires 2+ years experience and immediate availability before graduation.",
     "years_required": 2
   },
-  "cbb34327434213c2": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 3,
-    "location": "New York, NY",
-    "posted_at": "2026-11-10T00:10:02.546000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Bugbot",
-    "role_category": "swe",
-    "salary": "$140,000 - $225,000 USD",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/b810bd30-f3b8-45b4-8afd-d2916ce5ee93",
-    "verified": true,
-    "verify_reason": "Requires AI agent experience; no minimum years required.",
-    "years_required": 0
-  },
-  "cec985a5ef715e9f": {
-    "company": "National Grid",
-    "first_seen": "2026-11-10",
-    "fit_score": 4,
-    "location": "Waltham, Massachusetts",
-    "posted_at": "2026-11-09T15:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Graduate Development Program, Associate Engineer, Software Engineering",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://www.ziprecruiter.com/c/nationalgrid/Job/Graduate-Development-Program,-Associate-Engineer,-Software-Engineering/-in-Waltham,MA?jid=2262aa304b121400",
-    "verified": true,
-    "verify_reason": "Matches graduation window; program starts June 2027.",
-    "years_required": 0
-  },
   "cf4cf34bcc23ed40": {
     "company": "Quora",
     "first_seen": "2026-12-03",
@@ -2374,21 +2021,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1PV?s=A"
-  },
-  "d1143df8c1383306": {
-    "company": "Ramp",
-    "first_seen": "2026-11-10",
-    "fit_score": 2,
-    "location": "Remote (US)",
-    "posted_at": "2026-11-10T22:22:36.217000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Solutions Consultant, Post Sales, Commercial",
-    "role_category": "sales_eng",
-    "source": "Ashby:ramp",
-    "url": "https://jobs.ashbyhq.com/ramp/8ca5c32b-e6c7-47e3-af23-291f122fa0f8",
-    "verified": true,
-    "verify_reason": "Requires complex ERP integration expertise; no experience years stated.",
-    "years_required": 0
   },
   "d2ffde43f901f7eb": {
     "company": "Monmouth University",
@@ -2513,21 +2145,6 @@
     "verify_reason": "Entry-level backend position requiring no prior professional experience.",
     "years_required": 0
   },
-  "df4dc6a18084c581": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 4,
-    "location": "Palo Alto, CA",
-    "posted_at": "2026-11-10T00:22:31.090000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Research Tooling",
-    "role_category": "swe",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/06675830-9b99-4347-8436-8110ca9c99a4",
-    "verified": true,
-    "verify_reason": "Accepts Bachelor's degree in CS with no prior experience required.",
-    "years_required": 0
-  },
   "e2f61f2fdfb0b9d6": {
     "company": "Sierra",
     "first_seen": "2026-11-19",
@@ -2621,22 +2238,6 @@
     "verify_reason": "Immediate start date does not match candidate's January 2027 availability.",
     "years_required": 0
   },
-  "e7e1495804cdb8db": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 3,
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-10T00:25:34.486000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Storage",
-    "role_category": "swe",
-    "salary": "$140,000 - $225,000 USD",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/b236a81e-6c5b-45ce-8b4a-0810ae82ca82",
-    "verified": true,
-    "verify_reason": "Requires database experience; no minimum years of experience stated.",
-    "years_required": 0
-  },
   "eb987f298771f990": {
     "company": "Salesforce",
     "first_seen": "2026-11-11",
@@ -2647,22 +2248,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1uI?s=A"
-  },
-  "ed33a9a2e34210b3": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 2,
-    "location": "Remote",
-    "posted_at": "2026-11-09T21:26:28.671000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Field Engineer, Life Sciences",
-    "role_category": "swe",
-    "salary": "$164,500 - $224,000",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/d02cb5cc-496f-4998-80a7-87c20312c82c",
-    "verified": true,
-    "verify_reason": "Requires prior field engineering or enterprise software experience.",
-    "years_required": 0
   },
   "ef0cdfd1ad5348ff": {
     "company": "Digitize",
@@ -2677,37 +2262,6 @@
     "url": "https://www.simplyhired.com/job/QXU4W6a1o0GqyF_6G7rvvg8e7Vu4yVCuU7kKdFH7RWZmrWm3i-2Xfw",
     "verified": true,
     "verify_reason": "Explicitly welcomes recent grads for entry-level embedded role.",
-    "years_required": 0
-  },
-  "f0a150d69b074bb4": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 3,
-    "location": "Palo Alto, CA",
-    "posted_at": "2026-11-10T00:21:25.124000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Pretraining Data",
-    "role_category": "swe",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/d06d229f-eb2c-46d7-8e0f-96da5ecaec88",
-    "verified": true,
-    "verify_reason": "No minimum experience stated; full-time software engineering role.",
-    "years_required": 0
-  },
-  "f2bab7415412e456": {
-    "company": "Cursor",
-    "first_seen": "2026-11-10",
-    "fit_score": 3,
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-10T00:24:39.244000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Security",
-    "role_category": "swe",
-    "salary": "$140,000 - $225,000 USD",
-    "source": "Ashby:cursor",
-    "url": "https://jobs.ashbyhq.com/cursor/6f67c0c9-717c-4eb2-919b-5ab7d54e9a8b",
-    "verified": true,
-    "verify_reason": "Requires secure systems experience; no minimum years stated.",
     "years_required": 0
   },
   "f3debe09e0a78293": {
@@ -2785,17 +2339,6 @@
     "verified": true,
     "verify_reason": "Requires immediate availability; candidate available starting January 2027.",
     "years_required": 0
-  },
-  "fa724e2d5eb88bba": {
-    "company": "Zingage",
-    "first_seen": "2026-11-10",
-    "location": "New York, NY",
-    "posted_at": "2026-11-10T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1rE?s=A"
   },
   "fb059bcffdb8f554": {
     "company": "Composio",
