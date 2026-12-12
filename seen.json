@@ -1073,6 +1073,21 @@
     "verify_reason": "No experience stated; timing mismatch for December 2026 graduate.",
     "years_required": 0
   },
+  "83ae6a2a3a577721": {
+    "company": "Visionaire Partners",
+    "first_seen": "2026-12-12",
+    "fit_score": 1,
+    "location": "",
+    "posted_at": "2026-12-11T22:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Junior AI-Assisted Software Developer (remote)",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/junior-ai-assisted-software-developer-remote-at-visionaire-partners-4499509317",
+    "verified": true,
+    "verify_reason": "Temporary 3-month contract role, not a full-time permanent position.",
+    "years_required": 0
+  },
   "841a8e54fb3ad4b7": {
     "company": "Ramp",
     "first_seen": "2026-12-04",
@@ -2279,6 +2294,21 @@
     "url": "https://kerjaperkapalan.netlify.app/?jobs=en-job-entry-level-software-engineer-1779959147382",
     "verified": true,
     "verify_reason": "Entry-level software engineer role targeting recent computer science graduates.",
+    "years_required": 0
+  },
+  "f69006319a19c962": {
+    "company": "Twilio",
+    "first_seen": "2026-12-12",
+    "fit_score": 3,
+    "location": "Remote - US",
+    "posted_at": "2026-12-12T10:43:56-05:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer (L2)",
+    "role_category": "swe",
+    "source": "Greenhouse:twilio",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8476924",
+    "verified": true,
+    "verify_reason": "No experience requirement stated; timing unspecified for January 2027 start.",
     "years_required": 0
   },
   "fa549eaa7a7cc6f7": {

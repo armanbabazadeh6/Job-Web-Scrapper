@@ -780,6 +780,17 @@
     "verified": true,
     "years": 0
   },
+  "142d404f6f3bf54a": {
+    "cached_at": "2026-12-12",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
+  },
   "1467c1586e1ad5b5": {
     "cached_at": "2026-10-05",
     "clearance_required": false,
@@ -5498,6 +5509,17 @@
     "seniority": null,
     "verified": false,
     "years": null
+  },
+  "83ae6a2a3a577721": {
+    "cached_at": "2026-12-12",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 1,
+    "reason": "Temporary 3-month contract role, not a full-time permanent position.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
   },
   "83b78ad9aad9a5e3": {
     "cached_at": "2026-10-27",
@@ -10833,6 +10855,17 @@
     "seniority": null,
     "verified": false,
     "years": 7
+  },
+  "f69006319a19c962": {
+    "cached_at": "2026-12-12",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 3,
+    "reason": "No experience requirement stated; timing unspecified for January 2027 start.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 0
   },
   "f699e5ac0677b5e4": {
     "cached_at": "2026-10-20",
