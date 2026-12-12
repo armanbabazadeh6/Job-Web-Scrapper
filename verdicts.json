@@ -2914,6 +2914,17 @@
     "verified": false,
     "years": 7
   },
+  "44a7309e4d31eb8d": {
+    "cached_at": "2026-12-12",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Founding role requiring strong production full-stack experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 0
+  },
   "44b0767914a301a5": {
     "cached_at": "2026-10-21",
     "clearance_required": false,
@@ -2933,6 +2944,17 @@
     "reason": "No experience specified; general role not aligned with Jan 2027 availability.",
     "salary": null,
     "seniority": "mid",
+    "verified": true,
+    "years": 0
+  },
+  "456013675e8712b1": {
+    "cached_at": "2026-12-12",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Senior role requiring executive advisory and technical sales experience.",
+    "salary": null,
+    "seniority": "senior",
     "verified": true,
     "years": 0
   },
@@ -5290,17 +5312,6 @@
     "verified": true,
     "years": 0
   },
-  "80bcce9c5205ea08": {
-    "cached_at": "2026-09-12",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "80d27f35deccd338": {
     "cached_at": "2026-11-10",
     "clearance_required": false,
@@ -6192,6 +6203,17 @@
     "verified": true,
     "years": 0
   },
+  "916f5f98206bcf48": {
+    "cached_at": "2026-12-12",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 5+ years of software development experience.",
+    "salary": null,
+    "seniority": "senior",
+    "verified": true,
+    "years": 5
+  },
   "91b8c29523a5da1f": {
     "cached_at": "2026-09-16",
     "clearance_required": false,
@@ -6213,17 +6235,6 @@
     "seniority": "junior",
     "verified": true,
     "years": 1
-  },
-  "91c14e7168e5cff6": {
-    "cached_at": "2026-09-12",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
   },
   "91ceb8d7f7452e69": {
     "cached_at": "2026-11-09",
@@ -7028,17 +7039,6 @@
     "verified": false,
     "years": null
   },
-  "a27756f5d0587dfb": {
-    "cached_at": "2026-09-12",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "a2bff6c4785b2331": {
     "cached_at": "2026-11-17",
     "clearance_required": false,
@@ -7298,6 +7298,17 @@
     "entry_level": true,
     "fit_score": 3,
     "reason": "Accepts internship experience; candidate available in January 2027.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
+  "a870e1d411664c2f": {
+    "cached_at": "2026-12-12",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 5,
+    "reason": "Targets 2027 graduates, matching candidate graduation timing perfectly.",
     "salary": null,
     "seniority": "new_grad",
     "verified": true,
@@ -8909,6 +8920,17 @@
     "verified": true,
     "years": 2
   },
+  "cb59f3f1a43cab95": {
+    "cached_at": "2026-12-12",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires prior track record shipping infrastructure products.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 0
+  },
   "cbb34327434213c2": {
     "cached_at": "2026-11-10",
     "clearance_required": false,
@@ -9778,6 +9800,17 @@
     "verified": true,
     "years": 5
   },
+  "df45fbf2d9bec752": {
+    "cached_at": "2026-12-12",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires experienced Product Manager with prior product launches.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 0
+  },
   "df4dc6a18084c581": {
     "cached_at": "2026-11-10",
     "clearance_required": false,
@@ -9931,6 +9964,17 @@
     "seniority": "junior",
     "verified": true,
     "years": 0
+  },
+  "e33ad0f231306eeb": {
+    "cached_at": "2026-12-12",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 3+ years of professional software engineering experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 3
   },
   "e36a33103df6b236": {
     "cached_at": "2026-10-19",

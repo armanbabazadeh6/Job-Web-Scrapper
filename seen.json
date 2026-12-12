@@ -1528,6 +1528,21 @@
     "verify_reason": "Accepts internship experience; candidate available in January 2027.",
     "years_required": 0
   },
+  "a870e1d411664c2f": {
+    "company": "IBM",
+    "first_seen": "2026-12-12",
+    "fit_score": 5,
+    "location": "Bellevue, Washington",
+    "posted_at": "2026-12-11T21:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Confluent Entry Level Software Engineer 2027 - Bellevue",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.dice.com/job-detail/6c5fdcde-77c3-4d63-8a6d-76d21d4dd7f5",
+    "verified": true,
+    "verify_reason": "Targets 2027 graduates, matching candidate graduation timing perfectly.",
+    "years_required": 0
+  },
   "a93827da03598647": {
     "company": "Stripe",
     "first_seen": "2026-11-17",
@@ -1630,17 +1645,6 @@
     "verified": true,
     "verify_reason": "No experience required, but candidate available starting Jan 2027.",
     "years_required": 0
-  },
-  "b112f2cdb095969f": {
-    "company": "Symbotic",
-    "first_seen": "2026-11-11",
-    "location": "Wilmington, MA",
-    "posted_at": "2026-11-11T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Robotics Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1uP?s=A"
   },
   "b396fa4badab05b6": {
     "company": "Jobgether",
@@ -2033,17 +2037,6 @@
     "source": "JSearch",
     "url": "https://www.jobleads.com/us/job/new-grad-software-engineer-hybrid-remote-mentorship--new-jersey--ec88222149d1fdcb5ea8afc3f199186e6"
   },
-  "d4291dc993efe389": {
-    "company": "BAE Systems",
-    "first_seen": "2026-11-11",
-    "location": "Hudson, NH",
-    "posted_at": "2026-11-11T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1uE?s=A"
-  },
   "d4c9e73db627d0bd": {
     "company": "Datadog",
     "first_seen": "2026-11-23",
@@ -2115,21 +2108,6 @@
     "verify_reason": "Entry-level associate role for foundational software development skills.",
     "years_required": 0
   },
-  "dd931092daf16823": {
-    "company": "Ramp",
-    "first_seen": "2026-11-11",
-    "fit_score": 1,
-    "location": "Remote (US)",
-    "posted_at": "2026-11-10T23:28:38.243000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Solutions Consultant, Post Sales, Enterprise",
-    "role_category": "sales_eng",
-    "source": "Ashby:ramp",
-    "url": "https://jobs.ashbyhq.com/ramp/971abc99-f20b-43f0-91d6-90bcbfa2c8d9",
-    "verified": true,
-    "verify_reason": "Timing mismatch for January 2027 availability; no experience requirement stated.",
-    "years_required": 0
-  },
   "dec15695d3506f97": {
     "company": "Emonics LLC",
     "first_seen": "2026-12-07",
@@ -2174,17 +2152,6 @@
     "verified": true,
     "verify_reason": "No experience requirement stated; remote implementation consultant role.",
     "years_required": 0
-  },
-  "e4a530964aa379f0": {
-    "company": "Manhattan Associates",
-    "first_seen": "2026-11-11",
-    "location": "Atlanta, GA",
-    "posted_at": "2026-11-11T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Technology Consultant",
-    "role_category": "consulting",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1uB?s=A"
   },
   "e51b787456e84fbd": {
     "company": "Samsara",
@@ -2237,17 +2204,6 @@
     "verified": true,
     "verify_reason": "Immediate start date does not match candidate's January 2027 availability.",
     "years_required": 0
-  },
-  "eb987f298771f990": {
-    "company": "Salesforce",
-    "first_seen": "2026-11-11",
-    "location": "7 locationsPalo Alto, CASeattle, WAIndianapolis, INSan Francisco, CADallas, TXNew York, NYBellevue, WA",
-    "posted_at": "2026-11-11T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Software Engineering AMTS",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1uI?s=A"
   },
   "ef0cdfd1ad5348ff": {
     "company": "Digitize",
