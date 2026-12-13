@@ -112,17 +112,6 @@
     "source": "JSearch",
     "url": "https://www.thebriefed.co/job/software-engineer-new-grad-query-engines-at-palantir-palantir-239e2996"
   },
-  "0e1176cdff65f419": {
-    "company": "Johns Hopkins Applied Physics Laboratory",
-    "first_seen": "2026-11-12",
-    "location": "Laurel, MD",
-    "posted_at": "2026-11-12T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Mission Modeling, Simulation & Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1wC?s=A"
-  },
   "0e7bf3c5b4d23b98": {
     "company": "Elastic",
     "first_seen": "2026-11-30",
@@ -209,17 +198,6 @@
     "verified": true,
     "verify_reason": "Explicitly considers new graduates for full-stack entry-level role.",
     "years_required": 0
-  },
-  "13f12dadf7d26612": {
-    "company": "Bask Health",
-    "first_seen": "2026-11-12",
-    "location": "Remote",
-    "posted_at": "2026-11-12T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Frontend Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1wd?s=A"
   },
   "14c782758ff76bde": {
     "company": "Modal",
@@ -1155,17 +1133,6 @@
     "verify_reason": "Requires track record and mentoring experience; available January 2027.",
     "years_required": 0
   },
-  "89fa122626e5384e": {
-    "company": "Bask",
-    "first_seen": "2026-11-12",
-    "location": "Remote",
-    "posted_at": "2026-11-12T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Frontend Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1wf?s=A"
-  },
   "8a07ac42d4a2e1dd": {
     "company": "Coinbase",
     "first_seen": "2026-12-04",
@@ -1217,17 +1184,6 @@
     "verified": true,
     "verify_reason": "No explicit years of experience required in description.",
     "years_required": 0
-  },
-  "8e41a7c8744744ae": {
-    "company": "Nuro",
-    "first_seen": "2026-11-12",
-    "location": "Mountain View, California (HQ)",
-    "posted_at": "2026-11-12T14:34:27-05:00",
-    "posting_type": "new_grad",
-    "role": "Systems Engineering, New Grad 2027",
-    "role_category": "platform",
-    "source": "Greenhouse:nuro",
-    "url": "https://nuro.ai/careersitem?gh_jid=8360415"
   },
   "8eb786f5c20e9da5": {
     "company": "Purestorage",
@@ -1402,21 +1358,6 @@
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8385593",
     "verified": true,
     "verify_reason": "Explicitly an entry-level platform engineer role with structured mentorship.",
-    "years_required": 0
-  },
-  "9ad3d27a1a60b988": {
-    "company": "Openai",
-    "first_seen": "2026-11-12",
-    "fit_score": 2,
-    "location": "San Francisco",
-    "posted_at": "2026-11-12T19:38:28.517000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Business Platform Engineer",
-    "role_category": "platform",
-    "source": "Ashby:openai",
-    "url": "https://jobs.ashbyhq.com/openai/e70a2b94-17d7-4083-a028-943bae53d126",
-    "verified": true,
-    "verify_reason": "Entry level, but start timing mismatch for January 2027 availability.",
     "years_required": 0
   },
   "9b3cdcaa22368dc8": {
@@ -1601,21 +1542,6 @@
     "verify_reason": "Targets 2027 entry-level candidates, matching candidate's graduation timeline perfectly.",
     "years_required": 0
   },
-  "ada534a8e4eea927": {
-    "company": "Perplexity",
-    "first_seen": "2026-11-12",
-    "fit_score": 2,
-    "location": "San Francisco",
-    "posted_at": "2026-11-12T03:21:16.967000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Product Manager, Legal",
-    "role_category": "product",
-    "source": "Ashby:perplexity",
-    "url": "https://jobs.ashbyhq.com/Perplexity/f4312e0a-7d39-4af9-9a7d-b0fe041a228a",
-    "verified": true,
-    "verify_reason": "Allows early-career applicants, but candidate is unavailable until January 2027.",
-    "years_required": 2
-  },
   "adb564391c354490": {
     "company": "Stripe",
     "first_seen": "2026-12-09",
@@ -1697,21 +1623,6 @@
     "role_category": "swe",
     "source": "JSearch",
     "url": "https://www.ziprecruiter.com/c/SpruceID/Job/Full-Stack-Software-Engineer-Remote/-in-Remote,US?jid=19daffea3bfe03e5"
-  },
-  "b528b14bf5c4f4a7": {
-    "company": "Reddit",
-    "first_seen": "2026-11-12",
-    "fit_score": 2,
-    "location": "Remote - United States",
-    "posted_at": "2026-11-12T17:03:15-05:00",
-    "posting_type": "verified_entry",
-    "role": "Product Manager, Ecosystem Relevance",
-    "role_category": "product",
-    "source": "Greenhouse:reddit",
-    "url": "https://job-boards.greenhouse.io/reddit/jobs/8148055",
-    "verified": true,
-    "verify_reason": "No experience requirement stated, but start timing mismatch for Jan 2027.",
-    "years_required": 0
   },
   "b58c58d35d3493de": {
     "company": "Scout AI",
@@ -2219,6 +2130,21 @@
     "verified": true,
     "verify_reason": "Immediate start date does not match candidate's January 2027 availability.",
     "years_required": 0
+  },
+  "e9bb048cdc1f0dae": {
+    "company": "Unum Group",
+    "first_seen": "2026-12-13",
+    "fit_score": 2,
+    "location": "Chattanooga, Tennessee",
+    "posted_at": "2026-12-13T07:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer I - AWS and hands-on .NET development is required | Chattanooga, TN, USA",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.efinancialcareers.com/jobs-United_States-TN-Chattanooga-Software_Engineer_I_-_AWS_and_hands-on_NET_development_is_required.id25079897",
+    "verified": true,
+    "verify_reason": "Requires 2+ years experience; timing mismatch for January 2027 availability.",
+    "years_required": 2
   },
   "ef0cdfd1ad5348ff": {
     "company": "Digitize",

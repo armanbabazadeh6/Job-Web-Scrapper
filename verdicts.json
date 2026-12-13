@@ -5477,17 +5477,6 @@
     "verified": true,
     "years": 4
   },
-  "836fc9a1035c2c0d": {
-    "cached_at": "2026-09-13",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "8387547e678d7ec3": {
     "cached_at": "2026-12-04",
     "clearance_required": false,
@@ -6378,17 +6367,6 @@
     "seniority": "junior",
     "verified": true,
     "years": 0
-  },
-  "93a21f45e15822d6": {
-    "cached_at": "2026-09-13",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
   },
   "93d84364278273ec": {
     "cached_at": "2026-10-14",
@@ -8006,17 +7984,6 @@
     "seniority": "senior",
     "verified": true,
     "years": 7
-  },
-  "b61e4b8d1e9de044": {
-    "cached_at": "2026-09-13",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
   },
   "b64058f9a8dfec29": {
     "cached_at": "2026-09-18",
@@ -10372,6 +10339,17 @@
     "verified": true,
     "years": 0
   },
+  "e9bb048cdc1f0dae": {
+    "cached_at": "2026-12-13",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 2,
+    "reason": "Requires 2+ years experience; timing mismatch for January 2027 availability.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 2
+  },
   "ea604aadb58cc585": {
     "cached_at": "2026-10-15",
     "clearance_required": false,
@@ -10514,17 +10492,6 @@
     "seniority": null,
     "verified": false,
     "years": 9
-  },
-  "efd58be41c6ed8c1": {
-    "cached_at": "2026-09-13",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires a mid-to-senior engineer, not suitable for a new graduate.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 0
   },
   "efe73e294521ccf0": {
     "cached_at": "2026-10-08",
