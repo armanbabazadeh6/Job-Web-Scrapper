@@ -52,6 +52,17 @@
     "verify_reason": "Requires 2 years of experience; candidate is a new grad.",
     "years_required": 2
   },
+  "044fecd5506d5bf5": {
+    "company": "Quora",
+    "first_seen": "2026-12-16",
+    "location": "Remote - Multiple Locations",
+    "posted_at": "2026-12-16T18:13:24.820000+00:00",
+    "posting_type": "new_grad",
+    "role": "Software Engineer New Grad, Machine Learning Platform - Quora (Remote)",
+    "role_category": "swe",
+    "source": "Ashby:quora",
+    "url": "https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0"
+  },
   "0517c56c348604cd": {
     "company": "NewsBreak",
     "first_seen": "2026-12-09",
@@ -1241,6 +1252,21 @@
     "verified": true,
     "verify_reason": "Requires 1 to 2 years of experience; entry level role.",
     "years_required": 1
+  },
+  "8f6b69dbbb08b550": {
+    "company": "Lyft",
+    "first_seen": "2026-12-16",
+    "fit_score": 1,
+    "location": "San Francisco, CA",
+    "posted_at": "2026-12-16T16:04:30-05:00",
+    "posting_type": "verified_entry",
+    "role": "Product Manager, Rider App",
+    "role_category": "product",
+    "source": "Greenhouse:lyft",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8982324002?gh_jid=8982324002",
+    "verified": true,
+    "verify_reason": "Immediate start timing mismatches candidate availability in January 2027.",
+    "years_required": 0
   },
   "9127ea1b01ba53a9": {
     "company": "Nike",

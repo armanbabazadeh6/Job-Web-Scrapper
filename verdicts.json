@@ -1132,6 +1132,17 @@
     "verified": false,
     "years": 5
   },
+  "1b4f6ffbcff7687a": {
+    "cached_at": "2026-12-16",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
+  },
   "1b8830943e3c09ae": {
     "cached_at": "2026-09-25",
     "clearance_required": false,
@@ -6016,6 +6027,17 @@
     "verified": true,
     "years": 0
   },
+  "8f6b69dbbb08b550": {
+    "cached_at": "2026-12-16",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 1,
+    "reason": "Immediate start timing mismatches candidate availability in January 2027.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
+  },
   "8f90be305ad16237": {
     "cached_at": "2026-09-18",
     "clearance_required": false,
@@ -7632,6 +7654,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 2
+  },
+  "b16137cc2ac9d573": {
+    "cached_at": "2026-12-16",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 4
   },
   "b1c051c632083e80": {
     "cached_at": "2026-10-22",
