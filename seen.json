@@ -127,6 +127,21 @@
     "verify_reason": "No experience requirements stated, but role is not new-grad targeted.",
     "years_required": 0
   },
+  "0ff5110ceaed0536": {
+    "company": "Openai",
+    "first_seen": "2026-12-16",
+    "fit_score": 3,
+    "location": "San Francisco",
+    "posted_at": "2026-12-15T18:45:24.689000+00:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer, Youth Well-Being",
+    "role_category": "swe",
+    "source": "Ashby:openai",
+    "url": "https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f",
+    "verified": true,
+    "verify_reason": "No minimum years of experience stated in description.",
+    "years_required": 0
+  },
   "107cef6974400c3a": {
     "company": "Reddit",
     "first_seen": "2026-12-10",
@@ -601,17 +616,6 @@
     "verify_reason": "Immediate start date does not match candidate's January 2027 availability.",
     "years_required": 0
   },
-  "4a55211d198ac61a": {
-    "company": "IMC",
-    "first_seen": "2026-11-15",
-    "location": "Chicago, IL",
-    "posted_at": "2026-11-16T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2026: Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": ""
-  },
   "4e5bcc18acc5c614": {
     "company": "Robinhood",
     "first_seen": "2026-12-15",
@@ -707,6 +711,21 @@
     "url": "https://www.linkedin.com/jobs/view/forward-deployed-engineer-us-east-coast-at-n8n-4493891776",
     "verified": true,
     "verify_reason": "Immediate enterprise deployment role; candidate available starting January 2027.",
+    "years_required": 0
+  },
+  "5ae2eff746a9f726": {
+    "company": "Datadog",
+    "first_seen": "2026-12-16",
+    "fit_score": 3,
+    "location": "Boston, Massachusetts, USA",
+    "posted_at": "2026-12-15T15:05:26-05:00",
+    "posting_type": "verified_entry",
+    "role": "Commercial Sales Engineer",
+    "role_category": "sales_eng",
+    "source": "Greenhouse:datadog",
+    "url": "https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393",
+    "verified": true,
+    "verify_reason": "No minimum years of experience stated in posting.",
     "years_required": 0
   },
   "5c8c5a849c309c6d": {
@@ -890,6 +909,21 @@
     "verified": true,
     "verify_reason": "Immediate role start mismatches candidate's January 2027 availability.",
     "years_required": 0
+  },
+  "6903296e8ddfcaf8": {
+    "company": "Mongodb",
+    "first_seen": "2026-12-16",
+    "fit_score": 3,
+    "location": "New York City",
+    "posted_at": "2026-12-15T15:38:55-05:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer 2, Atlas Growth Partner Integrations",
+    "role_category": "swe",
+    "source": "Greenhouse:mongodb",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8383896",
+    "verified": true,
+    "verify_reason": "Requires 1+ years of software engineering experience.",
+    "years_required": 1
   },
   "6acd543390b63c80": {
     "company": "RK Infotech LLC",
@@ -1383,17 +1417,6 @@
     "verify_reason": "No experience specified; title suggests mid-level position.",
     "years_required": 0
   },
-  "9b3cdcaa22368dc8": {
-    "company": "SpaceX",
-    "first_seen": "2026-11-15",
-    "location": "Redmond, WA",
-    "posted_at": "2026-11-16T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": ""
-  },
   "9b8dd2a4567eb701": {
     "company": "Epic",
     "first_seen": "2026-11-16",
@@ -1453,6 +1476,21 @@
     "url": "https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950",
     "verified": true,
     "verify_reason": "No experience stated, but timing mismatched for January 2027 start.",
+    "years_required": 0
+  },
+  "9fac1e512d0af237": {
+    "company": "Dropbox",
+    "first_seen": "2026-12-16",
+    "fit_score": 3,
+    "location": "Remote - US: Select locations",
+    "posted_at": "2026-12-15T09:52:16-05:00",
+    "posting_type": "verified_entry",
+    "role": "Backend Product Software Engineer, Product Trust",
+    "role_category": "swe",
+    "source": "Greenhouse:dropbox",
+    "url": "https://jobs.dropbox.com/listing/8415561?gh_jid=8415561",
+    "verified": true,
+    "verify_reason": "No minimum years of experience stated in description.",
     "years_required": 0
   },
   "a47ad1a01b8e6439": {
@@ -1686,17 +1724,6 @@
     "verify_reason": "Entry-level technical role suitable for a recent graduate.",
     "years_required": 0
   },
-  "bce61d782e93028c": {
-    "company": "Replit",
-    "first_seen": "2026-11-15",
-    "location": "Foster City, CA",
-    "posted_at": "2026-11-16T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "Software Engineer - New Grad (Summer 2026)",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": ""
-  },
   "bd534df26c11123d": {
     "company": "Stripe",
     "first_seen": "2026-11-18",
@@ -1797,22 +1824,6 @@
     "url": "https://www.samsara.com/company/careers/roles/8433469?gh_jid=8433469",
     "verified": true,
     "verify_reason": "Described as an opportunity for an aspiring Sales Engineer.",
-    "years_required": 0
-  },
-  "c5b4bae1929060af": {
-    "clearance_required": true,
-    "company": "Futurepillar",
-    "first_seen": "2026-11-15",
-    "fit_score": 3,
-    "location": "Hazelwood, Missouri",
-    "posted_at": "2026-11-14T20:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineering - Entry Level",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://www.linkedin.com/jobs/view/software-engineering-entry-level-at-futurepillar-4489896741",
-    "verified": true,
-    "verify_reason": "Entry level software role requiring 0+ years experience and Secret clearance.",
     "years_required": 0
   },
   "c6894e0b074e632c": {
