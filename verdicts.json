@@ -1616,6 +1616,17 @@
     "verified": false,
     "years": null
   },
+  "284616c85cf37426": {
+    "cached_at": "2026-12-17",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 4+ years of industry experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 4
+  },
   "284d2b47345eecae": {
     "cached_at": "2026-11-20",
     "clearance_required": false,
@@ -4014,6 +4025,17 @@
     "verified": true,
     "years": 3
   },
+  "6298afd6be7113d0": {
+    "cached_at": "2026-12-17",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 5
+  },
   "62a3d37c36204e52": {
     "cached_at": "2026-10-10",
     "clearance_required": false,
@@ -4949,6 +4971,17 @@
     "verified": false,
     "years": 7
   },
+  "791a76adb69ef623": {
+    "cached_at": "2026-12-17",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
+  },
   "7954a249b55b5ef9": {
     "cached_at": "2026-12-04",
     "clearance_required": false,
@@ -5103,6 +5136,17 @@
     "verified": false,
     "years": null
   },
+  "7cd0fb2a7366cfa0": {
+    "cached_at": "2026-12-17",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 2,
+    "reason": "Requires 1+ year of product management experience.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 1
+  },
   "7d658a0e250aa235": {
     "cached_at": "2026-11-30",
     "clearance_required": false,
@@ -5146,6 +5190,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 4
+  },
+  "7eb11864b5aefbb7": {
+    "cached_at": "2026-12-17",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 5
   },
   "7ecdb7e26dc7b867": {
     "cached_at": "2026-11-19",

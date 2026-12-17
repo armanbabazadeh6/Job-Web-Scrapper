@@ -1063,6 +1063,21 @@
     "verify_reason": "Requires 1 year experience; start date timing is distant.",
     "years_required": 1
   },
+  "7cd0fb2a7366cfa0": {
+    "company": "Samsara",
+    "first_seen": "2026-12-17",
+    "fit_score": 2,
+    "location": "Remote - DC; Remote - NYC; Remote - SF Bay Area",
+    "posted_at": "2026-12-17T14:18:01-05:00",
+    "posting_type": "verified_entry",
+    "role": "Applied Product Manager, AI Agents",
+    "role_category": "product",
+    "source": "Greenhouse:samsara",
+    "url": "https://www.samsara.com/company/careers/roles/8439071?gh_jid=8439071",
+    "verified": true,
+    "verify_reason": "Requires 1+ year of product management experience.",
+    "years_required": 1
+  },
   "7ef396bbe470e209": {
     "company": "BAE Systems",
     "first_seen": "2026-12-06",
@@ -1994,6 +2009,17 @@
     "verified": true,
     "verify_reason": "Requires 2+ years of web application and data engineering experience.",
     "years_required": 2
+  },
+  "db43f9d8bcf447c3": {
+    "company": "Symbotic",
+    "first_seen": "2026-12-17",
+    "location": "Wilmington, MA",
+    "posted_at": "2026-12-17T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad: Software Engineer, Integrated Testing",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/23D?s=A"
   },
   "db990d4a07ea21b6": {
     "company": "Ramp",
