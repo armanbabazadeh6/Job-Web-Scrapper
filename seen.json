@@ -672,6 +672,21 @@
     "verify_reason": "Intermediate role with no stated years requirement; timing mismatch.",
     "years_required": 0
   },
+  "523cec2972a83c7a": {
+    "company": "Palantir",
+    "first_seen": "2026-12-17",
+    "fit_score": 3,
+    "location": "New York, NY",
+    "posted_at": "2026-12-17T14:31:53.277000+00:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer - Connectivity Platform and Product",
+    "role_category": "swe",
+    "source": "Lever:palantir",
+    "url": "https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b",
+    "verified": true,
+    "verify_reason": "No experience requirement stated in description; standard full-time engineering role.",
+    "years_required": 0
+  },
   "52d9856b4e5e02d9": {
     "company": "Cybernetic Labs",
     "first_seen": "2026-12-11",
