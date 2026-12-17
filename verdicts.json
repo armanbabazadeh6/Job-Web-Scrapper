@@ -450,17 +450,6 @@
     "verified": false,
     "years": null
   },
-  "0d0f7a485a0c1d9f": {
-    "cached_at": "2026-09-17",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 6
-  },
   "0d791723e45a324d": {
     "cached_at": "2026-10-21",
     "clearance_required": false,
@@ -1880,17 +1869,6 @@
     "verified": true,
     "years": 0
   },
-  "2e6edd70360ad6b5": {
-    "cached_at": "2026-09-17",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 10
-  },
   "2ea6cf6ccaef105b": {
     "cached_at": "2026-09-23",
     "clearance_required": false,
@@ -2437,17 +2415,6 @@
     "fit_score": 5,
     "reason": "Entry level software engineering role requiring no prior experience.",
     "salary": "$87,362 - $123,388",
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
-  },
-  "3d225850e60ab944": {
-    "cached_at": "2026-09-17",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 5,
-    "reason": "Perfect match targeting December 2026 graduates starting in 2027.",
-    "salary": null,
     "seniority": "new_grad",
     "verified": true,
     "years": 0
@@ -3651,17 +3618,6 @@
     "verified": false,
     "years": null
   },
-  "577383e6374b6e90": {
-    "cached_at": "2026-09-17",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Candidate available January 2027; role requires immediate start.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 2
-  },
   "577474420064a67a": {
     "cached_at": "2026-12-02",
     "clearance_required": false,
@@ -4860,17 +4816,6 @@
     "seniority": null,
     "verified": false,
     "years": 5
-  },
-  "74e2dec8244f531c": {
-    "cached_at": "2026-09-17",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires experience owning production distributed systems and has incorrect start timing.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 0
   },
   "75b2596642e19884": {
     "cached_at": "2026-09-25",
@@ -8546,17 +8491,6 @@
     "verified": false,
     "years": null
   },
-  "c6205c3ac81d1a0f": {
-    "cached_at": "2026-09-17",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 3+ years of backend infrastructure experience.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
-  },
   "c6894e0b074e632c": {
     "cached_at": "2026-12-06",
     "clearance_required": false,
@@ -9151,17 +9085,6 @@
     "verified": false,
     "years": null
   },
-  "d499d309a77000bc": {
-    "cached_at": "2026-09-17",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Requires 1+ year technical sales experience; timing mismatch for 2027.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 1
-  },
   "d49d6070a8c32845": {
     "cached_at": "2026-10-23",
     "clearance_required": false,
@@ -9480,17 +9403,6 @@
     "seniority": "mid",
     "verified": true,
     "years": 3
-  },
-  "db836b9f4d84504e": {
-    "cached_at": "2026-09-17",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Candidate available January 2027; role requires immediate start.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 0
   },
   "db990d4a07ea21b6": {
     "cached_at": "2026-12-15",
@@ -9832,17 +9744,6 @@
     "seniority": null,
     "verified": false,
     "years": 5
-  },
-  "e3ed3b39593ad240": {
-    "cached_at": "2026-09-17",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Great entry-level role, but start timing mismatches January 2027 availability.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 0
   },
   "e4025165e7a23210": {
     "cached_at": "2026-12-15",
