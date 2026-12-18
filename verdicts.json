@@ -4982,6 +4982,17 @@
     "verified": false,
     "years": 4
   },
+  "7acd96523e5cf133": {
+    "cached_at": "2026-12-18",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
+  },
   "7b169fae2e7de939": {
     "cached_at": "2026-11-20",
     "clearance_required": false,
@@ -7225,6 +7236,17 @@
     "seniority": "senior",
     "verified": true,
     "years": 3
+  },
+  "a8add7ba2c64ac27": {
+    "cached_at": "2026-12-18",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
   },
   "a9299b616e8ffd86": {
     "cached_at": "2026-11-17",

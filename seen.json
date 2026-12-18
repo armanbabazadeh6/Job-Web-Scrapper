@@ -1060,6 +1060,17 @@
     "verify_reason": "No experience requirement stated; candidate available January 2027.",
     "years_required": 0
   },
+  "823800b4807ffa80": {
+    "company": "Canonical",
+    "first_seen": "2026-12-18",
+    "location": "Remote",
+    "posted_at": "2026-12-18T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad 2027: Graduate Software Engineer - Open Source and Linux",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/24X?s=A"
+  },
   "8387547e678d7ec3": {
     "company": "Ramp",
     "first_seen": "2026-12-04",
