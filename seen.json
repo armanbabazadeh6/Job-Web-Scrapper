@@ -25,17 +25,6 @@
     "verify_reason": "Requires 1 year experience for Bachelor's degree holders.",
     "years_required": 1
   },
-  "014bc08ed6af5c64": {
-    "company": "Apple",
-    "first_seen": "2026-11-17",
-    "location": "Sunnyvale, CA",
-    "posted_at": "2026-11-18T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "Software Engineer, IS&T Early Career",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": ""
-  },
   "02385467290d0b9f": {
     "company": "Stripe",
     "first_seen": "2026-11-27",
@@ -84,17 +73,6 @@
     "role_category": "platform",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1VB?s=A"
-  },
-  "071c05a3b021315e": {
-    "company": "Circle",
-    "first_seen": "2026-11-17",
-    "location": "United States of America",
-    "posted_at": "2026-11-18T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2026: Software Engineer, Backend",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": ""
   },
   "09773761a65412b5": {
     "company": "Stripe",
@@ -281,21 +259,6 @@
     "verify_reason": "Requires 2+ years experience and immediate availability before Jan 2027.",
     "years_required": 2
   },
-  "198e4762de8b44b1": {
-    "company": "Twilio",
-    "first_seen": "2026-11-17",
-    "fit_score": 4,
-    "location": "Remote - US",
-    "posted_at": "2026-11-16T16:10:41-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer (L2)",
-    "role_category": "swe",
-    "source": "Greenhouse:twilio",
-    "url": "https://job-boards.greenhouse.io/twilio/jobs/8131089",
-    "verified": true,
-    "verify_reason": "No experience requirement stated in the job description.",
-    "years_required": 0
-  },
   "1c7c521d29e4d121": {
     "company": "Epic",
     "first_seen": "2026-12-17",
@@ -354,21 +317,6 @@
     "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
     "verified": true,
     "verify_reason": "No explicit experience requirement stated in posting.",
-    "years_required": 0
-  },
-  "25929b74ac563640": {
-    "company": "Epic Systems Corporation (Wisconsin)",
-    "first_seen": "2026-11-17",
-    "fit_score": 4,
-    "location": "Parkersburg, West Virginia",
-    "posted_at": "2026-11-17T05:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Junior Technical Solutions Engineer Relocation to Madison",
-    "role_category": "sales_eng",
-    "source": "JSearch",
-    "url": "https://us.trabajo.org/job-28643-79389554ef7600fc89d29ceb8cefd319",
-    "verified": true,
-    "verify_reason": "Targeting new graduates with a bachelor's degree willing to relocate.",
     "years_required": 0
   },
   "295532c795371f09": {
@@ -743,6 +691,21 @@
     "verify_reason": "No minimum years of experience stated in posting.",
     "years_required": 0
   },
+  "5b29037aebbd46b8": {
+    "company": "Kelvion",
+    "first_seen": "2026-12-18",
+    "fit_score": 1,
+    "location": "Home, Kansas",
+    "posted_at": "2026-12-18T05:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Solution Engineer",
+    "role_category": "sales_eng",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/solution-engineer-at-kelvion-4494661959",
+    "verified": true,
+    "verify_reason": "Requires 2 years specialized experience; candidate available January 2027.",
+    "years_required": 2
+  },
   "5c8c5a849c309c6d": {
     "clearance_required": true,
     "company": "Amentum",
@@ -819,17 +782,6 @@
     "verified": true,
     "verify_reason": "Requires 0-3 years experience; internships and projects count.",
     "years_required": 0
-  },
-  "6465081c30c280a6": {
-    "company": "NVIDIA",
-    "first_seen": "2026-11-17",
-    "location": "Santa Clara, CA",
-    "posted_at": "2026-11-18T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2026: System Software Engineer, Robotics Simulation",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": ""
   },
   "6686fc5b89e51085": {
     "company": "BeaconFire Inc.",
@@ -1178,17 +1130,6 @@
     "verified": true,
     "verify_reason": "No experience required, but candidate available starting Jan 2027.",
     "years_required": 0
-  },
-  "890ded2b6815d1ec": {
-    "company": "Wanderlog (W19)",
-    "first_seen": "2026-11-17",
-    "location": "Remote",
-    "posted_at": "2026-11-18T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Full-Stack Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": ""
   },
   "8a07ac42d4a2e1dd": {
     "company": "Coinbase",
@@ -1590,21 +1531,6 @@
     "verify_reason": "Targets 2027 graduates, matching candidate graduation timing perfectly.",
     "years_required": 0
   },
-  "a93827da03598647": {
-    "company": "Stripe",
-    "first_seen": "2026-11-17",
-    "fit_score": 3,
-    "location": "US-Remote",
-    "posted_at": "2026-11-16T14:44:04-05:00",
-    "posting_type": "verified_entry",
-    "role": "Product Manager, Finance Operations",
-    "role_category": "product",
-    "source": "Greenhouse:stripe",
-    "url": "https://stripe.com/jobs/search?gh_jid=8393939",
-    "verified": true,
-    "verify_reason": "No experience requirement stated; product management strategy scope.",
-    "years_required": 0
-  },
   "aa6cb6c62eebee37": {
     "company": "Cybernetic Labs",
     "first_seen": "2026-12-11",
@@ -1660,17 +1586,6 @@
     "verified": true,
     "verify_reason": "No experience required, but candidate available starting Jan 2027.",
     "years_required": 0
-  },
-  "b396fa4badab05b6": {
-    "company": "Jobgether",
-    "first_seen": "2026-11-17",
-    "location": "Remote",
-    "posted_at": "2026-11-17T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Software Engineer, Open Source and Linux",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1B9?s=A"
   },
   "b3f78094c3f43a29": {
     "company": "SpruceID",
@@ -1917,17 +1832,6 @@
     "verify_reason": "Entry-level role for recent grads; start timing mismatched for Jan 2027.",
     "years_required": 0
   },
-  "ca50e39d0549856c": {
-    "company": "Peraton",
-    "first_seen": "2026-11-17",
-    "location": "Blacksburg, VA",
-    "posted_at": "2026-11-17T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Entry-Level Software Engineer - Ignite Innovator Program",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1Bi?s=A"
-  },
   "ca9899ade10caa50": {
     "company": "Databricks",
     "first_seen": "2026-12-05",
@@ -2035,6 +1939,21 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/23D?s=A"
+  },
+  "db774f996259337d": {
+    "company": "Gitlab",
+    "first_seen": "2026-12-18",
+    "fit_score": 1,
+    "location": "Remote, Canada; Remote, United States",
+    "posted_at": "2026-12-18T07:09:16-05:00",
+    "posting_type": "verified_entry",
+    "role": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+    "role_category": "swe",
+    "source": "Greenhouse:gitlab",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
+    "verified": true,
+    "verify_reason": "Immediate start required; candidate available January 2027.",
+    "years_required": 0
   },
   "db990d4a07ea21b6": {
     "company": "Ramp",
@@ -2188,21 +2107,6 @@
     "verified": true,
     "verify_reason": "Requires 2+ years experience; timing mismatch for January 2027 availability.",
     "years_required": 2
-  },
-  "ef0cdfd1ad5348ff": {
-    "company": "Digitize",
-    "first_seen": "2026-11-17",
-    "fit_score": 5,
-    "location": "New Jersey",
-    "posted_at": "2026-11-16T15:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Embedded Software Engineer (C) - Entry Level",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://www.simplyhired.com/job/QXU4W6a1o0GqyF_6G7rvvg8e7Vu4yVCuU7kKdFH7RWZmrWm3i-2Xfw",
-    "verified": true,
-    "verify_reason": "Explicitly welcomes recent grads for entry-level embedded role.",
-    "years_required": 0
   },
   "f3debe09e0a78293": {
     "company": "Openai",

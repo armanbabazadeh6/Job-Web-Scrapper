@@ -3695,6 +3695,17 @@
     "verified": true,
     "years": 0
   },
+  "5b29037aebbd46b8": {
+    "cached_at": "2026-12-18",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 1,
+    "reason": "Requires 2 years specialized experience; candidate available January 2027.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 2
+  },
   "5b317b2668767a18": {
     "cached_at": "2026-10-15",
     "clearance_required": false,
@@ -9392,6 +9403,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 3
+  },
+  "db774f996259337d": {
+    "cached_at": "2026-12-18",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 1,
+    "reason": "Immediate start required; candidate available January 2027.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 0
   },
   "db990d4a07ea21b6": {
     "cached_at": "2026-12-15",
