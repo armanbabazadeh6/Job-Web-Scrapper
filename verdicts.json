@@ -1,15 +1,4 @@
 {
-  "00143477efc041f8": {
-    "cached_at": "2026-09-18",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Candidate available January 2027; role is for immediate hire.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 0
-  },
   "00156b6248112992": {
     "cached_at": "2026-10-31",
     "clearance_required": false,
@@ -207,17 +196,6 @@
     "seniority": "junior",
     "verified": true,
     "years": 0
-  },
-  "04d7d2cb92fb0650": {
-    "cached_at": "2026-09-18",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 6
   },
   "05508c4dda598bd0": {
     "cached_at": "2026-12-08",
@@ -1550,17 +1528,6 @@
     "verified": true,
     "years": 0
   },
-  "2715a67300bcdf2b": {
-    "cached_at": "2026-09-18",
-    "clearance_required": true,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Wrong start timing for January 2027 availability; targets immediate hires.",
-    "salary": null,
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
-  },
   "2747f1606c1bd284": {
     "cached_at": "2026-10-13",
     "clearance_required": false,
@@ -1681,17 +1648,6 @@
     "seniority": "senior",
     "verified": true,
     "years": 5
-  },
-  "2a123e67fca337c4": {
-    "cached_at": "2026-09-18",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 2,
-    "reason": "Requires 2 years of experience and immediate availability; candidate graduates December 2026.",
-    "salary": "$79,365 - $134,921",
-    "seniority": "junior",
-    "verified": true,
-    "years": 2
   },
   "2a349a6f395d2c75": {
     "cached_at": "2026-11-23",
@@ -2352,17 +2308,6 @@
     "seniority": null,
     "verified": false,
     "years": 9
-  },
-  "3a9becafa95c8a00": {
-    "cached_at": "2026-09-18",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 5+ years of experience; not an entry-level role.",
-    "salary": null,
-    "seniority": "senior",
-    "verified": true,
-    "years": 5
   },
   "3aaf5d0e3c972c3c": {
     "cached_at": "2026-11-27",
@@ -3562,17 +3507,6 @@
     "seniority": "junior",
     "verified": true,
     "years": 2
-  },
-  "54109f921f0f0f19": {
-    "cached_at": "2026-09-18",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 4
   },
   "543883f501ce0396": {
     "cached_at": "2026-10-26",
@@ -6071,17 +6005,6 @@
     "verified": true,
     "years": 0
   },
-  "8f90be305ad16237": {
-    "cached_at": "2026-09-18",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 8
-  },
   "8fb9d71a50faf764": {
     "cached_at": "2026-11-20",
     "clearance_required": false,
@@ -7908,17 +7831,6 @@
     "verified": true,
     "years": 7
   },
-  "b64058f9a8dfec29": {
-    "cached_at": "2026-09-18",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Application period is Fall 2024; candidate is not available until 2027.",
-    "salary": null,
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
-  },
   "b669748b2b41afee": {
     "cached_at": "2026-11-09",
     "clearance_required": false,
@@ -8699,17 +8611,6 @@
     "seniority": "new_grad",
     "verified": true,
     "years": 0
-  },
-  "c7cb0e7f0102a026": {
-    "cached_at": "2026-09-18",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 3+ years of professional software engineering experience.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
   },
   "c897ec14b318e9de": {
     "cached_at": "2026-10-22",
