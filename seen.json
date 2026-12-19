@@ -2061,6 +2061,21 @@
     "verify_reason": "Requires 2+ years experience; timing mismatch for January 2027 availability.",
     "years_required": 2
   },
+  "f2bfb3b42be80c29": {
+    "company": "DoorDash",
+    "first_seen": "2026-12-19",
+    "fit_score": 2,
+    "location": "Austin, Texas",
+    "posted_at": "2026-12-18T17:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Sales Engineer, SMB Ads Sales",
+    "role_category": "sales_eng",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/sales-engineer-smb-ads-sales-at-doordash-4502536839",
+    "verified": true,
+    "verify_reason": "Requires 2-3 years experience; candidate available January 2027.",
+    "years_required": 2
+  },
   "f3debe09e0a78293": {
     "company": "Openai",
     "first_seen": "2026-11-25",
