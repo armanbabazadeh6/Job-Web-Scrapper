@@ -1963,6 +1963,22 @@
     "verify_reason": "Entry-level backend position requiring no prior professional experience.",
     "years_required": 0
   },
+  "df8042e8b812a744": {
+    "company": "SynergisticIT",
+    "first_seen": "2026-12-19",
+    "fit_score": 1,
+    "location": "Remote \u2014 US",
+    "posted_at": "2026-12-18T11:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Junior Java developer/DevOps Developer - Remote",
+    "role_category": "platform",
+    "salary": "$90,000-$154,000",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/junior-java-developer-devops-developer-remote-at-synergisticit-4502935083",
+    "verified": true,
+    "verify_reason": "Mismatched start availability date for December 2026 graduate.",
+    "years_required": 0
+  },
   "e2f61f2fdfb0b9d6": {
     "company": "Sierra",
     "first_seen": "2026-11-19",

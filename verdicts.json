@@ -9503,6 +9503,17 @@
     "verified": true,
     "years": 0
   },
+  "df8042e8b812a744": {
+    "cached_at": "2026-12-19",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 1,
+    "reason": "Mismatched start availability date for December 2026 graduate.",
+    "salary": "$90,000-$154,000",
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
+  },
   "dff29b1d77b89df4": {
     "cached_at": "2026-10-23",
     "clearance_required": false,
