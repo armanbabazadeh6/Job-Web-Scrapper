@@ -244,21 +244,6 @@
     "source": "JSearch",
     "url": "https://jobs.digitalhire.com/job-listing/opening/7cMMreW3ekhFoGq8xZDqmt"
   },
-  "198a91027bc9898d": {
-    "company": "JPMC Candidate Experience page",
-    "first_seen": "2026-11-18",
-    "fit_score": 2,
-    "location": "Jersey City, New Jersey",
-    "posted_at": "2026-11-17T13:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "AWS Software Engineer II - Full Stack/Java/React",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790526",
-    "verified": true,
-    "verify_reason": "Requires 2+ years experience and immediate availability before Jan 2027.",
-    "years_required": 2
-  },
   "1c7c521d29e4d121": {
     "company": "Epic",
     "first_seen": "2026-12-17",
@@ -491,22 +476,6 @@
     "verify_reason": "Associate role with no experience required.",
     "years_required": 0
   },
-  "40d12a505ee1f388": {
-    "company": "Cogniteh Technologies",
-    "first_seen": "2026-11-18",
-    "fit_score": 2,
-    "location": "Remote \u2014 US",
-    "posted_at": "2026-11-17T20:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Junior Software Developer \u2013 Entry Level (OPT/STEM OPT)",
-    "role_category": "swe",
-    "salary": "$18.00 - $25.00 per hour",
-    "source": "JSearch",
-    "url": "https://www.indeed.com/viewjob?jk=73621c0f2d19bbc2",
-    "verified": true,
-    "verify_reason": "Mandatory requirement requires Master's degree in CS or related field.",
-    "years_required": 0
-  },
   "423d4c7227189f89": {
     "clearance_required": true,
     "company": "Northrop Grumman",
@@ -706,23 +675,6 @@
     "verify_reason": "Requires 2 years specialized experience; candidate available January 2027.",
     "years_required": 2
   },
-  "5c8c5a849c309c6d": {
-    "clearance_required": true,
-    "company": "Amentum",
-    "first_seen": "2026-11-18",
-    "fit_score": 1,
-    "location": "Dahlgren, Virginia",
-    "posted_at": "2026-11-17T03:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Entry Level Software Engineer - SECRET Jobs",
-    "role_category": "swe",
-    "salary": "$75K to $90K",
-    "source": "JSearch",
-    "url": "https://www.clearancejobs.com/jobs/9319183/entry-level-software-engineer-secret",
-    "verified": true,
-    "verify_reason": "Requires active Secret clearance and immediate start before January 2027.",
-    "years_required": 0
-  },
   "5f2a6cd5da35bcd1": {
     "company": "Supabase",
     "first_seen": "2026-12-10",
@@ -737,21 +689,6 @@
     "verified": true,
     "verify_reason": "Requires substantial production Rust and backend experience.",
     "years_required": 0
-  },
-  "609f5681d62040be": {
-    "company": "Airbnb",
-    "first_seen": "2026-11-18",
-    "fit_score": 1,
-    "location": "United States",
-    "posted_at": "2026-11-17T18:01:50-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, DevAI ",
-    "role_category": "swe",
-    "source": "Greenhouse:airbnb",
-    "url": "https://careers.airbnb.com/positions/8397762?gh_jid=8397762",
-    "verified": true,
-    "verify_reason": "Requires 2+ years experience and candidate is available January 2027.",
-    "years_required": 2
   },
   "618fbd8d4e695f3c": {
     "company": "Sierra",
@@ -943,6 +880,36 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1LY?s=A"
+  },
+  "6f1d6a54fbc776d3": {
+    "company": "Lambda",
+    "first_seen": "2026-12-19",
+    "fit_score": 2,
+    "location": "Bellevue Office",
+    "posted_at": "2026-12-18T23:04:11.780000+00:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer \u2013 Identity & Access Management",
+    "role_category": "swe",
+    "source": "Ashby:lambda",
+    "url": "https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a",
+    "verified": true,
+    "verify_reason": "Requires 2+ years backend experience; candidate available Jan 2027.",
+    "years_required": 2
+  },
+  "72730dc8d756b1fb": {
+    "company": "Emonics LLC",
+    "first_seen": "2026-12-19",
+    "fit_score": 4,
+    "location": "Indianapolis, Indiana",
+    "posted_at": "2026-12-18T14:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Backend Python Developer - Entry Level",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4502948175",
+    "verified": true,
+    "verify_reason": "Entry-level backend Python role matching early career developer.",
+    "years_required": 0
   },
   "7356b89073aa12ab": {
     "company": "Stripe",
@@ -1384,21 +1351,6 @@
     "verify_reason": "Requires 2+ years of experience; candidate graduates Dec 2026.",
     "years_required": 2
   },
-  "9a033858bbd4261f": {
-    "company": "Twilio",
-    "first_seen": "2026-11-18",
-    "fit_score": 4,
-    "location": "Remote - US",
-    "posted_at": "2026-11-18T09:42:48-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer - Platform Engineering",
-    "role_category": "swe",
-    "source": "Greenhouse:twilio",
-    "url": "https://job-boards.greenhouse.io/twilio/jobs/8385593",
-    "verified": true,
-    "verify_reason": "Explicitly an entry-level platform engineer role with structured mentorship.",
-    "years_required": 0
-  },
   "9a95c67f3318779d": {
     "company": "Robinhood",
     "first_seen": "2026-12-15",
@@ -1500,17 +1452,6 @@
     "verified": true,
     "verify_reason": "Immediate start date does not match candidate's January 2027 availability.",
     "years_required": 0
-  },
-  "a7ea298cf4f49744": {
-    "company": "Cummins",
-    "first_seen": "2026-11-18",
-    "location": "Galesburg, MI",
-    "posted_at": "2026-11-18T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Electronic Systems Engineer - Software",
-    "role_category": "platform",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1Ce?s=A"
   },
   "a824d6013f90b427": {
     "company": "Affirm",
@@ -1678,21 +1619,6 @@
     "url": "https://www.learn4good.com/jobs/pomona/california/engineering/5667199572/e/",
     "verified": true,
     "verify_reason": "Entry-level technical role suitable for a recent graduate.",
-    "years_required": 0
-  },
-  "bd534df26c11123d": {
-    "company": "Stripe",
-    "first_seen": "2026-11-18",
-    "fit_score": 3,
-    "location": "Remote - US",
-    "posted_at": "2026-11-18T09:31:48-05:00",
-    "posting_type": "verified_entry",
-    "role": "Technical Solutions Engineer",
-    "role_category": "sales_eng",
-    "source": "Greenhouse:stripe",
-    "url": "https://stripe.com/jobs/search?gh_jid=7917880",
-    "verified": true,
-    "verify_reason": "Early-career supportive technical role providing onboarding and mentorship.",
     "years_required": 0
   },
   "bdaf012782f748ba": {
@@ -2007,6 +1933,21 @@
     "verify_reason": "Entry-level associate role for foundational software development skills.",
     "years_required": 0
   },
+  "dc8c2d22405c6a8c": {
+    "company": "Block",
+    "first_seen": "2026-12-19",
+    "fit_score": 2,
+    "location": "Bay Area, CA, United States of America",
+    "posted_at": "2026-12-18T18:51:21-05:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer, Cloud Infrastructure \u2014 Platform Foundations",
+    "role_category": "swe",
+    "source": "Greenhouse:block",
+    "url": "http://block.xyz/careers/jobs/5514415008?gh_jid=5514415008",
+    "verified": true,
+    "verify_reason": "Requires production cloud infra experience; candidate available Jan 2027.",
+    "years_required": 0
+  },
   "dec15695d3506f97": {
     "company": "Emonics LLC",
     "first_seen": "2026-12-07",
@@ -2050,21 +1991,6 @@
     "url": "https://www.samsara.com/company/careers/roles/8367418?gh_jid=8367418",
     "verified": true,
     "verify_reason": "No experience requirement stated; remote implementation consultant role.",
-    "years_required": 0
-  },
-  "e51b787456e84fbd": {
-    "company": "Samsara",
-    "first_seen": "2026-11-18",
-    "fit_score": 1,
-    "location": "Remote - Mexico",
-    "posted_at": "2026-11-17T14:59:05-05:00",
-    "posting_type": "verified_entry",
-    "role": "Associate Sales Engineer, SE Desk- Mexico",
-    "role_category": "sales_eng",
-    "source": "Greenhouse:samsara",
-    "url": "https://www.samsara.com/company/careers/roles/8353148?gh_jid=8353148",
-    "verified": true,
-    "verify_reason": "Requires residing in Mexico and start date before January 2027.",
     "years_required": 0
   },
   "e5ed43c0311287f4": {
@@ -2204,6 +2130,21 @@
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8476924",
     "verified": true,
     "verify_reason": "No experience requirement stated; timing unspecified for January 2027 start.",
+    "years_required": 0
+  },
+  "f90d355e2d4e08f4": {
+    "company": "USAA",
+    "first_seen": "2026-12-19",
+    "fit_score": 4,
+    "location": "Remote \u2014 US",
+    "posted_at": "2026-12-18T07:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Entry-Level Full-Stack Software Engineer",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://jobgether.com/offer/6b24e17229a150d7357ef3f5-entry-level-full-stack-software-engineer",
+    "verified": true,
+    "verify_reason": "Targeted entry-level position matching bachelor degree background.",
     "years_required": 0
   },
   "fa549eaa7a7cc6f7": {
