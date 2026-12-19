@@ -2234,6 +2234,21 @@
     "verify_reason": "Immediate start posting creates timing mismatch for January 2027 availability.",
     "years_required": 0
   },
+  "fe6019b4a5d39f9a": {
+    "company": "Tech Consulting",
+    "first_seen": "2026-12-19",
+    "fit_score": 4,
+    "location": "Fayetteville, North Carolina",
+    "posted_at": "2026-12-18T23:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Junior Cloud Engineer",
+    "role_category": "platform",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/junior-cloud-engineer-at-tech-consulting-4502580206",
+    "verified": true,
+    "verify_reason": "Entry-level junior cloud role requiring a computer science bachelor's degree.",
+    "years_required": 0
+  },
   "fe818cdad3d5f624": {
     "company": "Vercel",
     "first_seen": "2026-11-19",
