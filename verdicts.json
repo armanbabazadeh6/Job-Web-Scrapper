@@ -1803,17 +1803,6 @@
     "verified": false,
     "years": 6
   },
-  "2d4930de4f1b3cf9": {
-    "cached_at": "2026-09-20",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 5,
-    "reason": "Targets graduates between December 2026 and June 2027, matching candidate perfectly.",
-    "salary": null,
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
-  },
   "2d82c2d514d6df81": {
     "cached_at": "2026-11-03",
     "clearance_required": false,
@@ -3208,6 +3197,17 @@
     "reason": "No experience specified; title suggests mid-level position.",
     "salary": null,
     "seniority": "mid",
+    "verified": true,
+    "years": 0
+  },
+  "4e6766ba31adc8ff": {
+    "cached_at": "2026-12-20",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Requires 0-1 years of experience in Java coding.",
+    "salary": null,
+    "seniority": "new_grad",
     "verified": true,
     "years": 0
   },
@@ -5411,6 +5411,17 @@
     "verified": false,
     "years": 5
   },
+  "847bc73560249961": {
+    "cached_at": "2026-12-20",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
+  },
   "85397feb130fdc61": {
     "cached_at": "2026-10-07",
     "clearance_required": false,
@@ -7369,17 +7380,6 @@
     "verified": true,
     "years": 0
   },
-  "ad33e85937826efc": {
-    "cached_at": "2026-09-20",
-    "clearance_required": true,
-    "entry_level": true,
-    "fit_score": 5,
-    "reason": "Targets 2027 entry-level candidates, matching candidate's graduation timeline perfectly.",
-    "salary": "$64,926-$110,374",
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
-  },
   "ada534a8e4eea927": {
     "cached_at": "2026-11-12",
     "clearance_required": false,
@@ -8194,17 +8194,6 @@
     "verified": true,
     "years": 0
   },
-  "c12d4eb6dec331c0": {
-    "cached_at": "2026-09-20",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 5,
-    "reason": "Targets 2026 graduates, perfect timeline match for January 2027 availability.",
-    "salary": null,
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
-  },
   "c184697981c43010": {
     "cached_at": "2026-11-17",
     "clearance_required": false,
@@ -8673,17 +8662,6 @@
     "entry_level": true,
     "fit_score": 2,
     "reason": "Requires 2+ years of experience in software or data engineering.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 2
-  },
-  "ce759def5a75572e": {
-    "cached_at": "2026-09-20",
-    "clearance_required": true,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Requires 2+ years experience and immediate availability; candidate available January 2027.",
     "salary": null,
     "seniority": "junior",
     "verified": true,

@@ -1,15 +1,4 @@
 {
-  "005cdc89b5b6ff61": {
-    "company": "Hunter Bond",
-    "first_seen": "2026-11-19",
-    "location": "Tampa, Florida",
-    "posted_at": "2026-11-18T17:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "Graduate Software Engineer (Java) - Up to $110,000",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://www.linkedin.com/jobs/view/graduate-software-engineer-java-up-to-%24110-000-at-hunter-bond-4491312841"
-  },
   "00ceb7ffc5c29540": {
     "company": "JPL/NASA",
     "first_seen": "2026-11-20",
@@ -146,21 +135,6 @@
     "verify_reason": "Requires 2 years experience; candidate available starting Jan 2027.",
     "years_required": 2
   },
-  "1286b0759bcd6015": {
-    "company": "Palantir",
-    "first_seen": "2026-11-19",
-    "fit_score": 3,
-    "location": "New York, NY",
-    "posted_at": "2026-11-19T14:22:27.294000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Site Reliability Operations Analyst - Legal",
-    "role_category": "platform",
-    "source": "Lever:palantir",
-    "url": "https://jobs.lever.co/palantir/773bb739-f011-4202-88d7-362a562df0d3",
-    "verified": true,
-    "verify_reason": "No explicit years of experience required in brief description.",
-    "years_required": 0
-  },
   "12ace6422ac46992": {
     "company": "Ramp",
     "first_seen": "2026-12-04",
@@ -217,21 +191,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1HX?s=A"
-  },
-  "17d9a71477a5be2c": {
-    "company": "Ramp",
-    "first_seen": "2026-11-19",
-    "fit_score": 2,
-    "location": "Remote (US)",
-    "posted_at": "2026-11-19T19:09:55.904000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Solutions Consultant, Post Sales, Strategic",
-    "role_category": "sales_eng",
-    "source": "Ashby:ramp",
-    "url": "https://jobs.ashbyhq.com/ramp/be7b0a9e-44b0-4c0f-b947-563c83f5ca10",
-    "verified": true,
-    "verify_reason": "Requires immediate availability; candidate available starting January 2027.",
-    "years_required": 0
   },
   "193a09597b9fb58d": {
     "company": "Drive Capital",
@@ -559,6 +518,21 @@
     "verify_reason": "No experience specified; title suggests mid-level position.",
     "years_required": 0
   },
+  "4e6766ba31adc8ff": {
+    "company": "BeaconFire Inc.",
+    "first_seen": "2026-12-20",
+    "fit_score": 4,
+    "location": "Hopewell, Florida",
+    "posted_at": "2026-12-19T15:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Java Software Engineer L1",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/java-software-engineer-l1-at-beaconfire-inc-4502569354",
+    "verified": true,
+    "verify_reason": "Requires 0-1 years of experience in Java coding.",
+    "years_required": 0
+  },
   "504be0701c6ba670": {
     "company": "Palantir",
     "first_seen": "2026-12-15",
@@ -688,21 +662,6 @@
     "url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113",
     "verified": true,
     "verify_reason": "Requires substantial production Rust and backend experience.",
-    "years_required": 0
-  },
-  "618fbd8d4e695f3c": {
-    "company": "Sierra",
-    "first_seen": "2026-11-19",
-    "fit_score": 3,
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-19T17:24:07.866000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Telephony Field Engineer",
-    "role_category": "swe",
-    "source": "Ashby:sierra",
-    "url": "https://jobs.ashbyhq.com/Sierra/f7d90e1b-0097-4ec2-b577-3b4610bdcc05",
-    "verified": true,
-    "verify_reason": "No explicit years of experience required in description.",
     "years_required": 0
   },
   "61913a30ab84fc3e": {
@@ -1161,36 +1120,6 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1F0?s=A"
   },
-  "8ce3adef6fd845c8": {
-    "company": "Notion",
-    "first_seen": "2026-11-19",
-    "fit_score": 3,
-    "location": "San Francisco, California",
-    "posted_at": "2026-11-19T15:52:34.202000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Collections Infra",
-    "role_category": "swe",
-    "source": "Ashby:notion",
-    "url": "https://jobs.ashbyhq.com/notion/0fb1f7e2-ffe4-433c-a27d-62fa7f1d880f",
-    "verified": true,
-    "verify_reason": "No explicit years of experience required in description.",
-    "years_required": 0
-  },
-  "8eb786f5c20e9da5": {
-    "company": "Purestorage",
-    "first_seen": "2026-11-19",
-    "fit_score": 4,
-    "location": "Chicago, Illinois; Lehi, Utah; Raleigh, North Carolina",
-    "posted_at": "2026-11-19T09:16:00-05:00",
-    "posting_type": "verified_entry",
-    "role": "Associate Systems Engineer",
-    "role_category": "platform",
-    "source": "Greenhouse:purestorage",
-    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8393948",
-    "verified": true,
-    "verify_reason": "Requires 1 to 2 years of experience; entry level role.",
-    "years_required": 1
-  },
   "8f6b69dbbb08b550": {
     "company": "Lyft",
     "first_seen": "2026-12-16",
@@ -1287,21 +1216,6 @@
     "url": "https://jobs.ashbyhq.com/ramp/a28ae194-7b53-40b6-be8d-bd2c63859465",
     "verified": true,
     "verify_reason": "Requires prior financial transformation experience; immediate start timing mismatch.",
-    "years_required": 0
-  },
-  "9788bf475e121a0f": {
-    "company": "Ramp",
-    "first_seen": "2026-11-19",
-    "fit_score": 2,
-    "location": "New York, NY (HQ)",
-    "posted_at": "2026-11-19T18:02:36.287000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Production Engineering, FinOps",
-    "role_category": "swe",
-    "source": "Ashby:ramp",
-    "url": "https://jobs.ashbyhq.com/ramp/da40ed6e-1c32-4284-89f5-2ad0813b8d49",
-    "verified": true,
-    "verify_reason": "Requires immediate availability; candidate available starting January 2027.",
     "years_required": 0
   },
   "9914911241cd251d": {
@@ -1560,21 +1474,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1K4?s=A"
-  },
-  "b5db5632e3202eb9": {
-    "company": "Affirm",
-    "first_seen": "2026-11-19",
-    "fit_score": 3,
-    "location": "Remote UK",
-    "posted_at": "2026-11-19T10:10:50-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer II, Full stack (Open Banking)",
-    "role_category": "swe",
-    "source": "Greenhouse:affirm",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8197543003",
-    "verified": true,
-    "verify_reason": "No explicit years of experience required in description.",
-    "years_required": 0
   },
   "b5eb47d72d2ca6a5": {
     "company": "Reddit",
@@ -1979,36 +1878,6 @@
     "verify_reason": "Mismatched start availability date for December 2026 graduate.",
     "years_required": 0
   },
-  "e2f61f2fdfb0b9d6": {
-    "company": "Sierra",
-    "first_seen": "2026-11-19",
-    "fit_score": 1,
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-19T00:42:22.179000+00:00",
-    "posting_type": "verified_entry",
-    "role": "IT Infrastructure Engineer",
-    "role_category": "platform",
-    "source": "Ashby:sierra",
-    "url": "https://jobs.ashbyhq.com/Sierra/742020b7-5a2a-495d-8ac9-d74d31dc91c6",
-    "verified": true,
-    "verify_reason": "Immediate position mismatch for candidate available starting January 2027.",
-    "years_required": 0
-  },
-  "e41ae58c86e5af73": {
-    "company": "Samsara",
-    "first_seen": "2026-11-19",
-    "fit_score": 3,
-    "location": "Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX",
-    "posted_at": "2026-11-18T20:46:57-05:00",
-    "posting_type": "verified_entry",
-    "role": "Implementation Consultant",
-    "role_category": "consulting",
-    "source": "Greenhouse:samsara",
-    "url": "https://www.samsara.com/company/careers/roles/8367418?gh_jid=8367418",
-    "verified": true,
-    "verify_reason": "No experience requirement stated; remote implementation consultant role.",
-    "years_required": 0
-  },
   "e5ed43c0311287f4": {
     "company": "Honeywell Aerospace",
     "first_seen": "2026-11-20",
@@ -2178,21 +2047,6 @@
     "verify_reason": "Targeted entry-level position matching bachelor degree background.",
     "years_required": 0
   },
-  "fa549eaa7a7cc6f7": {
-    "company": "Supabase",
-    "first_seen": "2026-11-19",
-    "fit_score": 2,
-    "location": "Remote, Global",
-    "posted_at": "2026-11-19T21:07:22.705000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Multigres Deployment Engineer",
-    "role_category": "swe",
-    "source": "Ashby:supabase",
-    "url": "https://jobs.ashbyhq.com/supabase/f035bda1-b5d3-4c5b-8736-b9c335fe1c3b",
-    "verified": true,
-    "verify_reason": "Requires immediate availability; candidate available starting January 2027.",
-    "years_required": 0
-  },
   "fb059bcffdb8f554": {
     "company": "Composio",
     "first_seen": "2026-12-03",
@@ -2247,21 +2101,6 @@
     "url": "https://www.linkedin.com/jobs/view/junior-cloud-engineer-at-tech-consulting-4502580206",
     "verified": true,
     "verify_reason": "Entry-level junior cloud role requiring a computer science bachelor's degree.",
-    "years_required": 0
-  },
-  "fe818cdad3d5f624": {
-    "company": "Vercel",
-    "first_seen": "2026-11-19",
-    "fit_score": 2,
-    "location": "Hybrid - San Francisco",
-    "posted_at": "2026-11-19T15:59:20-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Runtimes ",
-    "role_category": "swe",
-    "source": "Greenhouse:vercel",
-    "url": "https://job-boards.greenhouse.io/vercel/jobs/6150691004",
-    "verified": true,
-    "verify_reason": "Requires immediate availability; candidate available starting January 2027.",
     "years_required": 0
   },
   "ff70372b14bc153e": {
