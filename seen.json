@@ -1,19 +1,4 @@
 {
-  "00ceb7ffc5c29540": {
-    "company": "JPL/NASA",
-    "first_seen": "2026-11-20",
-    "fit_score": 3,
-    "location": "Pasadena, California",
-    "posted_at": "2026-11-20T00:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Engineering Applications Software Engineer Level 1",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://www.jpl.jobs/job/R6266/Engineering-Applications-Software-Engineer-Level-1",
-    "verified": true,
-    "verify_reason": "Requires 1 year experience for Bachelor's degree holders.",
-    "years_required": 1
-  },
   "02385467290d0b9f": {
     "company": "Stripe",
     "first_seen": "2026-11-27",
@@ -149,22 +134,6 @@
     "verified": true,
     "verify_reason": "Requires 2+ years experience; timing mismatch for December 2026 graduate.",
     "years_required": 2
-  },
-  "12d0158113df9083": {
-    "company": "GOGov",
-    "first_seen": "2026-11-20",
-    "fit_score": 4,
-    "location": "Holtsville, New York",
-    "posted_at": "2026-11-20T00:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Junior Software Engineer (Entry Level)",
-    "role_category": "swe",
-    "salary": "$70,000 - $90,000",
-    "source": "JSearch",
-    "url": "https://www.talent.com/view?id=646879321468442213",
-    "verified": true,
-    "verify_reason": "Explicitly considers new graduates for full-stack entry-level role.",
-    "years_required": 0
   },
   "14c782758ff76bde": {
     "company": "Modal",
@@ -347,17 +316,6 @@
     "verified": true,
     "verify_reason": "No experience stated; timing mismatch for December 2026 graduate.",
     "years_required": 0
-  },
-  "316d4debf1d096be": {
-    "company": "OPOWER",
-    "first_seen": "2026-11-20",
-    "location": "Nashville, TN",
-    "posted_at": "2026-11-20T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Software Engineer, Oracle Cloud Infrastructure (OCI)",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1EQ?s=A"
   },
   "330a50cd6c1dfc61": {
     "company": "Cisco",
@@ -588,21 +546,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1XG?s=A"
-  },
-  "52da92db6dfc241d": {
-    "company": "Airbnb",
-    "first_seen": "2026-11-20",
-    "fit_score": 2,
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-19T19:56:13-05:00",
-    "posting_type": "verified_entry",
-    "role": "Product Manager, AI Trip Planning",
-    "role_category": "product",
-    "source": "Greenhouse:airbnb",
-    "url": "https://careers.airbnb.com/positions/8231431?gh_jid=8231431",
-    "verified": true,
-    "verify_reason": "No experience requirement stated; product management scope requires immediate availability.",
-    "years_required": 0
   },
   "5858825906151ffb": {
     "company": "n8n",
@@ -885,21 +828,6 @@
     "verify_reason": "Requires 2+ years of professional software engineering experience.",
     "years_required": 2
   },
-  "74c463c9251bba8c": {
-    "company": "Ramp",
-    "first_seen": "2026-11-20",
-    "fit_score": 3,
-    "location": "New York, NY (HQ)",
-    "posted_at": "2026-11-19T18:02:36.287000+00:00",
-    "posting_type": "verified_entry",
-    "role": "FinOps Specialist, Production Engineering",
-    "role_category": "platform",
-    "source": "Ashby:ramp",
-    "url": "https://jobs.ashbyhq.com/ramp/da40ed6e-1c32-4284-89f5-2ad0813b8d49",
-    "verified": true,
-    "verify_reason": "No minimum years required stated; standard full-time role.",
-    "years_required": 0
-  },
   "7760540d83fb3d14": {
     "company": "ByteDance",
     "first_seen": "2026-12-01",
@@ -1108,17 +1036,6 @@
     "verified": true,
     "verify_reason": "No experience required, but distant start date creates timing mismatch.",
     "years_required": 0
-  },
-  "8c53971f0cf18a09": {
-    "company": "NVIDIA",
-    "first_seen": "2026-11-20",
-    "location": "Santa Clara, CA",
-    "posted_at": "2026-11-20T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Software Engineer, DL Kernel Libraries",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1F0?s=A"
   },
   "8f6b69dbbb08b550": {
     "company": "Lyft",
@@ -1550,6 +1467,21 @@
     "verify_reason": "2027 entry-level program matches candidate's January 2027 start availability.",
     "years_required": 0
   },
+  "be66732878c2f286": {
+    "company": "Epic",
+    "first_seen": "2026-12-21",
+    "fit_score": 5,
+    "location": "Harrisburg, Pennsylvania",
+    "posted_at": "2026-12-20T15:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Entry-Level Software Developer",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/entry-level-software-developer-at-epic-4470027807",
+    "verified": true,
+    "verify_reason": "Entry-level software developer position suitable for upcoming CS graduates.",
+    "years_required": 0
+  },
   "bfe2546cf60aede0": {
     "company": "Affirm",
     "first_seen": "2026-12-02",
@@ -1709,17 +1641,6 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1PV?s=A"
   },
-  "d2ffde43f901f7eb": {
-    "company": "Monmouth University",
-    "first_seen": "2026-11-20",
-    "location": "New Jersey",
-    "posted_at": "2026-11-20T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad Software Engineer - Hybrid/Remote, Mentorship",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://www.jobleads.com/us/job/new-grad-software-engineer-hybrid-remote-mentorship--new-jersey--ec88222149d1fdcb5ea8afc3f199186e6"
-  },
   "d4c9e73db627d0bd": {
     "company": "Datadog",
     "first_seen": "2026-11-23",
@@ -1877,28 +1798,6 @@
     "verified": true,
     "verify_reason": "Mismatched start availability date for December 2026 graduate.",
     "years_required": 0
-  },
-  "e5ed43c0311287f4": {
-    "company": "Honeywell Aerospace",
-    "first_seen": "2026-11-20",
-    "location": "Remote",
-    "posted_at": "2026-11-20T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Software Engineer \ud83c\uddfa\ud83c\uddf8",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1Ef?s=A"
-  },
-  "e65aa3735a1bc44b": {
-    "company": "Honeywell Aerospace",
-    "first_seen": "2026-11-20",
-    "location": "Remote",
-    "posted_at": "2026-11-20T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Software Engineering \ud83d\udec2",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1Ee?s=A"
   },
   "e6713cc0ca3df67e": {
     "company": "WASEYABEK DEVELOPMENT COMPANY LLC",

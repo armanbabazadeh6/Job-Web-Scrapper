@@ -1044,17 +1044,6 @@
     "verified": false,
     "years": null
   },
-  "1ab309bce7a46f34": {
-    "cached_at": "2026-09-21",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 4+ years building and operating production systems.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 4
-  },
   "1ab5c59927774d19": {
     "cached_at": "2026-11-10",
     "clearance_required": false,
@@ -1627,17 +1616,6 @@
     "verified": true,
     "years": 2
   },
-  "29cbe26e585a90fd": {
-    "cached_at": "2026-09-21",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 2,
-    "reason": "Demands substantial hands-on networking development experience.",
-    "salary": null,
-    "seniority": "senior",
-    "verified": true,
-    "years": 5
-  },
   "2a349a6f395d2c75": {
     "cached_at": "2026-11-23",
     "clearance_required": true,
@@ -2034,17 +2012,6 @@
     "verified": false,
     "years": null
   },
-  "34491582466e22e4": {
-    "cached_at": "2026-09-21",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 2,
-    "reason": "Requires substantial Linux kernel development experience.",
-    "salary": null,
-    "seniority": "senior",
-    "verified": true,
-    "years": 5
-  },
   "348d2be70483d626": {
     "cached_at": "2026-10-08",
     "clearance_required": false,
@@ -2111,17 +2078,6 @@
     "verified": false,
     "years": null
   },
-  "36983b33b8cf4c4f": {
-    "cached_at": "2026-09-21",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 5,
-    "reason": "Explicitly targets graduates completing degrees by start date.",
-    "salary": null,
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
-  },
   "37372312a0771641": {
     "cached_at": "2026-10-15",
     "clearance_required": false,
@@ -2176,17 +2132,6 @@
     "seniority": "junior",
     "verified": true,
     "years": 2
-  },
-  "38034139dbf6a66c": {
-    "cached_at": "2026-09-21",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 10
   },
   "38060c8a4184be9a": {
     "cached_at": "2026-11-30",
@@ -4333,17 +4278,6 @@
     "verified": true,
     "years": 0
   },
-  "6ad86cfb12852c51": {
-    "cached_at": "2026-09-21",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 5
-  },
   "6aeb3bb3b7de0085": {
     "cached_at": "2026-10-22",
     "clearance_required": false,
@@ -4453,17 +4387,6 @@
     "seniority": "mid",
     "verified": true,
     "years": 3
-  },
-  "6c8bdadd143ded72": {
-    "cached_at": "2026-09-21",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 5
   },
   "6d0812d97b538d9f": {
     "cached_at": "2026-11-17",
@@ -5642,17 +5565,6 @@
     "verified": false,
     "years": 5
   },
-  "88495d9bc1a09738": {
-    "cached_at": "2026-09-21",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 3+ years of professional software engineering experience.",
-    "salary": "$160k-$220k",
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
-  },
   "887ba45eb412df06": {
     "cached_at": "2026-10-26",
     "clearance_required": false,
@@ -5884,17 +5796,6 @@
     "verified": true,
     "years": 0
   },
-  "8dc4bf4f13377f7a": {
-    "cached_at": "2026-09-21",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 2,
-    "reason": "Requires substantial hands-on systems experience, exceeding new graduate level.",
-    "salary": null,
-    "seniority": "senior",
-    "verified": true,
-    "years": 5
-  },
   "8e27c4772c0d3d7b": {
     "cached_at": "2026-11-10",
     "clearance_required": true,
@@ -5993,17 +5894,6 @@
     "seniority": "mid",
     "verified": true,
     "years": 3
-  },
-  "9072134e916bd2bb": {
-    "cached_at": "2026-09-21",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 5
   },
   "90b9c05be0fc5aa4": {
     "cached_at": "2026-12-16",
@@ -6400,17 +6290,6 @@
     "seniority": "junior",
     "verified": true,
     "years": 0
-  },
-  "98a50309d9a97adf": {
-    "cached_at": "2026-09-21",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 2,
-    "reason": "Requires 2+ years experience; timeline mismatch for January 2027 graduate.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 2
   },
   "98ca16c7ff907eed": {
     "cached_at": "2026-11-06",
@@ -7082,17 +6961,6 @@
     "seniority": "new_grad",
     "verified": true,
     "years": 0
-  },
-  "a73cc8b45549deaa": {
-    "cached_at": "2026-09-21",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 3,
-    "reason": "Product engineering role, but expects industry experience building software.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
   },
   "a7867a297546fb8c": {
     "cached_at": "2026-11-10",
@@ -8117,16 +7985,16 @@
     "verified": true,
     "years": 0
   },
-  "bed7f8a2ac7c8c31": {
-    "cached_at": "2026-09-21",
+  "be66732878c2f286": {
+    "cached_at": "2026-12-21",
     "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
+    "entry_level": true,
+    "fit_score": 5,
+    "reason": "Entry-level software developer position suitable for upcoming CS graduates.",
     "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 5
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
   },
   "bf3928cb571c655d": {
     "cached_at": "2026-11-13",
@@ -8149,17 +8017,6 @@
     "seniority": "junior",
     "verified": true,
     "years": 0
-  },
-  "bfea8bc25236612d": {
-    "cached_at": "2026-09-21",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 4+ years in technical roles.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 4
   },
   "bfee8e0f180ebb9a": {
     "cached_at": "2026-09-25",
