@@ -1253,6 +1253,17 @@
     "verified": true,
     "years": 0
   },
+  "1fc4e8be1cf80f0a": {
+    "cached_at": "2026-12-21",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 2,
+    "reason": "Requires 3 years of experience.",
+    "salary": "$163,600.00 - 245,400.00 USD Annual",
+    "seniority": "mid",
+    "verified": true,
+    "years": 3
+  },
   "201de5db3786e33b": {
     "cached_at": "2026-11-06",
     "clearance_required": false,
@@ -8403,6 +8414,17 @@
     "verified": true,
     "years": 3
   },
+  "c8d59b8ccfecd6b0": {
+    "cached_at": "2026-12-21",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
+  },
   "c916ef691f84e8dd": {
     "cached_at": "2026-11-28",
     "clearance_required": false,
@@ -9953,6 +9975,17 @@
     "seniority": "junior",
     "verified": true,
     "years": 0
+  },
+  "eedfe3eae648c046": {
+    "cached_at": "2026-12-21",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 10 or more years of relevant experience.",
+    "salary": null,
+    "seniority": "senior",
+    "verified": true,
+    "years": 10
   },
   "ef0cdfd1ad5348ff": {
     "cached_at": "2026-11-17",

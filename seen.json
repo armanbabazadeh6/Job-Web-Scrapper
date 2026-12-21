@@ -761,6 +761,17 @@
     "verify_reason": "Explicitly targets fresh graduates and entry-level software engineers.",
     "years_required": 0
   },
+  "6c957bcc06005590": {
+    "company": "ION Group",
+    "first_seen": "2026-12-21",
+    "location": "Uniondale, NY",
+    "posted_at": "2026-12-21T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad 2027: Software Developer, Leadership Development Program",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/26G?s=A"
+  },
   "6ca196c9363491b2": {
     "company": "Secureframe",
     "first_seen": "2026-11-21",
@@ -1670,6 +1681,17 @@
     "verified": true,
     "verify_reason": "Entry-level embedded software position requiring no prior experience.",
     "years_required": 0
+  },
+  "d72da72b8883ad4d": {
+    "company": "ION Group",
+    "first_seen": "2026-12-21",
+    "location": "Uniondale, NY",
+    "posted_at": "2026-12-21T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad 2027: Product Management Quantitative Analyst, Leadership Development Program",
+    "role_category": "product",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/26H?s=A"
   },
   "d735f4eb85926728": {
     "company": "Rescale",
