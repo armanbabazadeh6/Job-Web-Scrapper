@@ -332,6 +332,22 @@
     "verify_reason": "Targets upcoming graduates requiring 0 years of work experience.",
     "years_required": 0
   },
+  "373c5934e3629efa": {
+    "company": "US LBM",
+    "first_seen": "2026-12-22",
+    "fit_score": 3,
+    "location": "Boston, Massachusetts",
+    "posted_at": "2026-12-21T18:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "US LBM Software Engineer - Application Development",
+    "role_category": "swe",
+    "salary": "$135,000 to $175,000",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/us-lbm-software-engineer-application-development-at-us-lbm-4504062275",
+    "verified": true,
+    "verify_reason": "Requires 2-3 years experience, which exceeds zero experience.",
+    "years_required": 2
+  },
   "37fdfe64fd1f5625": {
     "company": "Stripe",
     "first_seen": "2026-11-27",
@@ -430,21 +446,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1S7?s=A"
-  },
-  "47aa32f97558294e": {
-    "company": "US Bank",
-    "first_seen": "2026-11-21",
-    "fit_score": 1,
-    "location": "Irving, Texas",
-    "posted_at": "2026-11-20T06:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer 1 - Full-stack, Generative AI, Cloud",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://www.ziprecruiter.com/c/us-bank/Job/Software-Engineer-1-Full-stack,-Generative-AI,-Cloud/-in-Irving,TX?jid=b96c1ee58cddbada",
-    "verified": true,
-    "verify_reason": "Requires 2-3 years experience and has start timing mismatch.",
-    "years_required": 2
   },
   "49d24d98b7e8e384": {
     "company": "Supabase",
@@ -771,17 +772,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/26G?s=A"
-  },
-  "6ca196c9363491b2": {
-    "company": "Secureframe",
-    "first_seen": "2026-11-21",
-    "location": "New York, NY",
-    "posted_at": "2026-11-21T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1Gh?s=A"
   },
   "6cdbbd39aedb7761": {
     "company": "Bank of Montreal",
@@ -1992,21 +1982,6 @@
     "url": "https://jobs.dropbox.com/listing/8411560?gh_jid=8411560",
     "verified": true,
     "verify_reason": "No experience requirement stated, but requires technical object storage skills.",
-    "years_required": 0
-  },
-  "fc83bbc0d6f858c7": {
-    "company": "Affirm",
-    "first_seen": "2026-11-21",
-    "fit_score": 1,
-    "location": "Remote US",
-    "posted_at": "2026-11-20T20:09:09-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer I, Backend (Streaming Infra)",
-    "role_category": "swe",
-    "source": "Greenhouse:affirm",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
-    "verified": true,
-    "verify_reason": "Immediate start posting creates timing mismatch for January 2027 availability.",
     "years_required": 0
   },
   "fe6019b4a5d39f9a": {

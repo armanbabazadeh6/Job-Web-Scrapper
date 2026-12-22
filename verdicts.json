@@ -2045,6 +2045,17 @@
     "verified": false,
     "years": null
   },
+  "373c5934e3629efa": {
+    "cached_at": "2026-12-22",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 3,
+    "reason": "Requires 2-3 years experience, which exceeds zero experience.",
+    "salary": "$135,000 to $175,000",
+    "seniority": "junior",
+    "verified": true,
+    "years": 2
+  },
   "37525921d8e80456": {
     "cached_at": "2026-09-25",
     "clearance_required": false,
