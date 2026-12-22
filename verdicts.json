@@ -10,17 +10,6 @@
     "verified": false,
     "years": null
   },
-  "002a21e3b5474308": {
-    "cached_at": "2026-09-22",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 4
-  },
   "003da21a6673cd7b": {
     "cached_at": "2026-12-15",
     "clearance_required": false,
@@ -120,17 +109,6 @@
     "verified": false,
     "years": 5
   },
-  "03a9b5364298ac54": {
-    "cached_at": "2026-09-22",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 5
-  },
   "03c42719a5c3e9a2": {
     "cached_at": "2026-09-26",
     "clearance_required": false,
@@ -141,17 +119,6 @@
     "seniority": "junior",
     "verified": true,
     "years": 0
-  },
-  "03d2358eaaefddc2": {
-    "cached_at": "2026-09-22",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 6
   },
   "03e234fc5a728eea": {
     "cached_at": "2026-09-30",
@@ -282,17 +249,6 @@
     "reason": "Early-career entry-level software engineering role with no experience required.",
     "salary": null,
     "seniority": "new_grad",
-    "verified": true,
-    "years": 0
-  },
-  "083d8837b6925cd4": {
-    "cached_at": "2026-09-22",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 3,
-    "reason": "Entry-level role, but unavailable until January 2027 graduate timeline.",
-    "salary": null,
-    "seniority": "junior",
     "verified": true,
     "years": 0
   },
@@ -537,17 +493,6 @@
     "seniority": null,
     "verified": false,
     "years": 5
-  },
-  "0f9ff574bb27b4f1": {
-    "cached_at": "2026-09-22",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 5,
-    "reason": "Directly targets Dec 2026 graduates for 2027 full-time program.",
-    "salary": null,
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
   },
   "0fcda393976d9abf": {
     "cached_at": "2026-10-21",
@@ -1099,17 +1044,6 @@
     "verified": false,
     "years": null
   },
-  "1b8c6d9d069c0295": {
-    "cached_at": "2026-09-22",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Candidate graduates December 2026; job is for immediate or near-term hire.",
-    "salary": null,
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
-  },
   "1b9301e8f97d27e1": {
     "cached_at": "2026-10-13",
     "clearance_required": false,
@@ -1197,6 +1131,17 @@
     "seniority": "junior",
     "verified": true,
     "years": 2
+  },
+  "1ec0b513fff974a0": {
+    "cached_at": "2026-12-22",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 5
   },
   "1ec2c5d96cab678e": {
     "cached_at": "2026-12-03",
@@ -2859,17 +2804,6 @@
     "verified": true,
     "years": 0
   },
-  "474b54b67daec05c": {
-    "cached_at": "2026-09-22",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 5,
-    "reason": "Accepts bachelor's with 0 years experience, perfect match.",
-    "salary": null,
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
-  },
   "47aa32f97558294e": {
     "cached_at": "2026-11-21",
     "clearance_required": false,
@@ -2883,6 +2817,17 @@
   },
   "47b8b6933edbc3d7": {
     "cached_at": "2026-12-10",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 4
+  },
+  "480ea9e32b77f64e": {
+    "cached_at": "2026-12-22",
     "clearance_required": false,
     "entry_level": false,
     "fit_score": null,
@@ -4266,17 +4211,6 @@
     "seniority": null,
     "verified": false,
     "years": null
-  },
-  "6ac836f3ec48f333": {
-    "cached_at": "2026-09-22",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 4
   },
   "6acd543390b63c80": {
     "cached_at": "2026-12-07",
@@ -6181,17 +6115,6 @@
     "verified": false,
     "years": null
   },
-  "961321b7c5d18289": {
-    "cached_at": "2026-09-22",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 2,
-    "reason": "Requires two years embedded experience; availability timing mismatch.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 2
-  },
   "96349ca6b9dd5e0b": {
     "cached_at": "2026-11-10",
     "clearance_required": false,
@@ -6213,17 +6136,6 @@
     "seniority": "junior",
     "verified": true,
     "years": 0
-  },
-  "9724ddc1ebd24475": {
-    "cached_at": "2026-09-22",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 3+ years experience, mismatching new graduate status.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
   },
   "975fa8b30bd4c4b5": {
     "cached_at": "2026-12-09",
@@ -7446,17 +7358,6 @@
     "verified": true,
     "years": 2
   },
-  "b29f249e39124ac7": {
-    "cached_at": "2026-09-22",
-    "clearance_required": true,
-    "entry_level": true,
-    "fit_score": 2,
-    "reason": "Requires TS/SCI clearance eligibility; available start date mismatch.",
-    "salary": null,
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
-  },
   "b32be1ca89d95cc2": {
     "cached_at": "2026-11-04",
     "clearance_required": false,
@@ -7808,17 +7709,6 @@
     "seniority": "mid",
     "verified": true,
     "years": 3
-  },
-  "bb0fcc14244365c4": {
-    "cached_at": "2026-09-22",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 2,
-    "reason": "Requires specialized safeguards experience; not structured as a new grad role.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 0
   },
   "bb233b1e2e98d351": {
     "cached_at": "2026-10-13",
@@ -8799,17 +8689,6 @@
     "verified": true,
     "years": 0
   },
-  "d340349d44287535": {
-    "cached_at": "2026-09-22",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 4
-  },
   "d3546626d9ac2708": {
     "cached_at": "2026-11-06",
     "clearance_required": false,
@@ -9305,17 +9184,6 @@
     "verified": false,
     "years": 7
   },
-  "de1af7a558001c14": {
-    "cached_at": "2026-09-22",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Product Manager role requiring significant industry experience.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
-  },
   "dec15695d3506f97": {
     "cached_at": "2026-12-07",
     "clearance_required": false,
@@ -9326,6 +9194,17 @@
     "seniority": "junior",
     "verified": true,
     "years": 0
+  },
+  "dede2cb005782e67": {
+    "cached_at": "2026-12-22",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 6
   },
   "df0da3392df89515": {
     "cached_at": "2026-10-29",
@@ -9755,17 +9634,6 @@
     "seniority": "mid",
     "verified": true,
     "years": 0
-  },
-  "e7d86d48c60d2fb8": {
-    "cached_at": "2026-09-22",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 6
   },
   "e7e1495804cdb8db": {
     "cached_at": "2026-11-10",
