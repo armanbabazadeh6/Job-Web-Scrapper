@@ -1841,6 +1841,17 @@
     "verify_reason": "Requires 2+ years experience; timing mismatch for January 2027 availability.",
     "years_required": 2
   },
+  "f01353f59ef3a02a": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-22",
+    "location": "Santa Clara, CA",
+    "posted_at": "2026-12-22T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad 2027: System Software Engineer",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/27q?s=A"
+  },
   "f2bfb3b42be80c29": {
     "company": "DoorDash",
     "first_seen": "2026-12-19",
