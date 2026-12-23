@@ -1682,17 +1682,6 @@
     "verified": false,
     "years": 5
   },
-  "2b631bec13a13225": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 3+ years of experience with PostgreSQL.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
-  },
   "2c5768b49d094a84": {
     "cached_at": "2026-09-24",
     "clearance_required": false,
@@ -1756,17 +1745,6 @@
     "reason": "Requires ASAP start, mismatch for January 2027 availability.",
     "salary": "$70k-$80k",
     "seniority": "junior",
-    "verified": true,
-    "years": 0
-  },
-  "2ea6cf6ccaef105b": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "No experience stated, but availability timing mismatch for Jan 2027.",
-    "salary": null,
-    "seniority": "mid",
     "verified": true,
     "years": 0
   },
@@ -1846,17 +1824,6 @@
     "seniority": null,
     "verified": false,
     "years": null
-  },
-  "303aadc97c09b332": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 3,
-    "reason": "Full-time software engineering role in insurance.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
   },
   "309e6f59dfd6ac2f": {
     "cached_at": "2026-09-28",
@@ -2066,17 +2033,6 @@
     "seniority": null,
     "verified": false,
     "years": null
-  },
-  "377bf3d5fcd7dd4c": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 3,
-    "reason": "No experience requirement specified, but description cuts off early.",
-    "salary": null,
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
   },
   "3786e14670de2c79": {
     "cached_at": "2026-11-17",
@@ -2551,17 +2507,6 @@
     "verified": false,
     "years": null
   },
-  "41f978388de54d1a": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 3,
-    "reason": "Full-time software engineering role in financial services.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
-  },
   "4225952721d02232": {
     "cached_at": "2026-10-06",
     "clearance_required": false,
@@ -2958,6 +2903,17 @@
     "verified": true,
     "years": 0
   },
+  "4b30720df9730ae4": {
+    "cached_at": "2026-12-23",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 8
+  },
   "4b32457be1c216a6": {
     "cached_at": "2026-10-27",
     "clearance_required": false,
@@ -3255,17 +3211,6 @@
     "verified": true,
     "years": 0
   },
-  "52154c91deb65b18": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 2,
-    "reason": "No experience required, but timing mismatch for January 2027 availability.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 0
-  },
   "5228175d08ecd4f8": {
     "cached_at": "2026-12-10",
     "clearance_required": false,
@@ -3276,17 +3221,6 @@
     "seniority": null,
     "verified": false,
     "years": 10
-  },
-  "523be5f96bba1343": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Training program, not a direct job; starts before candidate's availability.",
-    "salary": "$90k-$154k",
-    "seniority": "junior",
-    "verified": true,
-    "years": 0
   },
   "523cec2972a83c7a": {
     "cached_at": "2026-12-17",
@@ -3386,17 +3320,6 @@
     "seniority": "junior",
     "verified": true,
     "years": 0
-  },
-  "54bf1f953415bc10": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 3,
-    "reason": "Full-time software engineering role in travel and hospitality.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
   },
   "5522764afd8ae93f": {
     "cached_at": "2026-10-16",
@@ -3926,17 +3849,6 @@
     "verified": false,
     "years": 5
   },
-  "642483841e11fec2": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 3,
-    "reason": "Full-time software engineering role on retail AI agents.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
-  },
   "64a52a7553f2fe90": {
     "cached_at": "2026-10-22",
     "clearance_required": false,
@@ -4321,17 +4233,6 @@
     "seniority": null,
     "verified": false,
     "years": null
-  },
-  "6c5fe9ad99107f9b": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires prior experience building enterprise products; starts before candidate's availability.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 0
   },
   "6c71ab7f54444175": {
     "cached_at": "2026-10-21",
@@ -4727,17 +4628,6 @@
     "salary": null,
     "seniority": "senior",
     "verified": true,
-    "years": 5
-  },
-  "788e72a0c8497d3a": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
     "years": 5
   },
   "78afcb0e2e690462": {
@@ -6808,17 +6698,6 @@
     "verified": false,
     "years": 5
   },
-  "a58c0989f9dca009": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 2,
-    "reason": "No experience required, but timing mismatch for January 2027 availability.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 0
-  },
   "a5e3f51d79724a2a": {
     "cached_at": "2026-11-06",
     "clearance_required": false,
@@ -7005,17 +6884,6 @@
     "seniority": "new_grad",
     "verified": true,
     "years": 0
-  },
-  "aa47dbb2fe5ff79a": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 5+ years of product management experience.",
-    "salary": null,
-    "seniority": "senior",
-    "verified": true,
-    "years": 5
   },
   "aa8169e8c1da3c4b": {
     "cached_at": "2026-11-25",
@@ -7248,6 +7116,17 @@
     "verified": false,
     "years": null
   },
+  "aeee0b2f3de4af31": {
+    "cached_at": "2026-12-23",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 5
+  },
   "aef7e3c7f73d7544": {
     "cached_at": "2026-10-26",
     "clearance_required": false,
@@ -7379,17 +7258,6 @@
     "seniority": "new_grad",
     "verified": true,
     "years": 0
-  },
-  "b33e31822550ac09": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 5
   },
   "b34b78d117f21a57": {
     "cached_at": "2026-12-05",
@@ -7709,17 +7577,6 @@
     "seniority": "new_grad",
     "verified": true,
     "years": 0
-  },
-  "ba8a76e4bbbdc2f4": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 3,
-    "reason": "Full-time role building AI agents, experience level implied.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
   },
   "bb233b1e2e98d351": {
     "cached_at": "2026-10-13",
@@ -8480,17 +8337,6 @@
     "verified": false,
     "years": null
   },
-  "cef20504e47a8ccf": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 2,
-    "reason": "No experience required, but timing mismatch for January 2027 availability.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 0
-  },
   "cf3cab0ade13b49a": {
     "cached_at": "2026-10-29",
     "clearance_required": false,
@@ -8997,17 +8843,6 @@
     "verified": true,
     "years": 0
   },
-  "da33dd4aa87c6dac": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 2,
-    "reason": "Experience requirement not explicitly stated as entry-level.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
-  },
   "da9235daad8b4b86": {
     "cached_at": "2026-10-27",
     "clearance_required": false,
@@ -9040,17 +8875,6 @@
     "seniority": "mid",
     "verified": true,
     "years": 0
-  },
-  "dad55e7cc07ee794": {
-    "cached_at": "2026-09-23",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 3,
-    "reason": "Requires full stack software development skills.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
   },
   "db774f996259337d": {
     "cached_at": "2026-12-18",

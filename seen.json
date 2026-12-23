@@ -64,17 +64,6 @@
     "verify_reason": "Requires at least 1-3 years of prior work experience.",
     "years_required": 1
   },
-  "0ac6c4d11448abfb": {
-    "company": "Palantir",
-    "first_seen": "2026-11-22",
-    "location": "New York, New York",
-    "posted_at": "2026-11-21T15:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "Software Engineer, New Grad - Query Engines at Palantir",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://www.thebriefed.co/job/software-engineer-new-grad-query-engines-at-palantir-palantir-239e2996"
-  },
   "0e7bf3c5b4d23b98": {
     "company": "Elastic",
     "first_seen": "2026-11-30",
@@ -269,23 +258,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1GL?s=A"
-  },
-  "2ad6f22efb03bb76": {
-    "clearance_required": true,
-    "company": "BAE Systems",
-    "first_seen": "2026-11-22",
-    "fit_score": 1,
-    "location": "Annapolis Junction, Maryland",
-    "posted_at": "2026-11-21T23:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Java Software Engineer",
-    "role_category": "swe",
-    "salary": "$149603 - $254317",
-    "source": "JSearch",
-    "url": "https://jobs.baesystems.com/global/en/job/131126BR/Java-Software-Engineer",
-    "verified": true,
-    "verify_reason": "Requires active TS/SCI clearance with polygraph and immediate availability.",
-    "years_required": 0
   },
   "2f365629894172f1": {
     "company": "Minutehouse",
@@ -1407,6 +1379,17 @@
     "verified": true,
     "verify_reason": "Requires Master's degree and 2 years of experience.",
     "years_required": 2
+  },
+  "b71fdd7c1b272fac": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-23",
+    "location": "Santa Clara, CA",
+    "posted_at": "2026-12-23T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad 2027: Software Engineer, Full Stack",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/27W?s=A"
   },
   "b9fb0be7d88656c6": {
     "company": "Purestorage",
