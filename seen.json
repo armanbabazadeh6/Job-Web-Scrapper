@@ -1436,6 +1436,22 @@
     "verify_reason": "Software Engineer II role with no explicit minimum experience listed.",
     "years_required": 0
   },
+  "bdede5d1de1b1962": {
+    "company": "Chime",
+    "first_seen": "2026-12-23",
+    "fit_score": 4,
+    "location": "San Francisco, CA, USA",
+    "posted_at": "2026-12-22T22:25:53-05:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer, Membership Experience",
+    "role_category": "swe",
+    "salary": "$133,000-$184,000 USD",
+    "source": "Greenhouse:chime",
+    "url": "https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002",
+    "verified": true,
+    "verify_reason": "Requires 2+ years production experience, full-time role.",
+    "years_required": 2
+  },
   "be3b5677039df0e2": {
     "company": "IBM",
     "first_seen": "2026-11-23",
