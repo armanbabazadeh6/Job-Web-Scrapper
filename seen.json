@@ -1010,6 +1010,17 @@
     "verify_reason": "No experience required, but distant start date creates timing mismatch.",
     "years_required": 0
   },
+  "8ef97038c5ba25bb": {
+    "company": "Databricks",
+    "first_seen": "2026-12-23",
+    "location": "New York City, New York; San Francisco, California",
+    "posted_at": "2026-12-23T13:42:43-05:00",
+    "posting_type": "new_grad",
+    "role": "AI FDE (Forward Deployed Engineer), Master\u2019s/PhD New Grad (2027)",
+    "role_category": "swe",
+    "source": "Greenhouse:databricks",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002"
+  },
   "8f6b69dbbb08b550": {
     "company": "Lyft",
     "first_seen": "2026-12-16",
@@ -1230,6 +1241,17 @@
     "verified": true,
     "verify_reason": "No minimum years of experience stated in description.",
     "years_required": 0
+  },
+  "9fbbae1136e51996": {
+    "company": "Databricks",
+    "first_seen": "2026-12-23",
+    "location": "San Francisco, CANew York, NY",
+    "posted_at": "2026-12-23T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad: AI Forward Deployed Engineer",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/28l?s=A"
   },
   "a47ad1a01b8e6439": {
     "company": "SpruceID",
