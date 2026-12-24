@@ -48,22 +48,6 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1VB?s=A"
   },
-  "09773761a65412b5": {
-    "company": "Stripe",
-    "first_seen": "2026-11-23",
-    "fit_score": 2,
-    "location": "South San Francisco, CA",
-    "posted_at": "2026-11-23T13:10:34-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Core Technology",
-    "role_category": "swe",
-    "salary": "$165,131 - $235,200/yr",
-    "source": "Greenhouse:stripe",
-    "url": "https://stripe.com/jobs/search?gh_jid=8411988",
-    "verified": true,
-    "verify_reason": "Requires at least 1-3 years of prior work experience.",
-    "years_required": 1
-  },
   "0e7bf3c5b4d23b98": {
     "company": "Elastic",
     "first_seen": "2026-11-30",
@@ -123,21 +107,6 @@
     "verified": true,
     "verify_reason": "Requires 2+ years experience; timing mismatch for December 2026 graduate.",
     "years_required": 2
-  },
-  "14c782758ff76bde": {
-    "company": "Modal",
-    "first_seen": "2026-11-23",
-    "fit_score": 3,
-    "location": "New York",
-    "posted_at": "2026-11-23T18:52:17.588000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Security Field Engineer",
-    "role_category": "swe",
-    "source": "Ashby:modal",
-    "url": "https://jobs.ashbyhq.com/modal/3c5c84c6-141d-44d2-8f33-8eaaf067c774",
-    "verified": true,
-    "verify_reason": "Requires prior security engineering and enterprise sales experience.",
-    "years_required": 0
   },
   "16806e58304b9698": {
     "company": "Shield AI",
@@ -232,32 +201,20 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1VE?s=A"
   },
-  "2a349a6f395d2c75": {
-    "clearance_required": true,
-    "company": "Boeing",
-    "first_seen": "2026-11-23",
+  "2976089d37a90b3c": {
+    "company": "Kiewit",
+    "first_seen": "2026-12-24",
     "fit_score": 3,
-    "location": "Berkeley, California",
-    "posted_at": "2026-11-22T03:00:00+00:00",
+    "location": "Aiken, South Carolina",
+    "posted_at": "2026-12-23T18:00:00+00:00",
     "posting_type": "verified_entry",
-    "role": "Embedded Software Engineer - Entry-Level | Berkeley, CA, USA",
+    "role": "Field Engineer - Kiewit Nuclear Solutions",
     "role_category": "swe",
     "source": "JSearch",
-    "url": "https://www.efinancialcareers.com/jobs-United_States-CA-Berkeley-Embedded_Software_Engineer_-_Entry-Level.id25022659",
+    "url": "https://www.linkedin.com/jobs/view/field-engineer-kiewit-nuclear-solutions-at-kiewit-4504911709",
     "verified": true,
-    "verify_reason": "Requires 1+ year experience and Secret clearance eligibility.",
-    "years_required": 1
-  },
-  "2ac2e16ebaf379a8": {
-    "company": "Northrop Grumman",
-    "first_seen": "2026-11-23",
-    "location": "Colorado Springs, CO",
-    "posted_at": "2026-11-23T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Associate Software Engineer / Software Engineer \ud83c\uddfa\ud83c\uddf8",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1GL?s=A"
+    "verify_reason": "Entry-level engineering role suitable for new grads; start date unspecified.",
+    "years_required": 0
   },
   "2f365629894172f1": {
     "company": "Minutehouse",
@@ -477,6 +434,21 @@
     "url": "https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c",
     "verified": true,
     "verify_reason": "No minimum years of experience required.",
+    "years_required": 0
+  },
+  "51220d4de2340233": {
+    "company": "Cisco",
+    "first_seen": "2026-12-24",
+    "fit_score": 1,
+    "location": "Durham, North Carolina",
+    "posted_at": "2026-12-23T17:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Associate Solutions Engineer (Full Time) \u2013 United States",
+    "role_category": "sales_eng",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/associate-solutions-engineer-full-time-%E2%80%93-united-states-at-cisco-4505983289",
+    "verified": true,
+    "verify_reason": "Requires graduation within 6 months; candidate graduates December 2026.",
     "years_required": 0
   },
   "52146110f03025dd": {
@@ -1078,17 +1050,6 @@
     "verify_reason": "Entry-level role requiring 0 years experience but demands clearance eligibility.",
     "years_required": 0
   },
-  "955b0d5300c67267": {
-    "company": "Quantiq",
-    "first_seen": "2026-11-23",
-    "location": "Austin, TX",
-    "posted_at": "2026-11-23T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Software Developer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1GR?s=A"
-  },
   "970aa1389bd26fe9": {
     "company": "The Mitre Corporation",
     "first_seen": "2026-12-05",
@@ -1474,21 +1435,6 @@
     "verify_reason": "Requires 2+ years production experience, full-time role.",
     "years_required": 2
   },
-  "be3b5677039df0e2": {
-    "company": "IBM",
-    "first_seen": "2026-11-23",
-    "fit_score": 5,
-    "location": "Durham, North Carolina",
-    "posted_at": "2026-11-23T16:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Technical Sales Engineer - Entry Level Sales Program 2027",
-    "role_category": "sales_eng",
-    "source": "JSearch",
-    "url": "https://www.linkedin.com/jobs/view/technical-sales-engineer-entry-level-sales-program-2027-at-ibm-4449236047",
-    "verified": true,
-    "verify_reason": "2027 entry-level program matches candidate's January 2027 start availability.",
-    "years_required": 0
-  },
   "be66732878c2f286": {
     "company": "Epic",
     "first_seen": "2026-12-21",
@@ -1662,21 +1608,6 @@
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1PV?s=A"
-  },
-  "d4c9e73db627d0bd": {
-    "company": "Datadog",
-    "first_seen": "2026-11-23",
-    "fit_score": 3,
-    "location": "Chicago, Illinois, USA",
-    "posted_at": "2026-11-23T04:21:02-05:00",
-    "posting_type": "verified_entry",
-    "role": "Mid-Market Sales Engineer",
-    "role_category": "sales_eng",
-    "source": "Greenhouse:datadog",
-    "url": "https://careers.datadoghq.com/detail/8385561/?gh_jid=8385561",
-    "verified": true,
-    "verify_reason": "Requires prior DevOps monitoring and system administration experience.",
-    "years_required": 0
   },
   "d67fd54643dbadcf": {
     "company": "Hewlett Packard Enterprise",
@@ -2014,6 +1945,21 @@
     "url": "https://jobs.dropbox.com/listing/8411560?gh_jid=8411560",
     "verified": true,
     "verify_reason": "No experience requirement stated, but requires technical object storage skills.",
+    "years_required": 0
+  },
+  "fd46421ba149126c": {
+    "company": "Epic",
+    "first_seen": "2026-12-24",
+    "fit_score": 4,
+    "location": "Sitka, Alaska",
+    "posted_at": "2026-12-23T18:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Infrastructure Engineer",
+    "role_category": "platform",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/infrastructure-engineer-at-epic-4454298040",
+    "verified": true,
+    "verify_reason": "Welcomes entry-level applicants; great fit for upcoming graduates.",
     "years_required": 0
   },
   "fe6019b4a5d39f9a": {

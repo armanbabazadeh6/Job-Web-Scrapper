@@ -1572,6 +1572,17 @@
     "verified": true,
     "years": 2
   },
+  "2976089d37a90b3c": {
+    "cached_at": "2026-12-24",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 3,
+    "reason": "Entry-level engineering role suitable for new grads; start date unspecified.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
   "2a349a6f395d2c75": {
     "cached_at": "2026-11-23",
     "clearance_required": true,
@@ -1682,17 +1693,6 @@
     "verified": false,
     "years": 5
   },
-  "2c5768b49d094a84": {
-    "cached_at": "2026-09-24",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Requires 2+ years experience; candidate graduates December 2026.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 2
-  },
   "2c5f87e65d2bdba5": {
     "cached_at": "2026-10-26",
     "clearance_required": false,
@@ -1756,17 +1756,6 @@
     "reason": "Requires immediate hire; candidate is not available until January 2027.",
     "salary": null,
     "seniority": "junior",
-    "verified": true,
-    "years": 0
-  },
-  "2f242670c0b63b31": {
-    "cached_at": "2026-09-24",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 5,
-    "reason": "Hiring for January 2027 cohort, perfect match for graduation timeline.",
-    "salary": null,
-    "seniority": "new_grad",
     "verified": true,
     "years": 0
   },
@@ -2331,17 +2320,6 @@
     "verified": true,
     "years": 0
   },
-  "3f3ca3ba8f22eb40": {
-    "cached_at": "2026-09-24",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 4,
-    "reason": "No experience requirement stated; suitable for new graduates.",
-    "salary": null,
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
-  },
   "3f75b49924451738": {
     "cached_at": "2026-11-14",
     "clearance_required": false,
@@ -2583,17 +2561,6 @@
     "seniority": "mid",
     "verified": true,
     "years": 0
-  },
-  "432781aeadaff87e": {
-    "cached_at": "2026-09-24",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
   },
   "43b406eb3df58312": {
     "cached_at": "2026-11-20",
@@ -3057,17 +3024,6 @@
     "verified": true,
     "years": 5
   },
-  "4df807b2b8445f38": {
-    "cached_at": "2026-09-24",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 4,
-    "reason": "No experience required, fits new college graduate timeline.",
-    "salary": null,
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
-  },
   "4e5bcc18acc5c614": {
     "cached_at": "2026-12-15",
     "clearance_required": false,
@@ -3155,6 +3111,17 @@
     "seniority": "senior",
     "verified": true,
     "years": 6
+  },
+  "51220d4de2340233": {
+    "cached_at": "2026-12-24",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 1,
+    "reason": "Requires graduation within 6 months; candidate graduates December 2026.",
+    "salary": null,
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
   },
   "5129438e8462eaf6": {
     "cached_at": "2026-12-02",
@@ -5356,17 +5323,6 @@
     "verified": false,
     "years": null
   },
-  "87822b95558fe84c": {
-    "cached_at": "2026-09-24",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 2,
-    "reason": "Requires 2-5 years of product management experience.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 2
-  },
   "87840bfc6c98b56b": {
     "cached_at": "2026-12-06",
     "clearance_required": false,
@@ -5740,17 +5696,6 @@
     "seniority": null,
     "verified": false,
     "years": null
-  },
-  "8fc12339e7c3ca22": {
-    "cached_at": "2026-09-24",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Requires 2 years experience; candidate graduates December 2026.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 2
   },
   "901cd517f86cd460": {
     "cached_at": "2026-10-14",
@@ -6643,17 +6588,6 @@
     "verified": true,
     "years": 0
   },
-  "a3e893d1e9634e1f": {
-    "cached_at": "2026-09-24",
-    "clearance_required": true,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Candidate available Jan 2027; job is for immediate hire.",
-    "salary": null,
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
-  },
   "a472d3edbacad9d4": {
     "cached_at": "2026-10-21",
     "clearance_required": false,
@@ -6840,17 +6774,6 @@
     "seniority": "new_grad",
     "verified": true,
     "years": 0
-  },
-  "a87663a242d3065b": {
-    "cached_at": "2026-09-24",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires production AI systems experience, unsuitable for new graduates.",
-    "salary": "$255k+",
-    "seniority": "senior",
-    "verified": true,
-    "years": 3
   },
   "a8add7ba2c64ac27": {
     "cached_at": "2026-12-18",
@@ -8501,17 +8424,6 @@
     "seniority": null,
     "verified": false,
     "years": null
-  },
-  "d187954eae0db66a": {
-    "cached_at": "2026-09-24",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 5
   },
   "d18e31efb224233e": {
     "cached_at": "2026-12-09",
@@ -10382,17 +10294,6 @@
     "seniority": null,
     "verified": false,
     "years": null
-  },
-  "fcd05f215fd2f6f2": {
-    "cached_at": "2026-09-24",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 5
   },
   "fced6222395da5c9": {
     "cached_at": "2026-10-02",
