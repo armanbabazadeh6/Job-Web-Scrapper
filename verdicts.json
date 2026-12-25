@@ -3178,6 +3178,17 @@
     "verified": false,
     "years": 5
   },
+  "53b70019f4469b70": {
+    "cached_at": "2026-12-25",
+    "clearance_required": true,
+    "entry_level": true,
+    "fit_score": 3,
+    "reason": "Requires ability to obtain Secret clearance and 1+ years experience.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 1
+  },
   "53e32f30e008806c": {
     "cached_at": "2026-12-05",
     "clearance_required": false,

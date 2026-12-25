@@ -481,6 +481,22 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1XG?s=A"
   },
+  "53b70019f4469b70": {
+    "clearance_required": true,
+    "company": "Boeing",
+    "first_seen": "2026-12-25",
+    "fit_score": 3,
+    "location": "Hazelwood, Missouri",
+    "posted_at": "2026-12-24T11:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Embedded Software Engineer - Entry-Level | Hazelwood, MO, USA",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.efinancialcareers.com/jobs-United_States-MO-Hazelwood-Embedded_Software_Engineer_-_Entry-Level.id25113663",
+    "verified": true,
+    "verify_reason": "Requires ability to obtain Secret clearance and 1+ years experience.",
+    "years_required": 1
+  },
   "5858825906151ffb": {
     "company": "n8n",
     "first_seen": "2026-11-28",
