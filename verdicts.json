@@ -791,17 +791,6 @@
     "verified": true,
     "years": 5
   },
-  "1517acfc45bdb162": {
-    "cached_at": "2026-09-25",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 2,
-    "reason": "Requires prior experience building and shipping developer-facing products.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 2
-  },
   "15863b43bee1bec6": {
     "cached_at": "2026-12-05",
     "clearance_required": false,
@@ -912,17 +901,6 @@
     "verified": false,
     "years": null
   },
-  "197a8bbb451855f3": {
-    "cached_at": "2026-09-25",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "1986cdad18bad121": {
     "cached_at": "2026-10-22",
     "clearance_required": false,
@@ -1024,17 +1002,6 @@
   },
   "1b4f6ffbcff7687a": {
     "cached_at": "2026-12-16",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
-  "1b8830943e3c09ae": {
-    "cached_at": "2026-09-25",
     "clearance_required": false,
     "entry_level": false,
     "fit_score": null,
@@ -1362,17 +1329,6 @@
     "seniority": "mid",
     "verified": true,
     "years": 3
-  },
-  "248a2488c7911431": {
-    "cached_at": "2026-09-25",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires senior-level experience and significant distributed systems background.",
-    "salary": null,
-    "seniority": "senior",
-    "verified": true,
-    "years": 5
   },
   "248b1cc99ddc5e0b": {
     "cached_at": "2026-12-03",
@@ -1847,17 +1803,6 @@
     "verified": false,
     "years": null
   },
-  "3288acbfdb52637a": {
-    "cached_at": "2026-09-25",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Start date mismatch; candidate not available until January 2027.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 0
-  },
   "32b814a57a9bca17": {
     "cached_at": "2026-10-03",
     "clearance_required": false,
@@ -1899,17 +1844,6 @@
     "reason": "Immediate opening does not align with January 2027 availability.",
     "salary": null,
     "seniority": "junior",
-    "verified": true,
-    "years": 0
-  },
-  "331038082f95d63a": {
-    "cached_at": "2026-09-25",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 5,
-    "reason": "Entry-level role accepting recent graduates with no experience required.",
-    "salary": null,
-    "seniority": "new_grad",
     "verified": true,
     "years": 0
   },
@@ -2011,17 +1945,6 @@
     "seniority": "junior",
     "verified": true,
     "years": 2
-  },
-  "37525921d8e80456": {
-    "cached_at": "2026-09-25",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
   },
   "3786e14670de2c79": {
     "cached_at": "2026-11-17",
@@ -3497,17 +3420,6 @@
     "verified": false,
     "years": null
   },
-  "5c2a3c789422cb09": {
-    "cached_at": "2026-09-25",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "5c5002a80c3661c9": {
     "cached_at": "2026-10-01",
     "clearance_required": false,
@@ -3650,17 +3562,6 @@
     "seniority": null,
     "verified": false,
     "years": 7
-  },
-  "6173023dbb13c45e": {
-    "cached_at": "2026-09-25",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
   },
   "618fbd8d4e695f3c": {
     "cached_at": "2026-11-19",
@@ -4520,17 +4421,6 @@
     "verified": false,
     "years": 5
   },
-  "75b2596642e19884": {
-    "cached_at": "2026-09-25",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Candidate available January 2027; posting is for immediate start.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 0
-  },
   "7666310fa4c602a4": {
     "cached_at": "2026-11-13",
     "clearance_required": false,
@@ -4827,17 +4717,6 @@
     "seniority": null,
     "verified": false,
     "years": null
-  },
-  "7e19a56c02841c16": {
-    "cached_at": "2026-09-25",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 6
   },
   "7e74e58c37e3a0bd": {
     "cached_at": "2026-12-04",
@@ -5829,6 +5708,17 @@
     "verified": false,
     "years": null
   },
+  "9272f3072b994c2e": {
+    "cached_at": "2026-12-25",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 1,
+    "reason": "Mismatched start timing; candidate not available until January 2027.",
+    "salary": "$60,000-$65,000",
+    "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
   "927e6d8129c39300": {
     "cached_at": "2026-11-11",
     "clearance_required": false,
@@ -6631,17 +6521,6 @@
     "seniority": "mid",
     "verified": true,
     "years": 0
-  },
-  "a5729825ea3f60a9": {
-    "cached_at": "2026-09-25",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 6
   },
   "a57fbfd25f8c966e": {
     "cached_at": "2026-11-05",
@@ -7754,17 +7633,6 @@
     "verified": true,
     "years": 0
   },
-  "bfee8e0f180ebb9a": {
-    "cached_at": "2026-09-25",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "c0e4ad458fd67216": {
     "cached_at": "2026-12-06",
     "clearance_required": false,
@@ -7844,17 +7712,6 @@
   },
   "c2bf2fa7fa14c865": {
     "cached_at": "2026-10-17",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
-  "c2cf9fdce116b133": {
-    "cached_at": "2026-09-25",
     "clearance_required": false,
     "entry_level": false,
     "fit_score": null,
@@ -9876,17 +9733,6 @@
     "seniority": "senior",
     "verified": true,
     "years": 5
-  },
-  "f3c9ca960987bd90": {
-    "cached_at": "2026-09-25",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Requires graduation by August 2025; candidate graduates December 2026.",
-    "salary": null,
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
   },
   "f3debe09e0a78293": {
     "cached_at": "2026-11-25",

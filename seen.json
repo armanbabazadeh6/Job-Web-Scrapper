@@ -108,17 +108,6 @@
     "verify_reason": "Requires 2+ years experience; timing mismatch for December 2026 graduate.",
     "years_required": 2
   },
-  "16806e58304b9698": {
-    "company": "Shield AI",
-    "first_seen": "2026-11-24",
-    "location": "Arlington, VA",
-    "posted_at": "2026-11-24T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Engineer II, Software - Ground Control Station - Full Stack \ud83c\uddfa\ud83c\uddf8",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1HX?s=A"
-  },
   "193a09597b9fb58d": {
     "company": "Drive Capital",
     "first_seen": "2026-11-28",
@@ -1048,6 +1037,22 @@
     "url": "https://www.dardraa.com/gig/job/entry-level-software-engineer-at-boeing-edwardsville-il-TlJYQzJ4Rk0zQmozVmQyemRBY0VZK28rdUE9PQ==",
     "verified": true,
     "verify_reason": "Entry-level role requiring 0 years experience but demands clearance eligibility.",
+    "years_required": 0
+  },
+  "9272f3072b994c2e": {
+    "company": "Capgemini",
+    "first_seen": "2026-12-25",
+    "fit_score": 1,
+    "location": "New York, New York",
+    "posted_at": "2026-12-24T05:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Junior AI-Native Software Engineer",
+    "role_category": "swe",
+    "salary": "$60,000-$65,000",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/junior-ai-native-software-engineer-at-capgemini-4502235054",
+    "verified": true,
+    "verify_reason": "Mismatched start timing; candidate not available until January 2027.",
     "years_required": 0
   },
   "970aa1389bd26fe9": {
