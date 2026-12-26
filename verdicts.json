@@ -109,17 +109,6 @@
     "verified": false,
     "years": 5
   },
-  "03c42719a5c3e9a2": {
-    "cached_at": "2026-09-26",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Candidate not available until January 2027; role is for immediate hire.",
-    "salary": "$145,830-$219,000",
-    "seniority": "junior",
-    "verified": true,
-    "years": 0
-  },
   "03e234fc5a728eea": {
     "cached_at": "2026-09-30",
     "clearance_required": false,
@@ -1242,6 +1231,17 @@
     "verified": true,
     "years": 3
   },
+  "21914f800f8a6168": {
+    "cached_at": "2026-12-26",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "high experience requirement",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": 5
+  },
   "21ac62af0b86e842": {
     "cached_at": "2026-10-13",
     "clearance_required": false,
@@ -2262,17 +2262,6 @@
     "reason": "Explicitly states senior role requiring prior infrastructure product experience.",
     "salary": null,
     "seniority": "senior",
-    "verified": true,
-    "years": 0
-  },
-  "3fb4f80d6d3845ee": {
-    "cached_at": "2026-09-26",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Start date of May/June 2026 conflicts with January 2027 availability.",
-    "salary": "$65,000",
-    "seniority": "junior",
     "verified": true,
     "years": 0
   },
@@ -6390,17 +6379,6 @@
     "verified": true,
     "years": 3
   },
-  "a16f10d22b6cd658": {
-    "cached_at": "2026-09-26",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 5,
-    "reason": "Perfect match for graduation date of Fall 2026-Summer 2027.",
-    "salary": null,
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
-  },
   "a17a5e57606acf0c": {
     "cached_at": "2026-10-26",
     "clearance_required": false,
@@ -9645,17 +9623,6 @@
     "seniority": null,
     "verified": false,
     "years": 7
-  },
-  "f1aac432cae30d29": {
-    "cached_at": "2026-09-26",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 5,
-    "reason": "Targets 2027 college graduates, matching candidate's graduation and availability timeline.",
-    "salary": "$80,000-$82,000",
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
   },
   "f1d0d38d92792db6": {
     "cached_at": "2026-11-18",
