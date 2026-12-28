@@ -1088,6 +1088,17 @@
     "verified": false,
     "years": null
   },
+  "1e3be927849f5720": {
+    "cached_at": "2026-12-28",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
+  },
   "1e3f874eab15a977": {
     "cached_at": "2026-10-10",
     "clearance_required": false,
@@ -1781,17 +1792,6 @@
     "verified": false,
     "years": null
   },
-  "309e6f59dfd6ac2f": {
-    "cached_at": "2026-09-28",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Requires prior experience; timing mismatch for candidate available January 2027.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 0
-  },
   "316b50109f6225d5": {
     "cached_at": "2026-10-07",
     "clearance_required": false,
@@ -2023,17 +2023,6 @@
     "verified": false,
     "years": null
   },
-  "39047e8fca86b8ce": {
-    "cached_at": "2026-09-28",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires prior experience owning multiple connected infrastructure products.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 0
-  },
   "391b398709514b8f": {
     "cached_at": "2026-11-10",
     "clearance_required": false,
@@ -2264,17 +2253,6 @@
     "seniority": null,
     "verified": false,
     "years": null
-  },
-  "3f7dfe5ab733645a": {
-    "cached_at": "2026-09-28",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Explicitly states senior role requiring prior infrastructure product experience.",
-    "salary": null,
-    "seniority": "senior",
-    "verified": true,
-    "years": 0
   },
   "3fea1b26f16cdafa": {
     "cached_at": "2026-10-22",
@@ -6192,17 +6170,6 @@
     "verified": false,
     "years": null
   },
-  "9b4624009809ac4a": {
-    "cached_at": "2026-09-28",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires an experienced infrastructure engineer with strong experience.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 0
-  },
   "9b8dd2a4567eb701": {
     "cached_at": "2026-11-16",
     "clearance_required": false,
@@ -8435,17 +8402,6 @@
     "seniority": "mid",
     "verified": true,
     "years": 0
-  },
-  "d4e7c2c29b053967": {
-    "cached_at": "2026-09-28",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 3+ years of software engineering experience.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
   },
   "d4ee68b8f2c044df": {
     "cached_at": "2026-10-09",
