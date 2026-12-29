@@ -1,20 +1,4 @@
 {
-  "02385467290d0b9f": {
-    "company": "Stripe",
-    "first_seen": "2026-11-27",
-    "fit_score": 3,
-    "location": "New York, NY",
-    "posted_at": "2026-11-27T14:44:36-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Reporting Platform",
-    "role_category": "swe",
-    "salary": "$190,400 - $285,600/yr",
-    "source": "Greenhouse:stripe",
-    "url": "https://stripe.com/jobs/search?gh_jid=8421367",
-    "verified": true,
-    "verify_reason": "Requires 2 years of experience; candidate is a new grad.",
-    "years_required": 2
-  },
   "044fecd5506d5bf5": {
     "company": "Quora",
     "first_seen": "2026-12-16",
@@ -108,17 +92,6 @@
     "verify_reason": "Requires 2+ years experience; timing mismatch for December 2026 graduate.",
     "years_required": 2
   },
-  "193a09597b9fb58d": {
-    "company": "Drive Capital",
-    "first_seen": "2026-11-28",
-    "location": "Pittsburgh, Pennsylvania",
-    "posted_at": "2026-11-28T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "Software Engineer - Robot Systems - New Grad at Drive Capital Pittsburgh, PA",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://jobs.digitalhire.com/job-listing/opening/7cMMreW3ekhFoGq8xZDqmt"
-  },
   "1c7c521d29e4d121": {
     "company": "Epic",
     "first_seen": "2026-12-17",
@@ -132,21 +105,6 @@
     "url": "https://www.linkedin.com/jobs/view/entry-level-software-developer-at-epic-4502310125",
     "verified": true,
     "verify_reason": "Entry-level developer role requiring BS/BA, but start timing unclear.",
-    "years_required": 0
-  },
-  "1d50e517cb2a3ab9": {
-    "company": "Brex",
-    "first_seen": "2026-11-25",
-    "fit_score": 3,
-    "location": "Salt Lake City, Utah, United States",
-    "posted_at": "2026-11-25T11:53:33-05:00",
-    "posting_type": "verified_entry",
-    "role": "Embedded Implementation Consultant",
-    "role_category": "consulting",
-    "source": "Greenhouse:brex",
-    "url": "https://www.brex.com/careers/8962367002?gh_jid=8962367002",
-    "verified": true,
-    "verify_reason": "No experience required; implementation consultant role.",
     "years_required": 0
   },
   "23b978f15fd5a7f4": {
@@ -203,6 +161,21 @@
     "url": "https://www.linkedin.com/jobs/view/field-engineer-kiewit-nuclear-solutions-at-kiewit-4504911709",
     "verified": true,
     "verify_reason": "Entry-level engineering role suitable for new grads; start date unspecified.",
+    "years_required": 0
+  },
+  "2c963babe3201b0e": {
+    "company": "Epic",
+    "first_seen": "2026-12-29",
+    "fit_score": 4,
+    "location": "Biloxi, Mississippi",
+    "posted_at": "2026-12-28T23:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/software-engineer-at-epic-4505821467",
+    "verified": true,
+    "verify_reason": "Requires BS/BA in CS or related field; no experience required.",
     "years_required": 0
   },
   "2f365629894172f1": {
@@ -266,22 +239,6 @@
     "verify_reason": "Requires 2-3 years experience, which exceeds zero experience.",
     "years_required": 2
   },
-  "37fdfe64fd1f5625": {
-    "company": "Stripe",
-    "first_seen": "2026-11-27",
-    "fit_score": 3,
-    "location": "South San Francisco, CA",
-    "posted_at": "2026-11-27T11:39:02-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Full Stack Atlas",
-    "role_category": "swe",
-    "salary": "$156,800 - $235,200",
-    "source": "Greenhouse:stripe",
-    "url": "https://stripe.com/jobs/search?gh_jid=8421000",
-    "verified": true,
-    "verify_reason": "Requires 2 years of experience; candidate is a new grad.",
-    "years_required": 2
-  },
   "3be57f222f6e7e68": {
     "company": "Robinhood",
     "first_seen": "2026-12-15",
@@ -296,21 +253,6 @@
     "verified": true,
     "verify_reason": "Requires 1-3 years of Android experience.",
     "years_required": 1
-  },
-  "3cc9c41ba8751cfc": {
-    "company": "Openai",
-    "first_seen": "2026-11-25",
-    "fit_score": 4,
-    "location": "Seattle",
-    "posted_at": "2026-11-24T23:41:30.450000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Space Foundations \u2014 Real-Time Systems",
-    "role_category": "swe",
-    "source": "Ashby:openai",
-    "url": "https://jobs.ashbyhq.com/openai/e1823ba3-a94c-410f-b064-217a1d71c866",
-    "verified": true,
-    "verify_reason": "Requires production experience building real-time or distributed systems.",
-    "years_required": 0
   },
   "3d3320b1b1566293": {
     "company": "DZYNE Technologies",
@@ -497,21 +439,6 @@
     "verify_reason": "Requires ability to obtain Secret clearance and 1+ years experience.",
     "years_required": 1
   },
-  "5858825906151ffb": {
-    "company": "n8n",
-    "first_seen": "2026-11-28",
-    "fit_score": 2,
-    "location": "Remote \u2014 US",
-    "posted_at": "2026-11-27T13:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Forward Deployed Engineer - US East Coast",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://www.linkedin.com/jobs/view/forward-deployed-engineer-us-east-coast-at-n8n-4493891776",
-    "verified": true,
-    "verify_reason": "Immediate enterprise deployment role; candidate available starting January 2027.",
-    "years_required": 0
-  },
   "5ae2eff746a9f726": {
     "company": "Datadog",
     "first_seen": "2026-12-16",
@@ -570,21 +497,6 @@
     "url": "https://jobs.ericsson.com/careers/job/563121777731547-modem-software-engineer-boise-idaho-united-states?domain=ericsson.com",
     "verified": true,
     "verify_reason": "Requires 0-3 years experience; internships and projects count.",
-    "years_required": 0
-  },
-  "6686fc5b89e51085": {
-    "company": "BeaconFire Inc.",
-    "first_seen": "2026-11-28",
-    "fit_score": 2,
-    "location": "Oak Grove, North Carolina",
-    "posted_at": "2026-11-27T22:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "L1 Java Software Developer",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://www.linkedin.com/jobs/view/l1-java-software-developer-at-beaconfire-inc-4494229134",
-    "verified": true,
-    "verify_reason": "Requires immediate availability; candidate not available until January 2027.",
     "years_required": 0
   },
   "66eb4c0a21a7e9df": {
@@ -651,21 +563,6 @@
     "verify_reason": "Associate role requiring 1 year experience and security clearance.",
     "years_required": 1
   },
-  "68af7471e4283759": {
-    "company": "Robinhood",
-    "first_seen": "2026-11-26",
-    "fit_score": 2,
-    "location": "Menlo Park, CA; New York, NY",
-    "posted_at": "2026-11-25T15:42:07-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Web, Government Products",
-    "role_category": "swe",
-    "source": "Greenhouse:robinhood",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&gh_jid=8355577",
-    "verified": true,
-    "verify_reason": "Immediate role start mismatches candidate's January 2027 availability.",
-    "years_required": 0
-  },
   "6903296e8ddfcaf8": {
     "company": "Mongodb",
     "first_seen": "2026-12-16",
@@ -722,17 +619,6 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/26G?s=A"
   },
-  "6cdbbd39aedb7761": {
-    "company": "Bank of Montreal",
-    "first_seen": "2026-11-28",
-    "location": "Berkeley Heights, NJ",
-    "posted_at": "2026-11-28T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Software Developer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1LY?s=A"
-  },
   "6f1d6a54fbc776d3": {
     "company": "Lambda",
     "first_seen": "2026-12-19",
@@ -762,21 +648,6 @@
     "verified": true,
     "verify_reason": "Entry-level backend Python role matching early career developer.",
     "years_required": 0
-  },
-  "7356b89073aa12ab": {
-    "company": "Stripe",
-    "first_seen": "2026-11-25",
-    "fit_score": 3,
-    "location": "New York City ",
-    "posted_at": "2026-11-24T11:32:21-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Experimental Projects",
-    "role_category": "swe",
-    "source": "Greenhouse:stripe",
-    "url": "https://stripe.com/jobs/search?gh_jid=8394936",
-    "verified": true,
-    "verify_reason": "Requires 2+ years of professional software engineering experience.",
-    "years_required": 2
   },
   "7760540d83fb3d14": {
     "company": "ByteDance",
@@ -1101,38 +972,6 @@
     "verify_reason": "Requires prior financial transformation experience; immediate start timing mismatch.",
     "years_required": 0
   },
-  "9914911241cd251d": {
-    "clearance_required": true,
-    "company": "BAE Systems",
-    "first_seen": "2026-11-26",
-    "fit_score": 4,
-    "location": "Totowa, New Jersey",
-    "posted_at": "2026-11-25T23:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Entry Level Software Engineer",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://jobs.baesystems.com/global/en/job/133324BR/Entry-Level-Software-Engineer",
-    "verified": true,
-    "verify_reason": "Requires 0-3 years experience and security clearance eligibility.",
-    "years_required": 0
-  },
-  "995068ea5117fe7b": {
-    "company": "BAE Systems",
-    "first_seen": "2026-11-25",
-    "fit_score": 4,
-    "location": "Hill AFB, Utah",
-    "posted_at": "2026-11-25T00:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer",
-    "role_category": "swe",
-    "salary": "$59023 - $100339",
-    "source": "JSearch",
-    "url": "https://jobs.baesystems.com/global/en/job/133313BR/Software-Engineer",
-    "verified": true,
-    "verify_reason": "Requires 0-2 years experience; security clearance is only preferred.",
-    "years_required": 0
-  },
   "99a0de6b3ebbe7e2": {
     "company": "Databricks",
     "first_seen": "2026-12-03",
@@ -1317,21 +1156,6 @@
     "verify_reason": "Requires 2\u20136 years of experience in Android development.",
     "years_required": 2
   },
-  "af3ed1e3d5c4a87d": {
-    "company": "Openai",
-    "first_seen": "2026-11-25",
-    "fit_score": 3,
-    "location": "Seattle",
-    "posted_at": "2026-11-24T23:39:23.082000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Space Foundations \u2014 Search & Databases",
-    "role_category": "swe",
-    "source": "Ashby:openai",
-    "url": "https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092",
-    "verified": true,
-    "verify_reason": "Requires deep database tuning and scaling experience in production.",
-    "years_required": 0
-  },
   "b0f644b06a86122f": {
     "company": "Robinhood",
     "first_seen": "2026-12-10",
@@ -1358,32 +1182,6 @@
     "source": "JSearch",
     "url": "https://www.ziprecruiter.com/c/SpruceID/Job/Full-Stack-Software-Engineer-Remote/-in-Remote,US?jid=19daffea3bfe03e5"
   },
-  "b58c58d35d3493de": {
-    "company": "Scout AI",
-    "first_seen": "2026-11-26",
-    "location": "Sunnyvale, CA",
-    "posted_at": "2026-11-26T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Software Engineer, Core Systems",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1K4?s=A"
-  },
-  "b5eb47d72d2ca6a5": {
-    "company": "Reddit",
-    "first_seen": "2026-11-25",
-    "fit_score": 2,
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-25T12:58:23-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Ads",
-    "role_category": "swe",
-    "source": "Greenhouse:reddit",
-    "url": "https://job-boards.greenhouse.io/reddit/jobs/8415553",
-    "verified": true,
-    "verify_reason": "Requires Master's degree and 2 years of experience.",
-    "years_required": 2
-  },
   "b71fdd7c1b272fac": {
     "company": "NVIDIA",
     "first_seen": "2026-12-23",
@@ -1408,21 +1206,6 @@
     "url": "https://job-boards.greenhouse.io/purestorage/jobs/8442717",
     "verified": true,
     "verify_reason": "Explicitly targets new graduates and early-career software engineers.",
-    "years_required": 0
-  },
-  "bcb3bbf21de9e234": {
-    "company": "Epic Systems Corporation",
-    "first_seen": "2026-11-26",
-    "fit_score": 4,
-    "location": "Pomona, California",
-    "posted_at": "2026-11-26T00:00:00+00:00",
-    "posting_type": "verified_entry",
-    "role": "Entry-Level Technical Solutions Engineer",
-    "role_category": "sales_eng",
-    "source": "JSearch",
-    "url": "https://www.learn4good.com/jobs/pomona/california/engineering/5667199572/e/",
-    "verified": true,
-    "verify_reason": "Entry-level technical role suitable for a recent graduate.",
     "years_required": 0
   },
   "bdaf012782f748ba": {
@@ -1502,17 +1285,6 @@
     "verify_reason": "Full-time role with no experience requirement specified.",
     "years_required": 0
   },
-  "c0ecd46ab5e5a13a": {
-    "company": "Scout AI",
-    "first_seen": "2026-11-26",
-    "location": "Sunnyvale, California",
-    "posted_at": "2026-11-26T06:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "Software Engineer, Core Systems (New Grad, 2027)",
-    "role_category": "swe",
-    "source": "JSearch",
-    "url": "https://www.linkedin.com/jobs/view/software-engineer-core-systems-new-grad-2027-at-scout-ai-4495253866"
-  },
   "c4b21c7fb156eef5": {
     "company": "Samsara",
     "first_seen": "2026-12-03",
@@ -1557,22 +1329,6 @@
     "verified": true,
     "verify_reason": "Explicitly targets December 2026 graduates for entry-level embedded role.",
     "years_required": 0
-  },
-  "c916ef691f84e8dd": {
-    "company": "Stripe",
-    "first_seen": "2026-11-28",
-    "fit_score": 2,
-    "location": "South San Francisco, CA",
-    "posted_at": "2026-11-27T15:33:03-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer",
-    "role_category": "swe",
-    "salary": "$190,400.00 - $285,600.00/yr",
-    "source": "Greenhouse:stripe",
-    "url": "https://stripe.com/jobs/search?gh_jid=8421434",
-    "verified": true,
-    "verify_reason": "Requires 2 years of prior full-time software development experience.",
-    "years_required": 2
   },
   "c96cdbb77d222e21": {
     "company": "SynergisticIT",
@@ -1840,37 +1596,6 @@
     "verify_reason": "Requires 2-3 years experience; candidate available January 2027.",
     "years_required": 2
   },
-  "f3debe09e0a78293": {
-    "company": "Openai",
-    "first_seen": "2026-11-25",
-    "fit_score": 4,
-    "location": "San Francisco",
-    "posted_at": "2026-11-24T22:17:35.604000+00:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer, Full Stack \u2014 ChatGPT Voice",
-    "role_category": "swe",
-    "source": "Ashby:openai",
-    "url": "https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22",
-    "verified": true,
-    "verify_reason": "Requires prior production experience shipping web applications.",
-    "years_required": 0
-  },
-  "f3f2b6b3e73d5e09": {
-    "company": "Stripe",
-    "first_seen": "2026-11-25",
-    "fit_score": 3,
-    "location": "Seattle, WA ",
-    "posted_at": "2026-11-24T12:31:26-05:00",
-    "posting_type": "verified_entry",
-    "role": "Infrastructure Engineer, Workflow Engine",
-    "role_category": "platform",
-    "salary": "$156,800 - $235,200/yr",
-    "source": "Greenhouse:stripe",
-    "url": "https://stripe.com/jobs/search?gh_jid=8414532",
-    "verified": true,
-    "verify_reason": "Requires 2 years of professional software development experience.",
-    "years_required": 2
-  },
   "f42c685ade2dc67a": {
     "company": "Celestica",
     "first_seen": "2026-12-15",
@@ -1997,17 +1722,6 @@
     "verified": true,
     "verify_reason": "Entry-level junior cloud role requiring a computer science bachelor's degree.",
     "years_required": 0
-  },
-  "ff70372b14bc153e": {
-    "company": "Veeva Systems",
-    "first_seen": "2026-11-25",
-    "location": "Raleigh, NC",
-    "posted_at": "2026-11-25T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad 2027: Associate Software Engineer \ud83d\udec2",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1IJ?s=A"
   },
   "ffa9e043ee6fd7de": {
     "clearance_required": true,

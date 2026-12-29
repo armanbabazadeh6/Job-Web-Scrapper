@@ -736,17 +736,6 @@
     "verified": true,
     "years": 3
   },
-  "149c226b9d14a74c": {
-    "cached_at": "2026-09-29",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 5+ years of product management experience.",
-    "salary": null,
-    "seniority": "senior",
-    "verified": true,
-    "years": 5
-  },
   "14b795dc6cfee3eb": {
     "cached_at": "2026-11-10",
     "clearance_required": false,
@@ -1242,17 +1231,6 @@
     "verified": true,
     "years": 0
   },
-  "2172cc76225f34d0": {
-    "cached_at": "2026-09-29",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 3+ years of professional front-end engineering experience.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
-  },
   "21914f800f8a6168": {
     "cached_at": "2026-12-26",
     "clearance_required": false,
@@ -1679,6 +1657,17 @@
     "reason": "No experience required, but timing mismatch for January 2027 availability.",
     "salary": null,
     "seniority": "junior",
+    "verified": true,
+    "years": 0
+  },
+  "2c963babe3201b0e": {
+    "cached_at": "2026-12-29",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Requires BS/BA in CS or related field; no experience required.",
+    "salary": null,
+    "seniority": "new_grad",
     "verified": true,
     "years": 0
   },
@@ -3057,17 +3046,6 @@
     "verified": true,
     "years": 3
   },
-  "515553cd6f2288de": {
-    "cached_at": "2026-09-29",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "517171eb5c8a5fc3": {
     "cached_at": "2026-10-29",
     "clearance_required": false,
@@ -3206,17 +3184,6 @@
     "entry_level": true,
     "fit_score": 2,
     "reason": "No experience required, but timing mismatch for January 2027 availability.",
-    "salary": null,
-    "seniority": "junior",
-    "verified": true,
-    "years": 0
-  },
-  "547cc93203224008": {
-    "cached_at": "2026-09-29",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 2,
-    "reason": "No experience required, but likely requires immediate start before Jan 2027.",
     "salary": null,
     "seniority": "junior",
     "verified": true,
@@ -3739,17 +3706,6 @@
     "verified": false,
     "years": 4
   },
-  "64a8f11c583c0a59": {
-    "cached_at": "2026-09-29",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 3+ years of professional iOS engineering experience.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 3
-  },
   "64b9226f48d059c6": {
     "cached_at": "2026-10-07",
     "clearance_required": false,
@@ -4093,17 +4049,6 @@
   },
   "6c14e7cee438e3da": {
     "cached_at": "2026-10-10",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
-  "6c1bc5cb43fb2031": {
-    "cached_at": "2026-09-29",
     "clearance_required": false,
     "entry_level": false,
     "fit_score": null,
@@ -6885,17 +6830,6 @@
     "verified": true,
     "years": 2
   },
-  "add14591199750f5": {
-    "cached_at": "2026-09-29",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
-  },
   "ade725e6932c184b": {
     "cached_at": "2026-11-06",
     "clearance_required": false,
@@ -6950,17 +6884,6 @@
     "seniority": "mid",
     "verified": true,
     "years": 5
-  },
-  "af2a690b1e451a1a": {
-    "cached_at": "2026-09-29",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires owning platform areas and setting technical direction.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 0
   },
   "af3ed1e3d5c4a87d": {
     "cached_at": "2026-11-25",
@@ -7830,17 +7753,6 @@
     "seniority": null,
     "verified": false,
     "years": 5
-  },
-  "c6139e0c722d7364": {
-    "cached_at": "2026-09-29",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "no description available",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": null
   },
   "c6894e0b074e632c": {
     "cached_at": "2026-12-06",
