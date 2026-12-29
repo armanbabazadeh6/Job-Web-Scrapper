@@ -1693,6 +1693,21 @@
     "verify_reason": "No experience requirement stated, but requires technical object storage skills.",
     "years_required": 0
   },
+  "fbe11ccde409a2d3": {
+    "company": "Humana",
+    "first_seen": "2026-12-29",
+    "fit_score": 2,
+    "location": "Remote \u2014 US",
+    "posted_at": "2026-12-29T13:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Cloud Solutions Engineer",
+    "role_category": "sales_eng",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/cloud-solutions-engineer-at-humana-4495430746",
+    "verified": true,
+    "verify_reason": "No years required, but immediate hire conflicts with Jan 2027 start.",
+    "years_required": 0
+  },
   "fd46421ba149126c": {
     "company": "Epic",
     "first_seen": "2026-12-24",

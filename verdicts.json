@@ -10020,6 +10020,17 @@
     "verified": false,
     "years": 7
   },
+  "fbe11ccde409a2d3": {
+    "cached_at": "2026-12-29",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 2,
+    "reason": "No years required, but immediate hire conflicts with Jan 2027 start.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
+  },
   "fc83bbc0d6f858c7": {
     "cached_at": "2026-11-21",
     "clearance_required": false,
