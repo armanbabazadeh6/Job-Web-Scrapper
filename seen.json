@@ -103,6 +103,21 @@
     "verify_reason": "Requires 2+ years experience; timing mismatch for December 2026 graduate.",
     "years_required": 2
   },
+  "151b6b25d1904053": {
+    "company": "Lyft",
+    "first_seen": "2026-12-30",
+    "fit_score": 3,
+    "location": "San Francisco, CA",
+    "posted_at": "2026-12-29T19:36:09-05:00",
+    "posting_type": "verified_entry",
+    "role": "Software Engineer",
+    "role_category": "swe",
+    "source": "Greenhouse:lyft",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/9003104002?gh_jid=9003104002",
+    "verified": true,
+    "verify_reason": "Requires 6 months experience and CS degree; entry-level position.",
+    "years_required": 0
+  },
   "1c7c521d29e4d121": {
     "company": "Epic",
     "first_seen": "2026-12-17",
