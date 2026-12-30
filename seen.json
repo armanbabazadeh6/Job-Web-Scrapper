@@ -791,17 +791,6 @@
     "verify_reason": "No experience stated; timing mismatch for December 2026 graduate.",
     "years_required": 0
   },
-  "85329f6b9d35ddbf": {
-    "company": "General Motors",
-    "first_seen": "2026-11-29",
-    "location": "4 locationsMountain View, CAAustin, TXMilford, MIWarren, MI",
-    "posted_at": "2026-11-30T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "Software Engineer - Early Career \ud83d\udec2",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": ""
-  },
   "881bd4d8c585bb9a": {
     "company": "Lambda",
     "first_seen": "2026-12-10",
@@ -831,17 +820,6 @@
     "verified": true,
     "verify_reason": "Requires 1-3 years of experience building production distributed systems.",
     "years_required": 1
-  },
-  "8b33ea3a1d06c78c": {
-    "company": "Affirm",
-    "first_seen": "2026-11-29",
-    "location": "San Francisco, CA",
-    "posted_at": "2026-11-30T00:00:00+00:00",
-    "posting_type": "new_grad",
-    "role": "New Grad: Software Engineer",
-    "role_category": "swe",
-    "source": "vanshb03 New-Grad 2026",
-    "url": ""
   },
   "8b3bba7fe86a859f": {
     "company": "Gusto",
@@ -1427,6 +1405,17 @@
     "verify_reason": "Requires 2+ years of web application and data engineering experience.",
     "years_required": 2
   },
+  "dacfd974b0941449": {
+    "company": "Together AI",
+    "first_seen": "2026-12-30",
+    "location": "San Francisco, CA",
+    "posted_at": "2026-12-30T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad 2027: Software Engineer",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/2cS?s=A"
+  },
   "db43f9d8bcf447c3": {
     "company": "Symbotic",
     "first_seen": "2026-12-17",
@@ -1650,6 +1639,21 @@
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8476924",
     "verified": true,
     "verify_reason": "No experience requirement stated; timing unspecified for January 2027 start.",
+    "years_required": 0
+  },
+  "f72fa845015ee38c": {
+    "company": "UFORCE",
+    "first_seen": "2026-12-30",
+    "fit_score": 2,
+    "location": "Rose Hill, Virginia",
+    "posted_at": "2026-12-29T14:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Forward Deployed Engineer, US",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/forward-deployed-engineer-us-at-uforce-4505081942",
+    "verified": true,
+    "verify_reason": "Requires immediate availability before candidate's January 2027 graduation.",
     "years_required": 0
   },
   "f90d355e2d4e08f4": {
