@@ -3024,6 +3024,17 @@
     "verified": true,
     "years": 2
   },
+  "518d060e59e12aa0": {
+    "cached_at": "2026-12-30",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 3 years of prior software development experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 3
+  },
   "51f287a67f6321ee": {
     "cached_at": "2026-10-03",
     "clearance_required": false,
@@ -4057,6 +4068,17 @@
     "seniority": "mid",
     "verified": true,
     "years": 5
+  },
+  "6d226ac1c68d6d94": {
+    "cached_at": "2026-12-30",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": null,
+    "reason": "no description available",
+    "salary": null,
+    "seniority": null,
+    "verified": false,
+    "years": null
   },
   "6d7f700d42a180b3": {
     "cached_at": "2026-12-09",
