@@ -1,4 +1,15 @@
 {
+  "022000bb157a7fd8": {
+    "company": "BAE Systems",
+    "first_seen": "2026-12-30",
+    "location": "Merrimack, New Hampshire",
+    "posted_at": "2026-12-29T23:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "FAST Labs Software Engineer - Early Career Levels - Secret",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://jobs.baesystems.com/global/en/job/133762BR/FAST-Labs-Software-Engineer-Early-Career-Levels-Secret"
+  },
   "044fecd5506d5bf5": {
     "company": "Quora",
     "first_seen": "2026-12-16",
@@ -1403,6 +1414,21 @@
     "url": "https://jobs.ashbyhq.com/rescale/13c6317e-4b89-4b34-8f0f-4473db854bc6",
     "verified": true,
     "verify_reason": "Requires 2+ years of web application and data engineering experience.",
+    "years_required": 2
+  },
+  "d7f74af6af2350a8": {
+    "company": "Robinhood",
+    "first_seen": "2026-12-30",
+    "fit_score": 1,
+    "location": "Bellevue, WA; Menlo Park, CA; New York, NY",
+    "posted_at": "2026-12-30T01:02:39-05:00",
+    "posting_type": "verified_entry",
+    "role": "Backend Software Engineer, Credit Cards & Banking",
+    "role_category": "swe",
+    "source": "Greenhouse:robinhood",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080",
+    "verified": true,
+    "verify_reason": "Requires 2+ years experience; start availability mismatch (Jan 2027).",
     "years_required": 2
   },
   "dacfd974b0941449": {
