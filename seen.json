@@ -43,20 +43,16 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/1VB?s=A"
   },
-  "0e7bf3c5b4d23b98": {
-    "company": "Elastic",
-    "first_seen": "2026-11-30",
-    "fit_score": 3,
-    "location": "United States",
-    "posted_at": "2026-11-30T11:50:58-05:00",
-    "posting_type": "verified_entry",
-    "role": "Site Reliability Engineer - Platform Infrastructure",
-    "role_category": "platform",
-    "source": "Greenhouse:elastic",
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096",
-    "verified": true,
-    "verify_reason": "No experience requirements stated, but role is not new-grad targeted.",
-    "years_required": 0
+  "0e57e874fa5a26c1": {
+    "company": "Neon",
+    "first_seen": "2026-12-31",
+    "location": "San Francisco, CANew York, NY",
+    "posted_at": "2026-12-31T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad 2027: AI FDE (Forward Deployed Engineer)",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": ""
   },
   "0ff5110ceaed0536": {
     "company": "Openai",
