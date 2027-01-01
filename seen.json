@@ -291,6 +291,17 @@
     "verify_reason": "Associate role with no experience required.",
     "years_required": 0
   },
+  "3d87fb9153a35ec6": {
+    "company": "ByteDance",
+    "first_seen": "2027-01-01",
+    "location": "San Jose, CA",
+    "posted_at": "2027-01-01T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad 2026: Backend Software Engineer Graduate",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": ""
+  },
   "423d4c7227189f89": {
     "clearance_required": true,
     "company": "Northrop Grumman",
@@ -671,16 +682,16 @@
     "verify_reason": "Entry-level backend Python role matching early career developer.",
     "years_required": 0
   },
-  "7760540d83fb3d14": {
-    "company": "ByteDance",
-    "first_seen": "2026-12-01",
-    "location": "San Jose, CA",
-    "posted_at": "2026-12-01T00:00:00+00:00",
+  "72b41f6e221bdd8a": {
+    "company": "Medical Mutual of Ohio",
+    "first_seen": "2027-01-01",
+    "location": "Brooklyn, OH",
+    "posted_at": "2027-01-01T00:00:00+00:00",
     "posting_type": "new_grad",
-    "role": "New Grad 2027: Software Engineer, CIS",
+    "role": "New Grad 2027: Software Developer 1",
     "role_category": "swe",
     "source": "vanshb03 New-Grad 2026",
-    "url": "https://go.vansh.nyc/1Nq?s=A"
+    "url": "https://go.vansh.nyc/2dX?s=A"
   },
   "7954a249b55b5ef9": {
     "company": "InfiJobs LLC",
@@ -1100,6 +1111,21 @@
     "verify_reason": "Immediate start date does not match candidate's January 2027 availability.",
     "years_required": 0
   },
+  "a6aa3f7f6c541078": {
+    "company": "Dropbox",
+    "first_seen": "2027-01-01",
+    "fit_score": 2,
+    "location": "Remote - US: Select locations",
+    "posted_at": "2026-12-31T15:51:35-05:00",
+    "posting_type": "verified_entry",
+    "role": "Infrastructure Software Engineer, Fleet Automation",
+    "role_category": "swe",
+    "source": "Greenhouse:dropbox",
+    "url": "https://jobs.dropbox.com/listing/8522670?gh_jid=8522670",
+    "verified": true,
+    "verify_reason": "No experience required stated, but start availability Jan 2027 is distant",
+    "years_required": 0
+  },
   "a824d6013f90b427": {
     "company": "Affirm",
     "first_seen": "2026-12-05",
@@ -1207,6 +1233,17 @@
     "verified": true,
     "verify_reason": "Explicitly targets new graduates and early-career software engineers.",
     "years_required": 0
+  },
+  "bcfcbb9259e32b45": {
+    "company": "Sierra",
+    "first_seen": "2027-01-01",
+    "location": "San Francisco, CA",
+    "posted_at": "2027-01-01T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad: Software Engineer, Agent",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": ""
   },
   "bdaf012782f748ba": {
     "company": "Instacart",
