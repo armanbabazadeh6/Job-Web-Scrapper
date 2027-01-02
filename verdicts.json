@@ -1748,17 +1748,6 @@
     "verified": false,
     "years": null
   },
-  "32b814a57a9bca17": {
-    "cached_at": "2026-10-03",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": 1,
-    "reason": "Requires 9+ years of experience, not suitable for new grads.",
-    "salary": null,
-    "seniority": "senior",
-    "verified": true,
-    "years": 9
-  },
   "32dbde12c7683206": {
     "cached_at": "2026-11-02",
     "clearance_required": false,
@@ -2925,17 +2914,6 @@
     "verified": true,
     "years": 3
   },
-  "51f287a67f6321ee": {
-    "cached_at": "2026-10-03",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Candidate available January 2027; wrong start timing for immediate role.",
-    "salary": "$100k+",
-    "seniority": "new_grad",
-    "verified": true,
-    "years": 0
-  },
   "52146110f03025dd": {
     "cached_at": "2026-12-09",
     "clearance_required": false,
@@ -3958,17 +3936,6 @@
     "seniority": null,
     "verified": false,
     "years": null
-  },
-  "6e77255025dccdf8": {
-    "cached_at": "2026-10-03",
-    "clearance_required": false,
-    "entry_level": true,
-    "fit_score": 1,
-    "reason": "Candidate not available until January 2027 for immediate hiring need.",
-    "salary": null,
-    "seniority": "mid",
-    "verified": true,
-    "years": 0
   },
   "6eb5ff02cd647b4f": {
     "cached_at": "2026-10-21",
@@ -7721,6 +7688,17 @@
     "verified": true,
     "years": 0
   },
+  "cc7121d6085d63fe": {
+    "cached_at": "2027-01-02",
+    "clearance_required": false,
+    "entry_level": true,
+    "fit_score": 4,
+    "reason": "Entry-level role with no stated experience requirements.",
+    "salary": null,
+    "seniority": "junior",
+    "verified": true,
+    "years": 0
+  },
   "ccbcd9f189104f66": {
     "cached_at": "2026-10-22",
     "clearance_required": false,
@@ -9139,17 +9117,6 @@
     "seniority": "new_grad",
     "verified": true,
     "years": 1
-  },
-  "efcb3635b5c91f27": {
-    "cached_at": "2026-10-03",
-    "clearance_required": false,
-    "entry_level": false,
-    "fit_score": null,
-    "reason": "high experience requirement",
-    "salary": null,
-    "seniority": null,
-    "verified": false,
-    "years": 9
   },
   "efe73e294521ccf0": {
     "cached_at": "2026-10-08",

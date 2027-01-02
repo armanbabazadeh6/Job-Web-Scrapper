@@ -564,21 +564,6 @@
     "verify_reason": "Entry-level role for 2027 grads requiring security clearance eligibility.",
     "years_required": 0
   },
-  "674936c1bbb74894": {
-    "company": "Twilio",
-    "first_seen": "2026-12-02",
-    "fit_score": 4,
-    "location": "Remote - US",
-    "posted_at": "2026-12-01T15:15:21-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer Platform Access L3",
-    "role_category": "swe",
-    "source": "Greenhouse:twilio",
-    "url": "https://job-boards.greenhouse.io/twilio/jobs/8419044",
-    "verified": true,
-    "verify_reason": "L3 platform engineering role suitable for new graduates.",
-    "years_required": 0
-  },
   "67e5823b1d807d62": {
     "clearance_required": true,
     "company": "TaskVerse",
@@ -1219,6 +1204,17 @@
     "source": "vanshb03 New-Grad 2026",
     "url": "https://go.vansh.nyc/27W?s=A"
   },
+  "b75fd7fca3149d03": {
+    "company": "Google",
+    "first_seen": "2027-01-02",
+    "location": "Los Angeles, California",
+    "posted_at": "2027-01-01T11:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "Software Engineer, Infrastructure, PhD, Early Career, 2027 Start",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/software-engineer-infrastructure-phd-early-career-2027-start-at-google-4456870403"
+  },
   "b9fb0be7d88656c6": {
     "company": "Purestorage",
     "first_seen": "2026-12-08",
@@ -1289,22 +1285,6 @@
     "url": "https://www.linkedin.com/jobs/view/entry-level-software-developer-at-epic-4470027807",
     "verified": true,
     "verify_reason": "Entry-level software developer position suitable for upcoming CS graduates.",
-    "years_required": 0
-  },
-  "bfe2546cf60aede0": {
-    "company": "Affirm",
-    "first_seen": "2026-12-02",
-    "fit_score": 4,
-    "location": "Remote US",
-    "posted_at": "2026-12-01T20:53:33-05:00",
-    "posting_type": "verified_entry",
-    "role": "Software Engineer I, Fullstack (Disputes Platform)",
-    "role_category": "swe",
-    "salary": "$130,000",
-    "source": "Greenhouse:affirm",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
-    "verified": true,
-    "verify_reason": "Entry-level fullstack role accepting practical experience or a Bachelor's.",
     "years_required": 0
   },
   "c0e4ad458fd67216": {
@@ -1396,6 +1376,21 @@
     "verified": true,
     "verify_reason": "Requires 2+ years experience and immediate availability before graduation.",
     "years_required": 2
+  },
+  "cc7121d6085d63fe": {
+    "company": "Bux",
+    "first_seen": "2027-01-02",
+    "fit_score": 4,
+    "location": "Jessup, Maryland",
+    "posted_at": "2027-01-02T00:00:00+00:00",
+    "posting_type": "verified_entry",
+    "role": "Full Stack Software Engineer I",
+    "role_category": "swe",
+    "source": "JSearch",
+    "url": "https://www.linkedin.com/jobs/view/full-stack-software-engineer-i-at-bux-4507124254",
+    "verified": true,
+    "verify_reason": "Entry-level role with no stated experience requirements.",
+    "years_required": 0
   },
   "ce98a93950bf6e12": {
     "company": "Robinhood",
