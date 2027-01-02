@@ -1598,6 +1598,17 @@
     "verify_reason": "Mismatched start availability date for December 2026 graduate.",
     "years_required": 0
   },
+  "e35c244c788c721c": {
+    "company": "Loop",
+    "first_seen": "2027-01-02",
+    "location": "Chicago, IL",
+    "posted_at": "2027-01-02T00:00:00+00:00",
+    "posting_type": "new_grad",
+    "role": "New Grad 2027: AI Software Engineer",
+    "role_category": "swe",
+    "source": "vanshb03 New-Grad 2026",
+    "url": "https://go.vansh.nyc/2ee?s=A"
+  },
   "e6713cc0ca3df67e": {
     "company": "WASEYABEK DEVELOPMENT COMPANY LLC",
     "first_seen": "2026-12-04",
