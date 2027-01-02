@@ -87,6 +87,17 @@
     "verified": false,
     "years": null
   },
+  "0305edc2d225192f": {
+    "cached_at": "2027-01-02",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires 3+ years of software engineering experience.",
+    "salary": null,
+    "seniority": "mid",
+    "verified": true,
+    "years": 3
+  },
   "032d732ce91233eb": {
     "cached_at": "2026-10-29",
     "clearance_required": false,
@@ -1371,6 +1382,17 @@
     "reason": "Accepts CS degree; start date Jan 2027 creates timing mismatch.",
     "salary": "$140,000 - $225,000",
     "seniority": "new_grad",
+    "verified": true,
+    "years": 0
+  },
+  "26ea76b04b598cd6": {
+    "cached_at": "2027-01-02",
+    "clearance_required": false,
+    "entry_level": false,
+    "fit_score": 1,
+    "reason": "Requires senior-level scope leading global application delivery.",
+    "salary": null,
+    "seniority": "senior",
     "verified": true,
     "years": 0
   },
